@@ -4,11 +4,11 @@ import { Menu, Moon, Search, Sun, X } from 'lucide-react';
 import { ZothLogo } from './ZothLogo';
 
 const NAV_ITEMS = [
-  { to: '/projects', label: 'Projects' },
-  { to: '/tools', label: 'Tools' },
-  { to: '/agents', label: 'Agents' },
-  { to: '/devices', label: 'Devices' },
-  { to: '/brand', label: 'Brand' },
+  { to: '/studio', label: 'Studio' },
+  { to: '/os', label: 'ZothOS' },
+  { to: '/lite', label: 'Lite' },
+  { to: '/net', label: 'ZothNet' },
+  { to: '/world', label: 'World' },
 ];
 
 export function Navbar({ theme, onToggleTheme, onOpenSearch }) {

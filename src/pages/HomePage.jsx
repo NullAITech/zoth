@@ -1,95 +1,65 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Check, Copy, Cpu, Globe, HardDrive, Laptop, Smartphone, Glasses } from 'lucide-react';
-import { ZothLogo } from '../components/ZothLogo';
-
-const SURFACES = [
-  { icon: Globe, title: 'Browser', desc: 'Open Zoth immediately with zero install. Projects stay local in your browser.', to: '/projects' },
-  { icon: Laptop, title: 'Desktop', desc: 'Run Zoth on your existing Linux, macOS, or Windows computer with local models and CLI tools.', to: '/get' },
-  { icon: Cpu, title: 'Workstation', desc: 'Boot directly into ZothOS — a hardened Debian 13 + KDE Plasma environment.', to: '/devices' },
-  { icon: HardDrive, title: 'Portable', desc: 'Carry ZothOS-Lite on a RAM-only USB drive that leaves zero disk trace on shutdown.', to: '/devices' },
-  { icon: Smartphone, title: 'Mobile', desc: 'Control your phone and run local shell tools with ZothTerm and Zoth Cursorz.', to: '/devices' },
-  { icon: Glasses, title: 'Spatial', desc: 'Work across multi-window spatial surfaces with Zoth Spatial Desk and FieldKit.', to: '/devices' },
-];
+import { ArrowRight } from 'lucide-react';
+import { ProductShowcase } from '../components/ProductShowcase';
+import { PRODUCTS } from '../data/showcases';
+import { WORLDS } from '../data/worlds';
 
 export function HomePage() {
-  const [copied, setCopied] = useState(false);
-  const cmd = 'git clone https://github.com/1nc0gn30/zoth.git && cd zoth && npm install && npm run dev';
-
-  const copyCmd = () => {
-    navigator.clipboard?.writeText(cmd);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 1800);
-  };
-
   return (
     <div className="container">
-      <section className="grid-2" style={{ alignItems: 'center', gap: 32, padding: '16px 0 48px' }}>
+      <section className="epic-hero">
         <div>
-          <ZothLogo size={24} showWordmark showByline />
-          <h1 className="h1">Build with AI on your own machine.</h1>
+          <p className="eyebrow">Studio · ZothOS · Lite · ZothNet</p>
+          <h1 className="h1">Four products. One Zoth.</h1>
           <p className="lead">
-            Intelligence you control. Computing you own. Your projects, 88 local tools, autonomous agents,
-            and devices together in one calm, local-first environment — 100% open access with zero paywalls.
+            The workspace, the workstation, the RAM-only USB, and the mesh are one product.
+            Start a project here. Boot, carry, or connect when you need the machine.
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
-            <Link to="/projects" className="btn btn-primary">
-              Open Zoth <ArrowRight size={16} aria-hidden="true" />
+            <Link to="/studio" className="btn btn-primary">
+              Open Studio <ArrowRight size={16} aria-hidden="true" />
             </Link>
+            <Link to="/os" className="btn">See ZothOS</Link>
             <Link to="/get" className="btn">Get Zoth</Link>
-            <Link to="/tools" className="btn">Browse 88 Tools</Link>
           </div>
+          <ul className="proof">
+            <li><strong>88</strong> local tools</li>
+            <li><strong>Debian 13</strong> workstation</li>
+            <li><strong>RAM-only</strong> USB</li>
+            <li><strong>Opt-in</strong> mesh</li>
+            <li>by <strong>NullAI</strong></li>
+          </ul>
         </div>
 
-        <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 16 }}>
-          <div
-            style={{
-              background: '#08080B',
-              borderRadius: 12,
-              padding: '32px 20px',
-              display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              gap: 12,
-              border: '1px solid #2A251A',
-            }}
-          >
-            <img src="/brand-kit/zoth-mark.svg" alt="Zoth official aperture-Z emblem" width={56} height={56} />
-            <span style={{ fontFamily: 'var(--font-mono)', fontSize: 11, letterSpacing: '0.18em', color: '#D4AF37' }}>
-              INTELLIGENCE YOU CONTROL
-            </span>
-          </div>
-
-          <div className="code-box">
-            <code style={{ whiteSpace: 'nowrap' }}>git clone https://github.com/1nc0gn30/zoth.git</code>
-            <button type="button" className="icon-btn" onClick={copyCmd} aria-label="Copy quickstart command">
-              {copied ? <Check size={15} aria-hidden="true" /> : <Copy size={15} aria-hidden="true" />}
-            </button>
-          </div>
-
-          <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 12.5, color: 'var(--ink-muted)' }}>
-            <span>Free · Open access · Zero paywalls</span>
-            <Link to="/brand" style={{ color: 'var(--gold)', fontWeight: 700, textDecoration: 'none' }}>
-              Brand kit →
-            </Link>
-          </div>
+        <div className="epic-mark">
+          <div className="epic-halo" aria-hidden="true" />
+          <div className="epic-ring" aria-hidden="true" />
+          <img src="/brand-kit/zoth-mark.svg" alt="Zoth aperture mark" width="128" height="128" />
+          <p className="mark-caption">Studio · OS · Lite · Net</p>
         </div>
       </section>
 
-      <section style={{ paddingTop: 24 }}>
-        <div className="eyebrow">One Product · Multiple Surfaces</div>
-        <h2 className="h2" style={{ marginTop: 6, marginBottom: 20 }}>Run Zoth wherever you work.</h2>
-        <div className="grid-3">
-          {SURFACES.map(({ icon: Icon, title, desc, to }) => (
-            <Link key={title} to={to} className="card card-link">
-              <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 10 }}>
-                <Icon size={18} color="var(--gold)" aria-hidden="true" />
-                <strong style={{ fontSize: 16 }}>{title}</strong>
-              </div>
-              <p style={{ margin: 0, fontSize: 14, color: 'var(--ink-muted)' }}>{desc}</p>
-            </Link>
+      {PRODUCTS.map((product) => (
+        <ProductShowcase key={product.id} product={product} />
+      ))}
+
+      <section className="world-band" aria-labelledby="worlds-title">
+        <p className="eyebrow">Worlds</p>
+        <h2 className="h2" id="worlds-title">The lattice and the pantheon.</h2>
+        <div className="world-pair">
+          {WORLDS.map((world) => (
+            <a key={world.id} className="card card-link world-tease" href={world.play.href} target="_blank" rel="noopener noreferrer">
+              <img src={world.image} alt={world.imageAlt} width="640" height="360" />
+              <span className="eyebrow">{world.kicker}</span>
+              <strong>{world.title}</strong>
+              <span>{world.line}</span>
+            </a>
           ))}
         </div>
+        <Link to="/world" className="btn btn-primary">
+          See both worlds <ArrowRight size={16} aria-hidden="true" />
+        </Link>
       </section>
     </div>
   );

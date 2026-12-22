@@ -22,7 +22,7 @@ export function Footer() {
             <ZothLogo size={18} showWordmark showByline />
             <span>
               Engineered by{' '}
-              <a href="https://github.com/1nc0gn30/zoth" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/1nc0gn30" target="_blank" rel="noopener noreferrer">
                 Neal Frazier Tech (@1nc0gn30)
               </a>{' '}
               •{' '}
@@ -37,6 +37,7 @@ export function Footer() {
           </div>
 
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10 }}>
+            <Link to="/world" className="btn btn-sm">World</Link>
             <Link to="/brand" className="btn btn-sm">Brand Kit</Link>
             <a
               href="https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X"

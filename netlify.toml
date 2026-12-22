@@ -15,6 +15,76 @@
   status = 301
 
 [[redirects]]
+  from = "/arsenal"
+  to = "/tools"
+  status = 301
+
+[[redirects]]
+  from = "/templates"
+  to = "/tools"
+  status = 301
+
+[[redirects]]
+  from = "/zothos"
+  to = "/os"
+  status = 301
+
+[[redirects]]
+  from = "/zoth-os"
+  to = "/os"
+  status = 301
+
+[[redirects]]
+  from = "/zoth-os/*"
+  to = "/os"
+  status = 301
+
+[[redirects]]
+  from = "/webgen"
+  to = "/tools/zoth-webgen"
+  status = 301
+
+[[redirects]]
+  from = "/webgen/*"
+  to = "/tools/zoth-webgen"
+  status = 301
+
+[[redirects]]
+  from = "/swarm"
+  to = "/tools/zoth-swarm-multiplexer"
+  status = 301
+
+[[redirects]]
+  from = "/swarm/*"
+  to = "/tools/zoth-swarm-multiplexer"
+  status = 301
+
+[[redirects]]
+  from = "/memory"
+  to = "/tools/zoth-memory-vault"
+  status = 301
+
+[[redirects]]
+  from = "/memory/*"
+  to = "/tools/zoth-memory-vault"
+  status = 301
+
+[[redirects]]
+  from = "/hexstrike"
+  to = "/tools/hexstrike-arsenal"
+  status = 301
+
+[[redirects]]
+  from = "/hexstrike/*"
+  to = "/tools/hexstrike-arsenal"
+  status = 301
+
+[[redirects]]
+  from = "/autobot"
+  to = "/tools/zoth-autobot"
+  status = 301
+
+[[redirects]]
   from = "/tools/zoth-bolt"
   to = "/tools/zoth-webgen"
   status = 301

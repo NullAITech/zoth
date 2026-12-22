@@ -1,39 +1,37 @@
 import React from 'react';
-import { ExternalLink } from 'lucide-react';
+import { ProductShowcase } from '../components/ProductShowcase';
+import { PRODUCTS } from '../data/showcases';
 
-const DEVICES = [
-  { tag: 'Workstation', title: 'ZothOS', desc: 'Debian 13 (Trixie) + KDE Plasma workstation pre-configured with local AI tools, virtual desktops, and hardened live ISO support.', url: 'https://zothos.nullai.tech', linkLabel: 'Open ZothOS' },
-  { tag: 'Portable', title: 'ZothOS-Lite', desc: 'RAM-only amnesic Linux USB edition (toram noswap) that leaves zero trace on host disks when you shut down.', url: 'https://zothos-lite.nullai.tech', linkLabel: 'Open ZothOS-Lite' },
-  { tag: 'Networking', title: 'ZothNet', desc: 'Opt-in peer-to-peer mesh networking with 3-hop Sphinx onion routing, local Wi-Fi/UDP discovery, and encrypted messaging.', url: 'https://zothnet.nullai.tech', linkLabel: 'Open ZothNet' },
-  { tag: 'Mobile', title: 'ZothTerm & Zoth Cursorz', desc: 'Native Android sovereign terminal (6 package bundles) and autonomous on-device Accessibility computer-use agent.', url: 'https://github.com/1nc0gn30/zoth-cursorz', linkLabel: 'View Mobile Stack' },
-  { tag: 'Spatial', title: 'Zoth Spatial Desk', desc: 'Multi-surface spatial workspace for headset and multi-display computing.', url: 'https://nullai.tech', linkLabel: 'Explore Spatial' },
-  { tag: 'Physical AI', title: 'FieldKit Standard', desc: 'Hardware telemetry, sensor bridges, and physical AI integration standard by NullAI.', url: 'https://nullai.tech', linkLabel: 'Explore FieldKit' },
+const ELSEWHERE = [
+  { title: 'ZothTerm & Zoth Cursorz', body: 'Android terminal and the on-device computer-use agent.', href: 'https://github.com/1nc0gn30/zoth-cursorz', action: 'View mobile stack' },
+  { title: 'Zoth Spatial Desk', body: 'Headset and multi-display workspace.', href: 'https://github.com/1nc0gn30/zoth-vr-desk', action: 'Open Spatial Desk' },
+  { title: 'FieldKit', body: 'Physical AI standard. It stays on the NullAI lab site.', href: 'https://nullai.tech/fieldkit', action: 'Open FieldKit' },
 ];
 
 export function DevicesPage() {
+  const machines = PRODUCTS.filter((product) => product.id !== 'studio');
   return (
     <div className="container">
-      <div className="eyebrow">Zoth · Devices &amp; Networking</div>
-      <h1 className="h1">One product across every device.</h1>
+      <p className="eyebrow">Zoth · the machine</p>
+      <h1 className="h1">Workstation, USB, and mesh.</h1>
       <p className="lead">
-        Start in your browser, extend to your desktop, boot a dedicated workstation or RAM-only USB,
-        and connect authorized devices privately over opt-in ZothNet mesh.
+        Three parts of the same product. Each one opens as a short showcase. The live build stays one click away.
       </p>
-
-      <div className="grid-3">
-        {DEVICES.map((d) => (
-          <div key={d.title} className="card" style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', gap: 14 }}>
-            <div>
-              <span className="badge" style={{ marginBottom: 10 }}>{d.tag}</span>
-              <h2 style={{ margin: '0 0 8px', fontSize: 18 }}>{d.title}</h2>
-              <p style={{ margin: 0, fontSize: 14, color: 'var(--ink-muted)' }}>{d.desc}</p>
-            </div>
-            <a href={d.url} target="_blank" rel="noopener noreferrer" className="btn btn-sm" style={{ alignSelf: 'flex-start' }}>
-              {d.linkLabel} <ExternalLink size={13} aria-hidden="true" />
-            </a>
-          </div>
-        ))}
-      </div>
+      {machines.map((product) => (
+        <ProductShowcase key={product.id} product={product} />
+      ))}
+      <section className="showcase">
+        <p className="eyebrow">Also</p>
+        <div className="parts">
+          {ELSEWHERE.map((item) => (
+            <article className="card part" key={item.title}>
+              <h3>{item.title}</h3>
+              <p>{item.body}</p>
+              <a className="btn btn-sm" href={item.href} target="_blank" rel="noopener noreferrer">{item.action}</a>
+            </article>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

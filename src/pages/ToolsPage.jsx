@@ -2,6 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Search } from 'lucide-react';
 import registry from '../data/tools.json';
+import { publicDescription } from '../data/toolBriefs.js';
 
 export function ToolsPage() {
   const tools = useMemo(() => registry.tools || [], []);
@@ -31,8 +32,7 @@ export function ToolsPage() {
       <div className="eyebrow">Unified Registry · {tools.length} Local-First Tools</div>
       <h1 className="h1">Tools</h1>
       <p className="lead">
-        Every Zoth application in one clean index. Filter by category, inspect local CLI/daemon commands,
-        or jump straight to each tool's workstation.
+        Every Zoth application in one index. Open a tool for what it does and the jobs it is for.
       </p>
 
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, marginBottom: 18 }}>
@@ -76,7 +76,7 @@ export function ToolsPage() {
               )}
             </div>
             <h2 style={{ margin: '0 0 8px', fontSize: 17, fontWeight: 700 }}>{t.name}</h2>
-            <p style={{ margin: 0, fontSize: 13.5, color: 'var(--ink-muted)' }}>{t.description}</p>
+            <p style={{ margin: 0, fontSize: 13.5, color: 'var(--ink-muted)' }}>{publicDescription(t.description)}</p>
           </Link>
         ))}
       </div>

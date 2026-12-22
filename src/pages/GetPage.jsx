@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Check, Copy, ExternalLink } from 'lucide-react';
+import { Check, Copy } from 'lucide-react';
 
 export function GetPage() {
   const [copiedKey, setCopiedKey] = useState('');
@@ -11,7 +11,7 @@ export function GetPage() {
     setTimeout(() => setCopiedKey(''), 1800);
   };
 
-  const cloneCmd = 'git clone https://github.com/1nc0gn30/zoth.git && cd zoth && npm install && npm run dev';
+  const startCmd = 'npx @nullaitech/zoth studio';
 
   return (
     <div className="container">
@@ -27,12 +27,12 @@ export function GetPage() {
           <span className="badge" style={{ alignSelf: 'flex-start' }}>1 · Fastest Start</span>
           <h2 style={{ margin: 0 }}>Use your existing computer</h2>
           <p style={{ margin: 0, fontSize: 14, color: 'var(--ink-muted)' }}>
-            Clone and launch Zoth locally in seconds, or open the browser-local Projects workspace immediately.
+            Run the studio on the computer you already have, or open the browser workspace on this site.
           </p>
           <div className="code-box">
-            <code>{cloneCmd}</code>
-            <button type="button" className="icon-btn" onClick={() => copy('clone', cloneCmd)} aria-label="Copy clone command">
-              {copiedKey === 'clone' ? <Check size={15} aria-hidden="true" /> : <Copy size={15} aria-hidden="true" />}
+            <code>{startCmd}</code>
+            <button type="button" className="icon-btn" onClick={() => copy('start', startCmd)} aria-label="Copy start command">
+              {copiedKey === 'start' ? <Check size={15} aria-hidden="true" /> : <Copy size={15} aria-hidden="true" />}
             </button>
           </div>
           <div>
@@ -42,20 +42,14 @@ export function GetPage() {
 
         <div className="card" style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
           <span className="badge" style={{ alignSelf: 'flex-start' }}>2 · Dedicated &amp; Portable</span>
-          <h2 style={{ margin: 0 }}>Workstation, USB &amp; Android</h2>
+          <h2 style={{ margin: 0 }}>Workstation, USB, and mesh</h2>
           <p style={{ margin: 0, fontSize: 14, color: 'var(--ink-muted)' }}>
-            Run Zoth as a dedicated Debian 13 workstation, a RAM-only amnesic USB drive, or an Android mobile companion.
+            The install for the workstation, the USB, and the mesh is on each product page.
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
-            <a href="https://zothos.nullai.tech" target="_blank" rel="noopener noreferrer" className="btn btn-sm">
-              ZothOS Workstation <ExternalLink size={13} aria-hidden="true" />
-            </a>
-            <a href="https://zothos-lite.nullai.tech" target="_blank" rel="noopener noreferrer" className="btn btn-sm">
-              ZothOS-Lite USB <ExternalLink size={13} aria-hidden="true" />
-            </a>
-            <a href="https://zothnet.nullai.tech" target="_blank" rel="noopener noreferrer" className="btn btn-sm">
-              ZothNet Mesh <ExternalLink size={13} aria-hidden="true" />
-            </a>
+            <Link to="/os#install" className="btn btn-sm">ZothOS image</Link>
+            <Link to="/lite#install" className="btn btn-sm">ZothOS Lite</Link>
+            <Link to="/net#install" className="btn btn-sm">ZothNet</Link>
           </div>
         </div>
       </div>

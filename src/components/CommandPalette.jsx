@@ -4,11 +4,15 @@ import { Search, X } from 'lucide-react';
 import registry from '../data/tools.json';
 
 const CORE_ROUTES = [
-  { label: 'Home', sub: 'Zoth by NullAI overview', path: '/' },
+  { label: 'Home', sub: 'Studio, ZothOS, Lite, and ZothNet', path: '/' },
+  { label: 'Zoth Studio', sub: 'Projects, tools, agents, workstations', path: '/studio' },
+  { label: 'ZothOS', sub: 'Eight desktops and the Debian 13 image', path: '/os' },
+  { label: 'ZothOS Lite', sub: 'RAM-only USB, agent, and enclave', path: '/lite' },
+  { label: 'ZothNet', sub: 'Mesh, mixnet, Vaelor, and ZML', path: '/net' },
+  { label: 'World', sub: 'World of Zoth and Zoth Civilization', path: '/world' },
   { label: 'Projects Workspace', sub: 'Browser-local workspace, contrast check & manifest export', path: '/projects' },
   { label: 'All 88 Tools', sub: 'Filter and launch local-first Zoth applications', path: '/tools' },
   { label: 'Agents', sub: 'Zoth AutoBot, Bot OS, Cursorz & Memory', path: '/agents' },
-  { label: 'Devices & Networking', sub: 'ZothOS, ZothOS-Lite, ZothNet, Android & FieldKit', path: '/devices' },
   { label: 'Get Zoth', sub: 'Run on your computer, workstation, USB, or phone', path: '/get' },
   { label: 'Brand Kit', sub: 'Official aperture-Z SVGs, PNGs & palette', path: '/brand' },
 ];
