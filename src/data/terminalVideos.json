@@ -4,594 +4,679 @@
     "command": "zoth-memory-vault --help",
     "exitCode": 0,
     "durationMs": 134,
-    "bytes": 85113
+    "bytes": 85113,
+    "poster": "/videos/terminal/posters/zoth-memory-vault.webp"
   },
   "pixel-cast": {
     "src": "/videos/terminal/pixel-cast.mp4",
     "command": "pixel-cast --help",
     "exitCode": 0,
     "durationMs": 103,
-    "bytes": 81428
+    "bytes": 81428,
+    "poster": "/videos/terminal/posters/pixel-cast.webp"
   },
   "aether-observatory": {
     "src": "/videos/terminal/aether-observatory.mp4",
     "command": "aether-observatory --help",
     "exitCode": 0,
     "durationMs": 57,
-    "bytes": 71904
+    "bytes": 71904,
+    "poster": "/videos/terminal/posters/aether-observatory.webp"
   },
   "adytum-alchemist-ai-workflow": {
     "src": "/videos/terminal/adytum-alchemist-ai-workflow.mp4",
     "command": "adytum-alchemist-ai-workflow --help",
     "exitCode": 0,
     "durationMs": 84,
-    "bytes": 79560
+    "bytes": 79560,
+    "poster": "/videos/terminal/posters/adytum-alchemist-ai-workflow.webp"
   },
   "azoth-local-agent": {
     "src": "/videos/terminal/azoth-local-agent.mp4",
     "command": "azoth-local-agent --help",
     "exitCode": 0,
     "durationMs": 1578,
-    "bytes": 76144
+    "bytes": 76144,
+    "poster": "/videos/terminal/posters/azoth-local-agent.webp"
   },
   "sovereign-agent-bridge": {
     "src": "/videos/terminal/sovereign-agent-bridge.mp4",
     "command": "sovereign-agent-bridge --help",
     "exitCode": 0,
     "durationMs": 217,
-    "bytes": 92447
+    "bytes": 92447,
+    "poster": "/videos/terminal/posters/sovereign-agent-bridge.webp"
   },
   "neuro-memory-daemon": {
     "src": "/videos/terminal/neuro-memory-daemon.mp4",
     "command": "neuro-memory-daemon --help",
     "exitCode": 0,
     "durationMs": 155,
-    "bytes": 75905
+    "bytes": 75905,
+    "poster": "/videos/terminal/posters/neuro-memory-daemon.webp"
   },
   "zoth-os": {
     "src": "/videos/terminal/zoth-os.mp4",
     "command": "zoth-os --help",
     "exitCode": 0,
     "durationMs": 138,
-    "bytes": 77970
+    "bytes": 77970,
+    "poster": "/videos/terminal/posters/zoth-os.webp"
   },
   "vector-search-engine": {
     "src": "/videos/terminal/vector-search-engine.mp4",
     "command": "vector-search-engine --help",
     "exitCode": 0,
     "durationMs": 147,
-    "bytes": 77526
+    "bytes": 77526,
+    "poster": "/videos/terminal/posters/vector-search-engine.webp"
   },
   "deepsearch-research-agent": {
     "src": "/videos/terminal/deepsearch-research-agent.mp4",
     "command": "deepsearch-research-agent --help",
     "exitCode": 0,
     "durationMs": 314,
-    "bytes": 82973
+    "bytes": 82973,
+    "poster": "/videos/terminal/posters/deepsearch-research-agent.webp"
   },
   "promptmaster-studio": {
     "src": "/videos/terminal/promptmaster-studio.mp4",
     "command": "promptmaster-studio --help",
     "exitCode": 0,
     "durationMs": 254,
-    "bytes": 85509
+    "bytes": 85509,
+    "poster": "/videos/terminal/posters/promptmaster-studio.webp"
   },
   "hexstrike-arsenal": {
     "src": "/videos/terminal/hexstrike-arsenal.mp4",
     "command": "hexstrike-arsenal --help",
     "exitCode": 0,
     "durationMs": 147,
-    "bytes": 77585
+    "bytes": 77585,
+    "poster": "/videos/terminal/posters/hexstrike-arsenal.webp"
   },
   "envguard-secrets-vault": {
     "src": "/videos/terminal/envguard-secrets-vault.mp4",
     "command": "envguard-secrets-vault --help",
     "exitCode": 0,
     "durationMs": 266,
-    "bytes": 78513
+    "bytes": 78513,
+    "poster": "/videos/terminal/posters/envguard-secrets-vault.webp"
   },
   "jwt-inspector-guard": {
     "src": "/videos/terminal/jwt-inspector-guard.mp4",
     "command": "jwt-inspector-guard --help",
     "exitCode": 0,
     "durationMs": 240,
-    "bytes": 79619
+    "bytes": 79619,
+    "poster": "/videos/terminal/posters/jwt-inspector-guard.webp"
   },
   "payload-entropy-studio": {
     "src": "/videos/terminal/payload-entropy-studio.mp4",
     "command": "payload-entropy-studio --help",
     "exitCode": 0,
     "durationMs": 238,
-    "bytes": 86943
+    "bytes": 86943,
+    "poster": "/videos/terminal/posters/payload-entropy-studio.webp"
   },
   "web-security-guard": {
     "src": "/videos/terminal/web-security-guard.mp4",
     "command": "web-security-guard --help",
     "exitCode": 0,
     "durationMs": 253,
-    "bytes": 83974
+    "bytes": 83974,
+    "poster": "/videos/terminal/posters/web-security-guard.webp"
   },
   "polyglot-framework-exporter": {
     "src": "/videos/terminal/polyglot-framework-exporter.mp4",
     "command": "polyglot-framework-exporter --help",
     "exitCode": 0,
     "durationMs": 247,
-    "bytes": 78259
+    "bytes": 78259,
+    "poster": "/videos/terminal/posters/polyglot-framework-exporter.webp"
   },
   "aeo-graph-engine": {
     "src": "/videos/terminal/aeo-graph-engine.mp4",
     "command": "aeo-graph-engine --help",
     "exitCode": 0,
     "durationMs": 278,
-    "bytes": 88951
+    "bytes": 88951,
+    "poster": "/videos/terminal/posters/aeo-graph-engine.webp"
   },
   "cwv-speed-engine": {
     "src": "/videos/terminal/cwv-speed-engine.mp4",
     "command": "cwv-speed-engine --help",
     "exitCode": 0,
     "durationMs": 98,
-    "bytes": 71628
+    "bytes": 71628,
+    "poster": "/videos/terminal/posters/cwv-speed-engine.webp"
   },
   "vision-gesture-control": {
     "src": "/videos/terminal/vision-gesture-control.mp4",
     "command": "vision-gesture-control --help",
     "exitCode": 0,
     "durationMs": 89,
-    "bytes": 79867
+    "bytes": 79867,
+    "poster": "/videos/terminal/posters/vision-gesture-control.webp"
   },
   "subsweep-lead-scanner": {
     "src": "/videos/terminal/subsweep-lead-scanner.mp4",
     "command": "subsweep-lead-scanner --help",
     "exitCode": 0,
     "durationMs": 71,
-    "bytes": 78600
+    "bytes": 78600,
+    "poster": "/videos/terminal/posters/subsweep-lead-scanner.webp"
   },
   "omnipost-social-engine": {
     "src": "/videos/terminal/omnipost-social-engine.mp4",
     "command": "omnipost-social-engine --help",
     "exitCode": 0,
     "durationMs": 81,
-    "bytes": 79914
+    "bytes": 79914,
+    "poster": "/videos/terminal/posters/omnipost-social-engine.webp"
   },
   "cron-rhythm-studio": {
     "src": "/videos/terminal/cron-rhythm-studio.mp4",
     "command": "cron-rhythm-studio --help",
     "exitCode": 0,
     "durationMs": 117,
-    "bytes": 74688
+    "bytes": 74688,
+    "poster": "/videos/terminal/posters/cron-rhythm-studio.webp"
   },
   "certpath-roadmap-studio": {
     "src": "/videos/terminal/certpath-roadmap-studio.mp4",
     "command": "certpath-roadmap-studio --help",
     "exitCode": 0,
     "durationMs": 260,
-    "bytes": 83325
+    "bytes": 83325,
+    "poster": "/videos/terminal/posters/certpath-roadmap-studio.webp"
   },
   "pwa-manifest-builder": {
     "src": "/videos/terminal/pwa-manifest-builder.mp4",
     "command": "pwa-manifest-builder --help",
     "exitCode": 0,
     "durationMs": 289,
-    "bytes": 84348
+    "bytes": 84348,
+    "poster": "/videos/terminal/posters/pwa-manifest-builder.webp"
   },
   "regex-droid-builder": {
     "src": "/videos/terminal/regex-droid-builder.mp4",
     "command": "regex-droid-builder --help",
     "exitCode": 0,
     "durationMs": 405,
-    "bytes": 79693
+    "bytes": 79693,
+    "poster": "/videos/terminal/posters/regex-droid-builder.webp"
   },
   "schema-illustrator-studio": {
     "src": "/videos/terminal/schema-illustrator-studio.mp4",
     "command": "schema-illustrator-studio --help",
     "exitCode": 0,
     "durationMs": 239,
-    "bytes": 88517
+    "bytes": 88517,
+    "poster": "/videos/terminal/posters/schema-illustrator-studio.webp"
   },
   "zoth-webgen": {
     "src": "/videos/terminal/zoth-webgen.mp4",
     "command": "zoth-webgen --help",
     "exitCode": 0,
     "durationMs": 247,
-    "bytes": 90265
+    "bytes": 90265,
+    "poster": "/videos/terminal/posters/zoth-webgen.webp"
   },
   "zoth-swarm-multiplexer": {
     "src": "/videos/terminal/zoth-swarm-multiplexer.mp4",
     "command": "zoth-swarm-multiplexer --help",
     "exitCode": 0,
     "durationMs": 236,
-    "bytes": 65928
+    "bytes": 65928,
+    "poster": "/videos/terminal/posters/zoth-swarm-multiplexer.webp"
   },
   "webmcp-protocol-inspector": {
     "src": "/videos/terminal/webmcp-protocol-inspector.mp4",
     "command": "webmcp-protocol-inspector --help",
     "exitCode": 0,
     "durationMs": 166,
-    "bytes": 72750
+    "bytes": 72750,
+    "poster": "/videos/terminal/posters/webmcp-protocol-inspector.webp"
   },
   "anderson-security-sentinel": {
     "src": "/videos/terminal/anderson-security-sentinel.mp4",
     "command": "anderson-security-sentinel --help",
     "exitCode": 0,
     "durationMs": 288,
-    "bytes": 88768
+    "bytes": 88768,
+    "poster": "/videos/terminal/posters/anderson-security-sentinel.webp"
   },
   "badge3d-coin-generator": {
     "src": "/videos/terminal/badge3d-coin-generator.mp4",
     "command": "badge3d-coin-generator --help",
     "exitCode": 0,
     "durationMs": 377,
-    "bytes": 76516
+    "bytes": 76516,
+    "poster": "/videos/terminal/posters/badge3d-coin-generator.webp"
   },
   "robots-txt-auditor": {
     "src": "/videos/terminal/robots-txt-auditor.mp4",
     "command": "robots-txt-auditor --help",
     "exitCode": 0,
     "durationMs": 364,
-    "bytes": 76470
+    "bytes": 76470,
+    "poster": "/videos/terminal/posters/robots-txt-auditor.webp"
   },
   "city-desk": {
     "src": "/videos/terminal/city-desk.mp4",
     "command": "city-desk --help",
     "exitCode": 0,
     "durationMs": 250,
-    "bytes": 79460
+    "bytes": 79460,
+    "poster": "/videos/terminal/posters/city-desk.webp"
   },
   "agent-egress-sentinel": {
     "src": "/videos/terminal/agent-egress-sentinel.mp4",
     "command": "agent-egress-sentinel --help",
     "exitCode": 0,
     "durationMs": 218,
-    "bytes": 78344
+    "bytes": 78344,
+    "poster": "/videos/terminal/posters/agent-egress-sentinel.webp"
   },
   "agent-mock-twin": {
     "src": "/videos/terminal/agent-mock-twin.mp4",
     "command": "agent-mock-twin --help",
     "exitCode": 0,
     "durationMs": 209,
-    "bytes": 76928
+    "bytes": 76928,
+    "poster": "/videos/terminal/posters/agent-mock-twin.webp"
   },
   "agent-prompt-firewall": {
     "src": "/videos/terminal/agent-prompt-firewall.mp4",
     "command": "agent-prompt-firewall --help",
     "exitCode": 0,
     "durationMs": 217,
-    "bytes": 75972
+    "bytes": 75972,
+    "poster": "/videos/terminal/posters/agent-prompt-firewall.webp"
   },
   "wcag-contrast-guard": {
     "src": "/videos/terminal/wcag-contrast-guard.mp4",
     "command": "wcag-contrast-guard --help",
     "exitCode": 0,
     "durationMs": 138,
-    "bytes": 83642
+    "bytes": 83642,
+    "poster": "/videos/terminal/posters/wcag-contrast-guard.webp"
   },
   "agent-flight-recorder": {
     "src": "/videos/terminal/agent-flight-recorder.mp4",
     "command": "agent-flight-recorder --help",
     "exitCode": 0,
     "durationMs": 241,
-    "bytes": 85306
+    "bytes": 85306,
+    "poster": "/videos/terminal/posters/agent-flight-recorder.webp"
   },
   "agent-capsule-jail": {
     "src": "/videos/terminal/agent-capsule-jail.mp4",
     "command": "agent-capsule-jail --help",
     "exitCode": 0,
     "durationMs": 162,
-    "bytes": 84417
+    "bytes": 84417,
+    "poster": "/videos/terminal/posters/agent-capsule-jail.webp"
   },
   "agent-policy-auditor": {
     "src": "/videos/terminal/agent-policy-auditor.mp4",
     "command": "agent-policy-auditor --help",
     "exitCode": 0,
     "durationMs": 340,
-    "bytes": 72597
+    "bytes": 72597,
+    "poster": "/videos/terminal/posters/agent-policy-auditor.webp"
   },
   "etsy-pod-forge": {
     "src": "/videos/terminal/etsy-pod-forge.mp4",
     "command": "etsy-pod-forge --help",
     "exitCode": 0,
     "durationMs": 351,
-    "bytes": 80862
+    "bytes": 80862,
+    "poster": "/videos/terminal/posters/etsy-pod-forge.webp"
   },
   "etsy-connector": {
     "src": "/videos/terminal/etsy-connector.mp4",
     "command": "etsy-connector --help",
     "exitCode": 0,
     "durationMs": 318,
-    "bytes": 83418
+    "bytes": 83418,
+    "poster": "/videos/terminal/posters/etsy-connector.webp"
   },
   "mcp-lens": {
     "src": "/videos/terminal/mcp-lens.mp4",
     "command": "mcp-lens --help",
     "exitCode": 0,
     "durationMs": 298,
-    "bytes": 77880
+    "bytes": 77880,
+    "poster": "/videos/terminal/posters/mcp-lens.webp"
   },
   "agent-budget-sentinel": {
     "src": "/videos/terminal/agent-budget-sentinel.mp4",
     "command": "agent-budget-sentinel --help",
     "exitCode": 0,
     "durationMs": 484,
-    "bytes": 81873
+    "bytes": 81873,
+    "poster": "/videos/terminal/posters/agent-budget-sentinel.webp"
   },
   "agent-gods-eye": {
     "src": "/videos/terminal/agent-gods-eye.mp4",
     "command": "agent-gods-eye --help",
     "exitCode": 0,
     "durationMs": 347,
-    "bytes": 72274
+    "bytes": 72274,
+    "poster": "/videos/terminal/posters/agent-gods-eye.webp"
   },
   "shopify-connector": {
     "src": "/videos/terminal/shopify-connector.mp4",
     "command": "shopify-connector --help",
     "exitCode": 0,
     "durationMs": 371,
-    "bytes": 75515
+    "bytes": 75515,
+    "poster": "/videos/terminal/posters/shopify-connector.webp"
   },
   "printify-connector": {
     "src": "/videos/terminal/printify-connector.mp4",
     "command": "printify-connector --help",
     "exitCode": 0,
     "durationMs": 335,
-    "bytes": 78935
+    "bytes": 78935,
+    "poster": "/videos/terminal/posters/printify-connector.webp"
   },
   "gelato-connector": {
     "src": "/videos/terminal/gelato-connector.mp4",
     "command": "gelato-connector --help",
     "exitCode": 0,
     "durationMs": 199,
-    "bytes": 76433
+    "bytes": 76433,
+    "poster": "/videos/terminal/posters/gelato-connector.webp"
   },
   "agent-voice-call": {
     "src": "/videos/terminal/agent-voice-call.mp4",
     "command": "agent-voice-call --help",
     "exitCode": 0,
     "durationMs": 386,
-    "bytes": 74667
+    "bytes": 74667,
+    "poster": "/videos/terminal/posters/agent-voice-call.webp"
   },
   "pod-smart-router": {
     "src": "/videos/terminal/pod-smart-router.mp4",
     "command": "pod-smart-router --help",
     "exitCode": 0,
     "durationMs": 204,
-    "bytes": 72724
+    "bytes": 72724,
+    "poster": "/videos/terminal/posters/pod-smart-router.webp"
   },
   "digital-asset-forge": {
     "src": "/videos/terminal/digital-asset-forge.mp4",
     "command": "digital-asset-forge --help",
     "exitCode": 0,
     "durationMs": 170,
-    "bytes": 74904
+    "bytes": 74904,
+    "poster": "/videos/terminal/posters/digital-asset-forge.webp"
   },
   "pod-mockup-forge": {
     "src": "/videos/terminal/pod-mockup-forge.mp4",
     "command": "pod-mockup-forge --help",
     "exitCode": 0,
     "durationMs": 181,
-    "bytes": 81737
+    "bytes": 81737,
+    "poster": "/videos/terminal/posters/pod-mockup-forge.webp"
   },
   "pod-margin-sentinel": {
     "src": "/videos/terminal/pod-margin-sentinel.mp4",
     "command": "pod-margin-sentinel --help",
     "exitCode": 0,
     "durationMs": 168,
-    "bytes": 78997
+    "bytes": 78997,
+    "poster": "/videos/terminal/posters/pod-margin-sentinel.webp"
   },
   "audiocipher-stego-engine": {
     "src": "/videos/terminal/audiocipher-stego-engine.mp4",
     "command": "audiocipher-stego-engine --help",
     "exitCode": 0,
     "durationMs": 261,
-    "bytes": 87282
+    "bytes": 87282,
+    "poster": "/videos/terminal/posters/audiocipher-stego-engine.webp"
   },
   "cyber-turtle-studio": {
     "src": "/videos/terminal/cyber-turtle-studio.mp4",
     "command": "cyber-turtle-studio --help",
     "exitCode": 0,
     "durationMs": 412,
-    "bytes": 76628
+    "bytes": 76628,
+    "poster": "/videos/terminal/posters/cyber-turtle-studio.webp"
   },
   "datamosh-glitch-studio": {
     "src": "/videos/terminal/datamosh-glitch-studio.mp4",
     "command": "datamosh-glitch-studio --help",
     "exitCode": 0,
     "durationMs": 252,
-    "bytes": 78580
+    "bytes": 78580,
+    "poster": "/videos/terminal/posters/datamosh-glitch-studio.webp"
   },
   "nexus-3d-scene-studio": {
     "src": "/videos/terminal/nexus-3d-scene-studio.mp4",
     "command": "nexus-3d-scene-studio --help",
     "exitCode": 0,
     "durationMs": 549,
-    "bytes": 77567
+    "bytes": 77567,
+    "poster": "/videos/terminal/posters/nexus-3d-scene-studio.webp"
   },
   "ufo-sacred-geometry": {
     "src": "/videos/terminal/ufo-sacred-geometry.mp4",
     "command": "ufo-sacred-geometry --help",
     "exitCode": 0,
     "durationMs": 562,
-    "bytes": 81211
+    "bytes": 81211,
+    "poster": "/videos/terminal/posters/ufo-sacred-geometry.webp"
   },
   "likeness-desk": {
     "src": "/videos/terminal/likeness-desk.mp4",
     "command": "likeness-desk --help",
     "exitCode": 0,
     "durationMs": 247,
-    "bytes": 84579
+    "bytes": 84579,
+    "poster": "/videos/terminal/posters/likeness-desk.webp"
   },
   "osint-scout-skill": {
     "src": "/videos/terminal/osint-scout-skill.mp4",
     "command": "osint-scout-skill --help",
     "exitCode": 0,
     "durationMs": 270,
-    "bytes": 74310
+    "bytes": 74310,
+    "poster": "/videos/terminal/posters/osint-scout-skill.webp"
   },
   "zoth-osint": {
     "src": "/videos/terminal/zoth-osint.mp4",
     "command": "zoth-osint --help",
     "exitCode": 0,
     "durationMs": 363,
-    "bytes": 81623
+    "bytes": 81623,
+    "poster": "/videos/terminal/posters/zoth-osint.webp"
   },
   "zoth-bolt": {
     "src": "/videos/terminal/zoth-bolt.mp4",
     "command": "zoth-bolt --help",
     "exitCode": 0,
     "durationMs": 248,
-    "bytes": 89274
+    "bytes": 89274,
+    "poster": "/videos/terminal/posters/zoth-bolt.webp"
   },
   "zoth-civilization": {
     "src": "/videos/terminal/zoth-civilization.mp4",
     "command": "zoth-civilization --help",
     "exitCode": 0,
     "durationMs": 257,
-    "bytes": 77764
+    "bytes": 77764,
+    "poster": "/videos/terminal/posters/zoth-civilization.webp"
   },
   "storefront-catalog": {
     "src": "/videos/terminal/storefront-catalog.mp4",
     "command": "storefront-catalog --help",
     "exitCode": 0,
     "durationMs": 531,
-    "bytes": 56945
+    "bytes": 56945,
+    "poster": "/videos/terminal/posters/storefront-catalog.webp"
   },
   "shodan-surface-sentinel": {
     "src": "/videos/terminal/shodan-surface-sentinel.mp4",
     "command": "shodan-surface-sentinel --help",
     "exitCode": 0,
     "durationMs": 249,
-    "bytes": 76824
+    "bytes": 76824,
+    "poster": "/videos/terminal/posters/shodan-surface-sentinel.webp"
   },
   "ghidra-mcp-bridge": {
     "src": "/videos/terminal/ghidra-mcp-bridge.mp4",
     "command": "ghidra-mcp-bridge --help",
     "exitCode": 0,
     "durationMs": 449,
-    "bytes": 92341
+    "bytes": 92341,
+    "poster": "/videos/terminal/posters/ghidra-mcp-bridge.webp"
   },
   "zoth-ascii-magic": {
     "src": "/videos/terminal/zoth-ascii-magic.mp4",
     "command": "zoth-ascii-magic --help",
     "exitCode": 0,
     "durationMs": 266,
-    "bytes": 82891
+    "bytes": 82891,
+    "poster": "/videos/terminal/posters/zoth-ascii-magic.webp"
   },
   "yara-sigma-forge": {
     "src": "/videos/terminal/yara-sigma-forge.mp4",
     "command": "yara-sigma-forge --help",
     "exitCode": 0,
     "durationMs": 261,
-    "bytes": 84656
+    "bytes": 84656,
+    "poster": "/videos/terminal/posters/yara-sigma-forge.webp"
   },
   "reality-shader-forge": {
     "src": "/videos/terminal/reality-shader-forge.mp4",
     "command": "reality-shader-forge --help",
     "exitCode": 0,
     "durationMs": 266,
-    "bytes": 81875
+    "bytes": 81875,
+    "poster": "/videos/terminal/posters/reality-shader-forge.webp"
   },
   "producthunt-connector": {
     "src": "/videos/terminal/producthunt-connector.mp4",
     "command": "producthunt-connector --help",
     "exitCode": 0,
     "durationMs": 420,
-    "bytes": 79374
+    "bytes": 79374,
+    "poster": "/videos/terminal/posters/producthunt-connector.webp"
   },
   "zoth-relay": {
     "src": "/videos/terminal/zoth-relay.mp4",
     "command": "zoth-relay --help",
     "exitCode": 0,
     "durationMs": 217,
-    "bytes": 70954
+    "bytes": 70954,
+    "poster": "/videos/terminal/posters/zoth-relay.webp"
   },
   "zela-glasses-guide": {
     "src": "/videos/terminal/zela-glasses-guide.mp4",
     "command": "zela-glasses-guide --help",
     "exitCode": 0,
     "durationMs": 268,
-    "bytes": 70856
+    "bytes": 70856,
+    "poster": "/videos/terminal/posters/zela-glasses-guide.webp"
   },
   "zoth-bot": {
     "src": "/videos/terminal/zoth-bot.mp4",
     "command": "zoth-bot --help",
     "exitCode": 0,
     "durationMs": 377,
-    "bytes": 72009
+    "bytes": 72009,
+    "poster": "/videos/terminal/posters/zoth-bot.webp"
   },
   "zoth-bounty": {
     "src": "/videos/terminal/zoth-bounty.mp4",
     "command": "zoth-bounty --help",
     "exitCode": 0,
     "durationMs": 293,
-    "bytes": 74393
+    "bytes": 74393,
+    "poster": "/videos/terminal/posters/zoth-bounty.webp"
   },
   "zoth-scene-foundry": {
     "src": "/videos/terminal/zoth-scene-foundry.mp4",
     "command": "zoth-scene-foundry --help",
     "exitCode": 0,
     "durationMs": 256,
-    "bytes": 76124
+    "bytes": 76124,
+    "poster": "/videos/terminal/posters/zoth-scene-foundry.webp"
   },
   "zoth-math-pillar": {
     "src": "/videos/terminal/zoth-math-pillar.mp4",
     "command": "zoth-math-pillar --help",
     "exitCode": 0,
     "durationMs": 251,
-    "bytes": 38381
+    "bytes": 38381,
+    "poster": "/videos/terminal/posters/zoth-math-pillar.webp"
   },
   "zothos-lite": {
     "src": "/videos/terminal/zothos-lite.mp4",
     "command": "zothos-lite --help",
     "exitCode": 0,
     "durationMs": 254,
-    "bytes": 85714
+    "bytes": 85714,
+    "poster": "/videos/terminal/posters/zothos-lite.webp"
   },
   "zothnet": {
     "src": "/videos/terminal/zothnet.mp4",
     "command": "zothnet --help",
     "exitCode": 0,
     "durationMs": 24,
-    "bytes": 81510
+    "bytes": 81510,
+    "poster": "/videos/terminal/posters/zothnet.webp"
   },
   "creatorplaybooks": {
     "src": "/videos/terminal/creatorplaybooks.mp4",
     "command": "creatorplaybooks --help",
     "exitCode": 0,
     "durationMs": 30,
-    "bytes": 85362
+    "bytes": 85362,
+    "poster": "/videos/terminal/posters/creatorplaybooks.webp"
   },
   "zoth-obsidian-tracker": {
     "src": "/videos/terminal/zoth-obsidian-tracker.mp4",
     "command": "zoth-obsidian-tracker --help",
     "exitCode": 0,
     "durationMs": 322,
-    "bytes": 70432
+    "bytes": 70432,
+    "poster": "/videos/terminal/posters/zoth-obsidian-tracker.webp"
   },
   "zoth-x-connector": {
     "src": "/videos/terminal/zoth-x-connector.mp4",
     "command": "zoth-x-connector --help",
     "exitCode": 0,
     "durationMs": 147,
-    "bytes": 64117
+    "bytes": 64117,
+    "poster": "/videos/terminal/posters/zoth-x-connector.webp"
   },
   "zoth-egregore": {
     "src": "/videos/terminal/zoth-egregore.mp4",
     "command": "zoth-egregore --help",
     "exitCode": 0,
     "durationMs": 371,
-    "bytes": 61739
+    "bytes": 61739,
+    "poster": "/videos/terminal/posters/zoth-egregore.webp"
   },
   "zoth-bot-os": {
     "src": "/videos/terminal/zoth-bot-os.mp4",
     "command": "zoth-bot-os --help",
     "exitCode": 0,
     "durationMs": 26,
-    "bytes": 90050
+    "bytes": 90050,
+    "poster": "/videos/terminal/posters/zoth-bot-os.webp"
   },
   "zoth-autobot": {
     "src": "/videos/terminal/zoth-autobot.mp4",
     "command": "zoth-autobot --help",
     "exitCode": 0,
     "durationMs": 16,
-    "bytes": 115378
+    "bytes": 115378,
+    "poster": "/videos/terminal/posters/zoth-autobot.webp"
   }
 }

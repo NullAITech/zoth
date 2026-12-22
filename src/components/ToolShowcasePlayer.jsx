@@ -278,6 +278,7 @@ export function ToolShowcasePlayer({ tool, brief }) {
             <video
               key={termEntry.src}
               src={termEntry.src}
+              poster={termEntry.poster || undefined}
               controls
               playsInline
               preload="metadata"
