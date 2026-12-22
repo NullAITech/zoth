@@ -803,3 +803,120 @@ button { font-family: inherit; cursor: pointer; }
 .agent-chip-pantheon {
   background: var(--surface-2);
 }
+
+/* Multi-command executed log + lazy raw stdout inspector */
+.term-cmd-log {
+  border-top: 1px solid var(--border);
+  background: var(--surface);
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.term-cmd-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.term-cmd-row {
+  display: grid;
+  grid-template-columns: 24px minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+}
+.term-cmd-idx {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gold);
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, var(--border));
+  background: color-mix(in srgb, var(--gold) 10%, transparent);
+}
+.term-cmd-code {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-width: 0;
+}
+.term-cmd-meta {
+  font-size: 11.5px;
+  color: var(--ink-muted);
+  white-space: nowrap;
+}
+.term-cmd-copy {
+  padding: 4px 10px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.term-raw-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+.term-raw-panel {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 460px;
+  overflow-y: auto;
+}
+.term-raw-block {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #0C0C11;
+}
+.term-raw-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 12px;
+  font-size: 11.5px;
+  color: #E0BA44;
+  background: #16161F;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.22);
+}
+.term-raw-head span:last-child { color: #34D399; }
+.term-raw-pre {
+  margin: 0;
+  padding: 12px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.48;
+  color: #E8E4DA;
+  overflow-x: auto;
+  white-space: pre;
+}
+@media (max-width: 720px) {
+  .term-cmd-row {
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 6px 8px;
+  }
+  .term-cmd-code {
+    white-space: normal;
+    word-break: break-all;
+  }
+  .term-cmd-meta {
+    grid-column: 2;
+    font-size: 11px;
+  }
+  .term-cmd-copy {
+    grid-column: 2;
+    justify-self: start;
+  }
+}

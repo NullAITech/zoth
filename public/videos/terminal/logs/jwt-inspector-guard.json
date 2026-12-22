@@ -1,0 +1,27 @@
+{
+  "id": "jwt-inspector-guard",
+  "bin": "jwt-inspector-guard",
+  "commands": [
+    {
+      "command": "jwt-inspector-guard --version",
+      "exitCode": 0,
+      "durationMs": 135,
+      "totalLines": 1,
+      "stdout": "jwt-inspector-guard v2.7.0 (MCP Protocol 2024-11-05)"
+    },
+    {
+      "command": "jwt-inspector-guard samples",
+      "exitCode": 0,
+      "durationMs": 147,
+      "totalLines": 133,
+      "stdout": "\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502  \ud83d\udee1\ufe0f  JWT INSPECTOR GUARD v2.7.0                 \u2502\n\u2502  MCP Server, CLI & Security Auditor for JSON Web Tokens  \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\nJWT SAMPLES & CVE ATTACK CATALOG: (Category: all)\n\n  \u2022 Auth0 Standard RS256 Access Token [Identity Providers]\n    Standard OAuth2/OIDC RS256 access token issued by Auth0 with multi-audience claims and scopes.\n    Notes: Standard OAuth2/OIDC RS256 access token issued by Auth0 with multi-audience claims and scopes.\n    Token: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6Ik56UXpSVUpHUTBG...\n\n  \u2022 Firebase Authentication ID Token [Identity Providers]\n    Google Firebase user identity token with auth_time and email verification claims.\n    Notes: Google Firebase user identity token with auth_time and email verification claims.\n    Token: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImNiOGE4OWYwMTFk...\n\n  \u2022 Supabase Session Token (HS256) [Cloud & PaaS]\n    Supabase user session JWT with role='authenticated' and custom user metadata.\n    Notes: Supabase user session JWT with role='authenticated' and custom user metadata.\n    Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSI...\n\n  \u2022 GitHub App Installation JWT [Developer Platforms]\n    GitHub App authentication token used to generate installation access tokens.\n    Notes: GitHub App authentication token used to generate installation access tokens.\n    Token: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImFsZyI6IlJTMjU2In0.eyJp...\n\n  \u2022 AWS Cognito User Pool ID Token [Cloud & PaaS]\n    AWS Cognito OpenID Connect token containing user identity and custom attributes.\n    Notes: AWS Cognito OpenID Connect token containing user identity and custom attributes.\n    Token: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IkNPR05JVE9fS0VZ...\n\n  \u2022 AWS Cognito Access Token [Cloud & PaaS]\n    AWS Cognito OAuth2 bearer access token with client_id and scopes.\n    Notes: AWS Cognito OAuth2 bearer access token with client_id and scopes.\n    Token: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IkNPR05JVE9fS0VZ...\n\n  \u2022 Okta OAuth2 Access Token [Identity Providers]\n    Enterprise Okta authorization server access token with scp and uid claims.\n    Notes: Enterprise Okta authorization server access token with scp and uid claims.\n    Token: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IjF4MjlhYmNkZWZn...\n\n  \u2022 Microsoft Entra ID / Azure AD Access Token [Identity Providers]\n    Microsoft Graph API token containing tenant ID ('tid') and application roles.\n    Notes: Microsoft Graph API token containing tenant ID ('tid') and application roles.\n    Token: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsIng1dCI6ImFiY2RlZjEyMzQ1...\n\n  \u2022 Google OIDC Identity Token [Identity Providers]\n    Google Sign-In OpenID Connect identity token with azp and email claims.\n    Notes: Google Sign-In OpenID Connect identity token with azp and email claims.\n    Token: eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImY1MmFkYjY1NGZl...\n\n  \u2022 Hasura GraphQL Custom Claims Token [Developer Platforms]\n    JWT with custom 'https://hasura.io/jwt/claims' namespace for row-level permissions.\n    Notes: JWT with custom 'https://hasura.io/jwt/claims' namespace for row-level permissions.\n    Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyX2hhc3V...\n\n  \u2022 Stripe Webhook Event Signature Token [E-Commerce & APIs]\n    Stripe payment webhook verification token containing event metadata.\n    Notes: Stripe payment webhook verification token containing event metadata."
+    },
+    {
+      "command": "jwt-inspector-guard --status --json",
+      "exitCode": 0,
+      "durationMs": 231,
+      "totalLines": 12,
+      "stdout": "{\n  \"tool\": \"jwt-inspector-guard\",\n  \"version\": \"2.7.0\",\n  \"url\": \"http://127.0.0.1:8124/health\",\n  \"online\": true,\n  \"health\": {\n    \"status\": \"healthy\",\n    \"service\": \"jwt-inspector-guard\",\n    \"version\": \"2.7.0\",\n    \"sovereign\": true\n  }\n}"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "cyber-turtle-studio",
+  "bin": "cyber-turtle-studio",
+  "commands": [
+    {
+      "command": "cyber-turtle-studio --version",
+      "exitCode": 0,
+      "durationMs": 86,
+      "totalLines": 1,
+      "stdout": "cyber-turtle-studio 2.7.0"
+    },
+    {
+      "command": "cyber-turtle-studio presets",
+      "exitCode": 0,
+      "durationMs": 137,
+      "totalLines": 47,
+      "stdout": "\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n  \ud83d\udc22 Presets Catalog (28 Available)\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n  Categories: Fractals, Plants & Trees, Sacred Geometry, Space-Filling Curves, Techno & Circuit, Tiles & Kolam\n\n\n\u2500\u2500 Fractals \u2500\u2500\n  \u2022 cesaro_fractal           Ces\u00e0ro Torn Square (Intermediate) [cesaro, fractal, torn-square]\n  \u2022 koch_anti_snowflake      Koch Anti-Snowflake (Beginner) [fractal, inverted, snowflake]\n  \u2022 koch_snowflake           Koch Snowflake (Beginner) [fractal, classic, snowflake]\n  \u2022 levy_c_curve             L\u00e9vy C Curve (Intermediate) [fractal, levy, lace]\n  \u2022 quadratic_koch_island    Quadratic Koch Island (Minkowski) (Intermediate) [fractal, koch, minkowski]\n  \u2022 sierpinski_arrowhead     Sierpi\u0144ski Arrowhead Curve (Intermediate) [fractal, sierpinski, arrowhead]\n  \u2022 sierpinski_carpet        Sierpi\u0144ski Carpet (Advanced) [fractal, sierpinski, carpet]\n  \u2022 sierpinski_triangle      Sierpi\u0144ski Triangle (Beginner) [fractal, sierpinski, triangle]\n\n\u2500\u2500 Plants & Trees \u2500\u2500\n  \u2022 barnsley_fern            Barnsley Fern (L-System) (Intermediate) [plants, fern, barnsley]\n  \u2022 fractal_plant_e          Cyber Vines & Tendrils (Intermediate) [plants, vines, tendrils]\n  \u2022 fractal_plant_b          Fractal Bush (Intermediate) [plants, bush, shrub]\n  \u2022 mango_canopy             Mango Canopy Tree (Intermediate) [plants, tree, canopy]\n  \u2022 fractal_plant_a          Prusinkiewicz Classic Plant (Intermediate) [plants, prusinkiewicz, classic]\n  \u2022 pythagoras_tree          Pythagoras Tree (Intermediate) [tree, pythagoras, botany]\n  \u2022 fractal_plant_d          Stochastic Branching Tree (Advanced) [plants, stochastic, tree]\n  \u2022 fractal_plant_c          Wild Wheat / Grass Frond (Intermediate) [plants, wheat, grass]\n\n\u2500\u2500 Sacred Geometry \u2500\u2500\n  \u2022 cross_curve              Fractal Greek Cross (Beginner) [cross, greek-cross, symmetry]\n  \u2022 crystal_lattice          Hexagonal Crystal Lattice (Intermediate) [crystal, lattice, hexagonal]\n  \u2022 pentaplexity             Pentaplexity (Penrose 5-Fold) (Master) [penrose, pentagonal, sacred-geometry]\n\n\u2500\u2500 Space-Filling Curves \u2500\u2500\n  \u2022 gosper_curve             Gosper Flowsnake Curve (Advanced) [space-filling, gosper, flowsnake]\n  \u2022 dragon_curve             Heighway Dragon Curve (Intermediate) [space-filling, dragon, heighway]\n  \u2022 hilbert_curve            Hilbert Space-Filling Curve (Intermediate) [space-filling, hilbert, locality]\n  \u2022 moore_curve              Moore Space-Filling Curve (Intermediate) [space-filling, moore, hilbert]\n  \u2022 peano_curve              Peano Space-Filling Curve (Advanced) [space-filling, peano, classic]\n  \u2022 quadratic_gosper         Quadratic Gosper (E-Curve) (Advanced) [space-filling, labyrinth, gosper]\n  \u2022 terdragon                Terdragon Curve (Intermediate) [dragon, terdragon, tiling]\n\n\u2500\u2500 Techno & Circuit \u2500\u2500\n  \u2022 cyber_circuit_grid       Cyber Circuit Bus Matrix (Intermediate) [circuit, pcb, cyber]\n\n\u2500\u2500 Tiles & Kolam \u2500\u2500\n  \u2022 kolam_tile               Kolam Sacred Tile (Krishna Anklets) (Advanced) [kolam, sacred-geometry, indian-art]\n\nTip: Run `cyber-turtle-studio generate <id> -o art.svg` to render any preset."
+    },
+    {
+      "command": "cyber-turtle-studio platform",
+      "exitCode": 0,
+      "durationMs": 135,
+      "totalLines": 11,
+      "stdout": "\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n  \ud83d\udc22 System Diagnostics & Platform Telemetry\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n  \u2022 Operating System: LINUX (Win=False, Mac=False, Lin=True, Termux=False)\n  \u2022 Python Runtime:   Python 3.12.13\n  \u2022 ANSI Color:       Disabled\n  \u2022 Unicode Braille:  Supported\n  \u2022 Default Encoding: utf-8\n  \u2022 File System I/O:  Atomic Read/Write OK\n  \u2022 Preset Catalog:   28 presets registered across 6 categories\n  \u2022 Exporter Themes:  cyber_matrix, retro_amber, blueprint_cyan, sacred_gold, synthwave_neon, light_minimal, monochrome, stealth_dark"
+    }
+  ]
+}

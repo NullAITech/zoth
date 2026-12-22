@@ -1,0 +1,27 @@
+{
+  "id": "agent-mock-twin",
+  "bin": "agent-mock-twin",
+  "commands": [
+    {
+      "command": "agent-mock-twin --version",
+      "exitCode": 0,
+      "durationMs": 146,
+      "totalLines": 1,
+      "stdout": "agent-mock-twin 2.8.0"
+    },
+    {
+      "command": "agent-mock-twin status",
+      "exitCode": 0,
+      "durationMs": 140,
+      "totalLines": 11,
+      "stdout": "============================================================\n  AGENT MOCK TWIN v2.8.0 TELEMETRY SUMMARY\n============================================================\n  Daemon Endpoint:            http://127.0.0.1:8097 (LOCAL DB)\n  Total Requests Intercepted: 0\n  Total API Tokens Saved:     0\n  Estimated Cost Saved:       $0.0000 USD\n  Active Mock Routes:         0\n  Providers Indexed:          None\n  Average Simulated Latency:  0.0 ms\n============================================================"
+    },
+    {
+      "command": "agent-mock-twin --status --json",
+      "exitCode": 0,
+      "durationMs": 134,
+      "totalLines": 17,
+      "stdout": "{\n  \"service\": \"agent-mock-twin\",\n  \"version\": \"2.8.0\",\n  \"online\": false,\n  \"port\": 8097,\n  \"health\": null,\n  \"stats\": {\n    \"total_hits\": 0,\n    \"total_tokens_saved\": 0,\n    \"total_usd_saved\": 0.0,\n    \"avg_latency_ms\": 0.0,\n    \"routes_count\": 0,\n    \"providers\": [],\n    \"matches_by_type\": {},\n    \"hits_by_provider\": {}\n  }\n}"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "storefront-catalog",
+  "bin": "storefront-catalog",
+  "commands": [
+    {
+      "command": "storefront-catalog --version",
+      "exitCode": 0,
+      "durationMs": 161,
+      "totalLines": 1,
+      "stdout": "storefront-catalog 2.6.0"
+    },
+    {
+      "command": "storefront-catalog --status --json",
+      "exitCode": 0,
+      "durationMs": 179,
+      "totalLines": 10,
+      "stdout": "{\n  \"service\": \"storefront-catalog\",\n  \"version\": \"2.6.0\",\n  \"status\": \"ready\",\n  \"store_name\": \"YourDigitalSpace\",\n  \"default_port\": 8143,\n  \"local_url\": \"http://127.0.0.1:8143\",\n  \"total_listings\": 10,\n  \"blended_margin\": 62.6\n}"
+    },
+    {
+      "command": "storefront-catalog --status",
+      "exitCode": 0,
+      "durationMs": 164,
+      "totalLines": 1,
+      "stdout": "storefront-catalog v2.6.0 | YourDigitalSpace | 10 listings | Blended margin: 62.6% | Port: 8143"
+    }
+  ]
+}

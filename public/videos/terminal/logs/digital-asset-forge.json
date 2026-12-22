@@ -1,0 +1,27 @@
+{
+  "id": "digital-asset-forge",
+  "bin": "digital-asset-forge",
+  "commands": [
+    {
+      "command": "digital-asset-forge --version",
+      "exitCode": 0,
+      "durationMs": 136,
+      "totalLines": 1,
+      "stdout": "digital-asset-forge 2.6.0"
+    },
+    {
+      "command": "digital-asset-forge status",
+      "exitCode": 0,
+      "durationMs": 194,
+      "totalLines": 1,
+      "stdout": "Digital Asset Forge v2.6.0 | Status: ready | Daemon :8118: ONLINE | Ratios: 5 | MCP Tools: 6"
+    },
+    {
+      "command": "digital-asset-forge guide",
+      "exitCode": 0,
+      "durationMs": 144,
+      "totalLines": 53,
+      "stdout": "# CELESTIAL OBSIDIAN HORIZON \u2014 PRINTING & FRAMING GUIDE\nThank you for supporting NullAI Studio! Below is your comprehensive guide to getting museum-quality prints from your digital download files.\n\n---\n\n## 1. WHAT FILES ARE INCLUDED?\nYour download includes 5 ultra-high-resolution (300 DPI) JPEG files, each precisely cropped to standard aspect ratio families:\n\n| Ratio File | Max Print Size (300 DPI) | Supported Frame Sizes |\n| :--- | :--- | :--- |\n| **2:3 Ratio** | 24\" x 36\" (60x90 cm) | 4x6, 6x9, 8x12, 10x15, 12x18, 16x24, 20x30, 24x36 inches |\n| **3:4 Ratio** | 18\" x 24\" (45x60 cm) | 6x8, 9x12, 12x16, 15x20, 18x24 inches |\n| **4:5 Ratio** | 16\" x 20\" (40x50 cm) | 4x5, 8x10, 12x15, 16x20 inches (Standard Tabletop & Wall) |\n| **11:14 Ratio**| 11\" x 14\" (28x35 cm) | 11x14, 22x28 inches |\n| **ISO Series** | A1 (59.4 x 84.1 cm) | A1, A2, A3, A4, A5, 5x7 inches |\n\n> **Pro Tip:** You do not need a separate file for every size. The largest file in each ratio folder can be scaled down to any smaller size within that ratio with ZERO loss of clarity.\n\n---\n\n## 2. WHERE TO PRINT\n\n### Option A: Online Fine Art Print Labs (Recommended for Best Quality)\n- **United States & Canada:** Mpix, FinerWorks, Gelato, Shutterfly, Nations Photo Lab\n- **United Kingdom & Europe:** Gelato, theprintspace, Whitewall, Photobox\n- **Australia & New Zealand:** Gelato, RGB Digital, Canvas Factory\n\n### Option B: Local In-Store Print Providers (Fast Same-Day Pickup)\n- **US:** Walgreens, CVS, Staples, Office Depot, FedEx Office\n- **UK:** Boots Photo, Snappy Snaps, Ryman\n- **Australia:** Officeworks, Kmart Photo\n\n### Option C: Home Printing\n- Set your printer quality setting to **\"High / Best Photo\"**.\n- Ensure scaling is set to **\"100% / Actual Size\"** (do NOT select \"Fit to Page\").\n\n---\n\n## 3. RECOMMENDED PAPER & FINISH\nFor fine art prints, paper selection defines 80% of the perceived quality:\n- **Heavyweight Matte Paper (200\u2013300 gsm):** Best overall choice. Zero glare, smooth velvety texture, and rich deep contrast.\n- **Fine Art Cotton Rag / Gicl\u00e9e Paper:** Premium archival finish for luxury gallery aesthetics.\n- **Semi-Gloss / Lustre:** Ideal if your art features high-contrast neon or deep photographic blacks.\n- *Avoid:* Standard copy paper (too thin, buckles under ink) or ultra-glossy plastic paper (catches glare under glass frames).\n\n---\n\n## 4. FRAMING & DISPLAY\n- Standard frames matching these dimensions are readily available at IKEA, Target, Amazon, West Elm, and CB2.\n- For a high-end designer look, choose a frame with a white bevel-cut mat board (e.g. framing an 8x10 print inside an 11x14 matted frame).\n\n---\n\u00a9 NullAI Studio \u2022 For personal display use only."
+    }
+  ]
+}

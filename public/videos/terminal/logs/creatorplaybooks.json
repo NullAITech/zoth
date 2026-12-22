@@ -1,0 +1,27 @@
+{
+  "id": "creatorplaybooks",
+  "bin": "creatorplaybooks",
+  "commands": [
+    {
+      "command": "creatorplaybooks --version",
+      "exitCode": 0,
+      "durationMs": 4,
+      "totalLines": 1,
+      "stdout": "creatorplaybooks 1.1.0"
+    },
+    {
+      "command": "creatorplaybooks --help",
+      "exitCode": 0,
+      "durationMs": 5,
+      "totalLines": 14,
+      "stdout": "CreatorPlaybooks v1.1.0 \u2014 Local Playbook Workstation & JSON API (:5185)\n\nUsage:\n  creatorplaybooks serve        Start hardened loopback server on http://127.0.0.1:5185\n  creatorplaybooks desktop      Ensure :5185 server is running and open in browser\n  creatorplaybooks --status     Print human-readable status and dataset counts\n  creatorplaybooks --json       Print machine-readable JSON telemetry (zero PII paths)\n  creatorplaybooks --version    Print version (1.1.0)\n  creatorplaybooks --help       Show this help text\n\nCompanion TUI:\n  creatorplaybooks-tui          Unicode U+2800 Braille terminal playbook browser\n  creatorplaybooks-tui --once   Render one non-interactive Braille snapshot\n  creatorplaybooks-tui --json   Output dataset & live status JSON"
+    },
+    {
+      "command": "creatorplaybooks --status --json",
+      "exitCode": 0,
+      "durationMs": 26,
+      "totalLines": 2,
+      "stdout": "CreatorPlaybooks v1.1.0: IDLE (start with: creatorplaybooks serve)\nInstall root: ~/NullAITech/creatorplaybooks"
+    }
+  ]
+}

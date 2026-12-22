@@ -1,0 +1,27 @@
+{
+  "id": "deepsearch-research-agent",
+  "bin": "deepsearch-research-agent",
+  "commands": [
+    {
+      "command": "deepsearch-research-agent --version",
+      "exitCode": 0,
+      "durationMs": 88,
+      "totalLines": 1,
+      "stdout": "deepsearch-research-agent 2.7.0"
+    },
+    {
+      "command": "deepsearch-research-agent --help",
+      "exitCode": 0,
+      "durationMs": 214,
+      "totalLines": 24,
+      "stdout": "usage: deepsearch [-h] [-v] [--no-color]\n                  {research,plan,fetch,corroborate,provenance,graph,serve,mcp,platform,doctor,diagnostics,test}\n                  ...\n\nAutonomous Multi-Perspective Deep Research & Verification Agent\n\npositional arguments:\n  {research,plan,fetch,corroborate,provenance,graph,serve,mcp,platform,doctor,diagnostics,test}\n                        Available subcommands\n    research            Execute multi-perspective deep research\n    plan                Generate research execution plan with sub-queries\n    fetch               Fetch URL and extract clean text/markdown\n    corroborate         Cross-validate claims across sources\n    provenance (graph)  Analyze evidence provenance and detect circular citations\n    serve               Start DeepSearch Research Studio Web UI & Hardened REST API\n    mcp                 Run Model Context Protocol (MCP) server over stdio\n    platform (doctor, diagnostics)\n                        Run multi-OS platform diagnostics\n    test                Run internal self-diagnostics and verification tests\n\noptions:\n  -h, --help            show this help message and exit\n  -v, --version         show program's version number and exit\n  --no-color            Disable ANSI colored output"
+    },
+    {
+      "command": "deepsearch-research-agent platform",
+      "exitCode": 0,
+      "durationMs": 420,
+      "totalLines": 33,
+      "stdout": "=== DeepSearch Platform Diagnostics ===\n\nAgent Runtime:\n  Name:             deepsearch-research-agent\n  Version:          2.6.0\n  MCP Protocol:     2024-11-05\n  Dependencies:     Zero external runtime dependencies (Pure Python Stdlib)\n\nSystem & Hardware:\n  Operating System: Linux (6.12.111+deb13-amd64)\n  Architecture:     x86_64\n  CPU Cores:        12\n  Hostname:         zothos\n  File Encoding:    utf-8\n\nPython Environment:\n  Version:          3.12.13\n  Executable:       /opt/zothos-ai-env/bin/python3\n\nNetwork Readiness:\n  DNS Resolution:   ONLINE\n  HTTP Connectivity:ONLINE (190.53 ms)\n\nRegistered MCP Tools:\n  \u2713 deepsearch_plan: Structured multi-angle investigative planning\n  \u2713 deepsearch_execute: Autonomous multi-perspective deep research synthesis\n  \u2713 deepsearch_fetch: Clean HTML/Markdown content extraction without headless browser overhead\n  \u2713 deepsearch_corroborate: Multi-source cross-validation and consensus scoring\n  \u2713 deepsearch_evidence_graph: Evidence provenance graph, circular citation detection, and authority propagation\n  \u2713 deepsearch_export_report: Export to Markdown, Material 3 HTML, and JSON formats\n  \u2713 deepsearch_get_diagnostics: Full system readiness and environment diagnostics\n\n\u2713 All platform subsystems verified and operational."
+    }
+  ]
+}

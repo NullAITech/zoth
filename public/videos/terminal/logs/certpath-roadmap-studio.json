@@ -1,0 +1,27 @@
+{
+  "id": "certpath-roadmap-studio",
+  "bin": "certpath-roadmap-studio",
+  "commands": [
+    {
+      "command": "certpath-roadmap-studio --version",
+      "exitCode": 0,
+      "durationMs": 91,
+      "totalLines": 1,
+      "stdout": "certpath-roadmap-studio v2.6.0"
+    },
+    {
+      "command": "certpath-roadmap-studio stats",
+      "exitCode": 0,
+      "durationMs": 256,
+      "totalLines": 29,
+      "stdout": "\ud83d\udcca CertPath Catalog Statistics & DAG Telemetry:\n\n  \u2022 Total Certifications: 137\n  \u2022 Unique Skills Indexed: 414\n  \u2022 Average Study Hours: 89.8h per credential\n  \u2022 Average Exam Fee: $214.94 USD\n  \u2022 Free Credentials: 4 credentials\n  \u2022 DAG Acyclicity: Valid DAG (Strictly Acyclic)\n  \u2022 Root Entry Points: 27 certs with no prerequisites\n  \u2022 Capstone Credentials: 52 terminal certs\n\n\ud83d\udcc1 Category Distribution:\n  Cloud Computing           :  27  \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\n  Cyber Security            :  26  \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\n  Software Development      :  23  \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\n  Data Science              :  19  \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\n  IT Management & Support   :  17  \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\n  AI Development            :  15  \u2588\u2588\u2588\u2588\u2588\u2588\u2588\n  Web Development           :  10  \u2588\u2588\u2588\u2588\u2588\n\n\ud83c\udfe2 Top Providers:\n  Microsoft                 :  12  \u2588\u2588\u2588\u2588\u2588\u2588\n  CompTIA                   :   9  \u2588\u2588\u2588\u2588\n  Amazon Web Services       :   8  \u2588\u2588\u2588\u2588\n  Google Cloud              :   8  \u2588\u2588\u2588\u2588\n  Google / Coursera         :   6  \u2588\u2588\u2588\n  ISACA                     :   4  \u2588\u2588\n  ISC2                      :   4  \u2588\u2588\n  freeCodeCamp              :   4  \u2588\u2588"
+    },
+    {
+      "command": "certpath-roadmap-studio roles",
+      "exitCode": 0,
+      "durationMs": 234,
+      "totalLines": 14,
+      "stdout": "\ud83d\udcbc Career Role Templates (8 Archetypes):\n\nRole ID                   | Title                                     | Category             | Target Certs                                                  | Target Level\n--------------------------+-------------------------------------------+----------------------+---------------------------------------------------------------+-------------\ncloud_security_architect  | Cloud Security Architect                  | Cloud Computing      | cloud-azure-az500, cyber-google-cloud-security, cyber-ccsp... | Advanced    \nai_ml_engineer            | AI & Machine Learning Engineer            | AI Development       | ai-deep-learning, ai-google-ml, ai-aws-ml-specialty           | Advanced    \nfullstack_devops_lead     | Fullstack DevOps Lead                     | Software Development | web-fullstack-open, cloud-cka, cloud-terraform-associate      | Advanced    \npenetration_tester        | Offensive Security & Penetration Tester   | Cyber Security       | cyber-oscp, cyber-pentest-plus, cyber-htb-cpst...             | Advanced    \ndata_platform_architect   | Data Platform Architect                   | Data Science         | data-databricks-de, data-gcp-data-engineer, data-snowpro-core | Advanced    \nsoc_analyst               | SOC Security Analyst & Incident Responder | Cyber Security       | cyber-cysa-plus, cyber-gcih, cyber-cfr                        | Intermediate\ncloud_solutions_architect | Enterprise Cloud Solutions Architect      | Cloud Computing      | cloud-aws-pro, cloud-terraform-associate, cloud-gcp-ace       | Advanced    \ndevops_platform_engineer  | DevOps & Platform Engineer                | Cloud Computing      | cloud-cka, cloud-ckad, cloud-terraform-associate              | Advanced    \n\nTip: Run 'certpath plan --role <role_id>' to generate a full roadmap."
+    }
+  ]
+}

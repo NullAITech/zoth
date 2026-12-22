@@ -1,0 +1,27 @@
+{
+  "id": "zoth-ascii-magic",
+  "bin": "zoth-ascii-magic",
+  "commands": [
+    {
+      "command": "zoth-ascii-magic --version",
+      "exitCode": 0,
+      "durationMs": 87,
+      "totalLines": 1,
+      "stdout": "zoth-ascii-magic 2.7.0"
+    },
+    {
+      "command": "zoth-ascii-magic --help",
+      "exitCode": 0,
+      "durationMs": 88,
+      "totalLines": 27,
+      "stdout": "usage: zoth-ascii-magic [-h] [--version] [--status] [-i IMAGE]\n                        [-p {cyberBust,liquidChrome,torus4d,merkaba,datamosh,radar,sigil}]\n                        [-m {ascii,braille,bayer4,bayer8,blocks,katakana,newsprint,hex}]\n                        [-t {gold,amber,emerald,cyan,crimson,neon}] [-c COLS] [--no-edge] [--no-color]\n                        [--html] [--svg] [--json] [--serve PORT]\n\nZoth ASCII Magic CLI (v2.7.0) \u2014 Image & 3D to TrueColor ASCII, Bayer Dither & SVG\n\noptions:\n  -h, --help            show this help message and exit\n  --version             show program's version number and exit\n  --status              Print status manifest JSON and exit\n  -i IMAGE, --image IMAGE\n                        Path to input image (PNG/JPG/WebP)\n  -p {cyberBust,liquidChrome,torus4d,merkaba,datamosh,radar,sigil}, --preset {cyberBust,liquidChrome,torus4d,merkaba,datamosh,radar,sigil}\n                        Procedural 3D SDF shader preset\n  -m {ascii,braille,bayer4,bayer8,blocks,katakana,newsprint,hex}, --mode {ascii,braille,bayer4,bayer8,blocks,katakana,newsprint,hex}\n                        Glyph quantizer ramp\n  -t {gold,amber,emerald,cyan,crimson,neon}, --tube {gold,amber,emerald,cyan,crimson,neon}\n                        CRT Phosphor tube palette\n  -c COLS, --cols COLS  Output matrix width in columns\n  --no-edge             Disable Sobel directional edge glyphs\n  --no-color            Disable 24-bit TrueColor ANSI escape codes\n  --html                Output standalone HTML <pre> block\n  --svg                 Output scalable vector SVG markup\n  --json                Output JSON descriptor payload\n  --serve PORT          Launch local Zoth ASCII Magic Web Studio on 127.0.0.1:PORT"
+    },
+    {
+      "command": "zoth-ascii-magic --status --json",
+      "exitCode": 0,
+      "durationMs": 85,
+      "totalLines": 35,
+      "stdout": "{\n  \"tool\": \"zoth-ascii-magic\",\n  \"version\": \"2.7.0\",\n  \"status\": \"ready\",\n  \"port\": 8132,\n  \"local_url\": \"http://127.0.0.1:8132\",\n  \"studio_url\": \"https://zoth.nullai.tech/tools/zoth-ascii-magic\",\n  \"quantizers\": [\n    \"ascii\",\n    \"braille\",\n    \"bayer4\",\n    \"bayer8\",\n    \"blocks\",\n    \"katakana\",\n    \"newsprint\",\n    \"hex\"\n  ],\n  \"palettes\": [\n    \"gold\",\n    \"amber\",\n    \"emerald\",\n    \"cyan\",\n    \"crimson\",\n    \"neon\"\n  ],\n  \"presets\": [\n    \"cyberBust\",\n    \"liquidChrome\",\n    \"torus4d\",\n    \"merkaba\",\n    \"datamosh\",\n    \"radar\",\n    \"sigil\"\n  ]\n}"
+    }
+  ]
+}

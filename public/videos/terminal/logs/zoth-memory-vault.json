@@ -1,0 +1,27 @@
+{
+  "id": "zoth-memory-vault",
+  "bin": "zoth-memory-vault",
+  "commands": [
+    {
+      "command": "zoth-memory-vault stats",
+      "exitCode": 0,
+      "durationMs": 1794,
+      "totalLines": 15,
+      "stdout": "Chronicle Vault \u2014 24,283 conversations | 448,295 messages | avg friction 1.2/100\n  Corrections: 762 | Agent Fluff: 62 | Stall Chains: 5,304 | Active Rules: 9\n  - AGY Prompt History      :   66 convs,     561 msgs\n  - AGY Transcripts         : 3568 convs,  176416 msgs\n  - Hermes (colibri)        :   15 convs,      26 msgs\n  - Hermes (colibri-64k)    :   14 convs,      24 msgs\n  - Hermes (main)           : 13416 convs,  239224 msgs\n  - Hermes Webchat          :    1 convs,      26 msgs\n  - Hermes (zoth)           :  152 convs,     446 msgs\n  - Hermes (zoth-auditor)   :   34 convs,    1598 msgs\n  - Hermes (zoth-builder)   :   44 convs,    1957 msgs\n  - Hermes (zoth-free-scout):   32 convs,     499 msgs\n  - Hermes (zoth-growth)    :   32 convs,     933 msgs\n  - Meta Muse Code Sessions : 6908 convs,   25649 msgs\n  - Muse TUI Prompt History :    1 convs,     936 msgs"
+    },
+    {
+      "command": "zoth-memory-vault categories",
+      "exitCode": 0,
+      "durationMs": 334,
+      "totalLines": 16,
+      "stdout": "=== Domains ===\n  Hardware & Mobile       : 11955 convs (avg friction 0.6)\n  Hermes & Agent Fleet    : 6981 convs (avg friction 1.6)\n  OS, Infra & DevOps      : 2638 convs (avg friction 1.5)\n  General & Quick Ops     :  931 convs (avg friction 3.9)\n  Web & UI Craft          :  682 convs (avg friction 1.4)\n  Commerce & Growth       :  484 convs (avg friction 1.6)\n  Zoth Studio & Arsenal   :  235 convs (avg friction 4.9)\n  Security & Recon        :  161 convs (avg friction 4.3)\n  Media, Motion & 3D      :  142 convs (avg friction 4.3)\n  Research & Strategy     :   74 convs (avg friction 7.8)\n=== Outcomes ===\n  Exploratory / Short     : 17140 convs (avg friction 0.0)\n  Clean Ship              : 6624 convs (avg friction 1.6)\n  Resolved After Redirect :  327 convs (avg friction 16.2)\n  High-Friction / Stalled :  192 convs (avg friction 72.7)"
+    },
+    {
+      "command": "zoth-memory-vault patterns",
+      "exitCode": 0,
+      "durationMs": 135,
+      "totalLines": 24,
+      "stdout": "[user          |friction] Course-Correction & Redirect Turns \u2014 410 hits across 34 sessions (impact 100.0, status=new)\n   Shift: Convert your top recurring corrections into short, testable acceptance criteria at the top of a task (or permanent lines in USER.md / AGY rules).\n[user          |watch   ] Repeated Standing Directives \u2014 4,259 hits across 191 sessions (impact 100.0, status=new)\n   Shift: Consolidate these recurring directives into a single shared canonical rules file loaded by both Hermes (MEMORY.md/USER.md) and AGY.\n[user          |watch   ] Multi-Ask Prompt Stacking \u2014 4,423 hits across 384 sessions (impact 100.0, status=new)\n   Shift: Keep the rich context, but close multi-part prompts with a 3-bullet numbered checklist ('Done = 1, 2, 3') so the agent treats every item as a gate.\n[user          |strength] High-Leverage Prompting Wins \u2014 201 hits across 201 sessions (impact 100.0, status=new)\n   Shift: Reuse these prompt structures as lightweight templates for recurring tasks (bug triage, UI polish, service audits).\n[agent         |remove  ] Stalling / Over-Probing Chains \u2014 4,832 hits across 495 sessions (impact 100.0, status=new)\n   Shift: Batch initial discovery into 1\u20132 parallel turns, then transition immediately to implementing the fix and verifying once.\n[agent         |watch   ] Wall-of-Text Response Bloat \u2014 621 hits across 223 sessions (impact 100.0, status=new)\n   Shift: Default to concise bullet summaries (What changed, Verification result, Next step) unless deep documentation is explicitly requested.\n[sustainability|watch   ] Late-Night Marathon Friction Windows \u2014 374 hits across 374 sessions (impact 100.0, status=new)\n   Shift: Use late-night windows for autonomous batch runs or clear checklists \u2014 save architectural refactors and live deployments for rested hours.\n[agent         |remove  ] Tool-Call Error & Retry Loops \u2014 50 hits across 22 sessions (impact 60.8, status=new)\n   Shift: Enforce a 2-strike rule: after 2 consecutive tool failures on the same step, stop, read the exact error, and change strategy instead of retrying.\n[rhetoric      |remove  ] Marketing Hype & AI-Slop Adjectives \u2014 45 hits across 23 sessions (impact 59.2, status=new)\n   Shift: Replace adjectives with concrete facts: latency numbers, offline/local guarantees, exact capabilities.\n[sustainability|watch   ] Rapid Multi-Project Context Switching \u2014 8 hits across 8 sessions (impact 16.0, status=new)\n   Shift: Anchor each block to 1\u20132 primary repos (matching your one-tool-at-a-time protocol) and park side ideas in the Vault Rules/Notes queue.\n[agent         |remove  ] Premature 'Done / Fixed' Claims \u2014 1 hits across 1 sessions (impact 2.0, status=new)\n   Shift: Require every agent to cite the exact command output, HTTP status, or screenshot check that proved the fix before using completion language.\n[agent         |remove  ] Apology Loops Without Root-Cause Fix \u2014 1 hits across 1 sessions (impact 2.0, status=new)\n   Shift: Ban filler apologies across all agent system prompts. Replace with: 'Root cause: X. Fix applied: Y. Verified: Z.'"
+    }
+  ]
+}

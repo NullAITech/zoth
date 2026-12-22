@@ -1,0 +1,27 @@
+{
+  "id": "vector-search-engine",
+  "bin": "vector-search-engine",
+  "commands": [
+    {
+      "command": "vector-search-engine --version",
+      "exitCode": 0,
+      "durationMs": 3,
+      "totalLines": 1,
+      "stdout": "vector-search-engine v2.5.0 (HNSW Vector Database & Okapi BM25 Hybrid Studio)"
+    },
+    {
+      "command": "vector-search-engine list",
+      "exitCode": 0,
+      "durationMs": 97,
+      "totalLines": 4,
+      "stdout": "\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n  Vector Collections in '/home/zoth/.vector_store'\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\u2139 No vector collections found. Create one with: vector-search create <name> --dim 64"
+    },
+    {
+      "command": "vector-search-engine diagnostics",
+      "exitCode": 0,
+      "durationMs": 342,
+      "totalLines": 25,
+      "stdout": "\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n  System & Multi-OS Engine Diagnostics\n\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n\n\u25c6 Operating System & Architecture\n  OS Name             : Linux\n  Is Linux            : True\n  Is macOS            : False\n  Is Windows          : False\n  Is Android Termux   : False\n  64-bit Platform     : True\n  CPU Machine         : x86_64\n  Byte Order          : little\n  Python Version      : 3.12.13\n\n\n\u25c6 Vector Engine & Arithmetic Throughput\n  Cosine Similarity QPS        : 137,242 ops/sec\n  Euclidean Distance QPS       : 197,937 ops/sec\n  SQ8 Quantization MSE         : 0.00000463 (Error < 0.001%)\n  Binary Quantization Cosine   : 0.8967\n  Storage Directory            : /home/zoth/.vector_store\n  Directory Writable           : Yes (Atomic I/O ready)\n\n\u2714 All system diagnostics passed successfully!"
+    }
+  ]
+}

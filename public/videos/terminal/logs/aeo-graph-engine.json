@@ -1,0 +1,27 @@
+{
+  "id": "aeo-graph-engine",
+  "bin": "aeo-graph-engine",
+  "commands": [
+    {
+      "command": "aeo-graph-engine --version",
+      "exitCode": 0,
+      "durationMs": 85,
+      "totalLines": 1,
+      "stdout": "aeo-graph-engine v2.1.0"
+    },
+    {
+      "command": "aeo-graph-engine platform",
+      "exitCode": 0,
+      "durationMs": 247,
+      "totalLines": 12,
+      "stdout": "============================================================\n\ud83c\udf10 AEO GRAPH ENGINE \u2014 PLATFORM COMPATIBILITY INFO\n============================================================\n  \u2022 Environment:           LINUX\n  \u2022 Operating System:      Linux (posix)\n  \u2022 OS Release:            6.12.111+deb13-amd64\n  \u2022 Python Version:        3.12.13 (CPython)\n  \u2022 Default Encoding:      utf-8\n  \u2022 Filesystem Encoding:   utf-8\n  \u2022 Termux Android:        No\n  \u2022 Windows Subsystem/WSL: No\n============================================================"
+    },
+    {
+      "command": "aeo-graph-engine --dry-run --niche developer_tools",
+      "exitCode": 0,
+      "durationMs": 231,
+      "totalLines": 1,
+      "stdout": "[DRY-RUN] Would generate AEO bundle in /home/zoth/NullAITech/aeo-graph-engine/dist with preset 'developer_tools'"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "pwa-manifest-builder",
+  "bin": "pwa-manifest-builder",
+  "commands": [
+    {
+      "command": "pwa-manifest-builder diagnostics",
+      "exitCode": 0,
+      "durationMs": 193,
+      "totalLines": 24,
+      "stdout": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\n\u2551                 PWA MANIFEST BUILDER SYSTEM DIAGNOSTICS                \u2551\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d\n\n\u25cf PWA Builder Core:\n  \u2022 Version:         0.1.0\n  \u2022 License:         MIT\n  \u2022 MCP Protocol:    2024-11-05\n  \u2022 Templates:       14 presets loaded\n\n\u25cf Operating System & Hardware:\n  \u2022 Platform:        Linux (x86_64)\n  \u2022 System Type:     Linux/POSIX\n\n\u25cf Python Runtime:\n  \u2022 Python:          3.12.13\n  \u2022 Binary:          /opt/zothos-ai-env/bin/python3\n\n\u25cf Terminal & Capabilities:\n  \u2022 Color Support:   DISABLED\n  \u2022 Output Encoding: utf-8\n  \u2022 TTY Attached:    False\n\n\u2714 System is fully configured and operational."
+    },
+    {
+      "command": "pwa-manifest-builder --status --json",
+      "exitCode": 0,
+      "durationMs": 55,
+      "totalLines": 18,
+      "stdout": "{\n  \"id\": \"pwa-manifest-builder\",\n  \"repo\": \"pwa-manifest-builder\",\n  \"name\": \"PWA Manifest Studio\",\n  \"version\": \"2.5.0\",\n  \"category\": \"Autonomous Web\",\n  \"installed\": true,\n  \"repo_path\": \"/home/zoth/NullAITech/pwa-manifest-builder\",\n  \"native_cli\": \"/home/zoth/NullAITech/pwa-manifest-builder/src/pwa_manifest_builder/cli.py\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/pwa-manifest-builder\",\n  \"local_endpoint\": \"http://127.0.0.1:8100\",\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "pwa-manifest-builder --status",
+      "exitCode": 0,
+      "durationMs": 55,
+      "totalLines": 5,
+      "stdout": "\u2726 PWA Manifest Studio (v2.5.0) \u2014 [Autonomous Web]\n  Repository : /home/zoth/NullAITech/pwa-manifest-builder\n  Workbench  : http://127.0.0.1:3000/tools/pwa-manifest-builder\n  Local Port : http://127.0.0.1:8100\n  Access     : 100% Free & Open Access (\u2615 https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X | \u25ce GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK)"
+    }
+  ]
+}

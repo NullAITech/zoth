@@ -1,0 +1,27 @@
+{
+  "id": "shodan-surface-sentinel",
+  "bin": "shodan-surface-sentinel",
+  "commands": [
+    {
+      "command": "shodan-surface-sentinel --version",
+      "exitCode": 0,
+      "durationMs": 92,
+      "totalLines": 1,
+      "stdout": "shodan-surface-sentinel v3.5.0"
+    },
+    {
+      "command": "shodan-surface-sentinel --status --json",
+      "exitCode": 0,
+      "durationMs": 125,
+      "totalLines": 25,
+      "stdout": "{\n  \"id\": \"shodan-surface-sentinel\",\n  \"repo\": \"shodan-surface-sentinel\",\n  \"name\": \"Shodan Attack Surface Sentinel\",\n  \"version\": \"3.5.0\",\n  \"category\": \"Security & Enclave\",\n  \"installed\": true,\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/shodan-surface-sentinel\",\n  \"local_endpoint\": \"http://127.0.0.1:8130\",\n  \"daemon_active\": true,\n  \"daemon_telemetry\": {\n    \"status\": \"healthy\",\n    \"service\": \"shodan-surface-sentinel\",\n    \"version\": \"3.5.0\",\n    \"engine\": \"Shodan InternetDB Zero-Egress Sentinel\",\n    \"port\": 8130,\n    \"uptime_seconds\": 246192.71,\n    \"access\": \"100% Free & Open-Access (Zero Paywalls)\"\n  },\n  \"license\": \"MIT (100% Free & Open-Source)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "shodan-surface-sentinel --status",
+      "exitCode": 0,
+      "durationMs": 94,
+      "totalLines": 6,
+      "stdout": "Shodan Attack Surface Sentinel (v3.5.0) \u2014 [Security & Enclave]\n  Workbench  : http://127.0.0.1:3000/tools/shodan-surface-sentinel\n  Local Port : http://127.0.0.1:8130\n  Daemon     : ONLINE (Live)\n  Engine     : Shodan InternetDB Zero-Egress Sentinel (Uptime: 246192.81s)\n  Access     : 100% Free & Open-Source (https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)"
+    }
+  ]
+}

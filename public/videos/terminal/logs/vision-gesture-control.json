@@ -1,0 +1,27 @@
+{
+  "id": "vision-gesture-control",
+  "bin": "vision-gesture-control",
+  "commands": [
+    {
+      "command": "vision-gesture-control --version",
+      "exitCode": 0,
+      "durationMs": 59,
+      "totalLines": 1,
+      "stdout": "vision-gesture-control v2.5.0"
+    },
+    {
+      "command": "vision-gesture-control --status --json",
+      "exitCode": 0,
+      "durationMs": 55,
+      "totalLines": 18,
+      "stdout": "{\n  \"id\": \"vision-gesture-control\",\n  \"repo\": \"vision-gesture-control\",\n  \"name\": \"Vision Gesture Control\",\n  \"version\": \"2.5.0\",\n  \"category\": \"Media & 3D\",\n  \"installed\": true,\n  \"repo_path\": \"/home/zoth/NullAITech/vision-gesture-control\",\n  \"native_cli\": \"/home/zoth/NullAITech/vision-gesture-control/src/vision_gesture_control/cli.py\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/vision-gesture-control\",\n  \"local_endpoint\": \"http://127.0.0.1:8089\",\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "vision-gesture-control --status",
+      "exitCode": 0,
+      "durationMs": 56,
+      "totalLines": 6,
+      "stdout": "\u2726 Vision Gesture Control (v2.5.0) \u2014 [Media & 3D]\n  Repository : /home/zoth/NullAITech/vision-gesture-control\n  Workbench  : http://127.0.0.1:3000/tools/vision-gesture-control\n  Local Port : http://127.0.0.1:8089\n  Access     : 100% Free & Open Access (\u2615 https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X | \u25ce GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK)\n  Subcommands: platform, test, dwell, classify, map, mcp, serve"
+    }
+  ]
+}

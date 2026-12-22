@@ -1,0 +1,27 @@
+{
+  "id": "zoth-egregore",
+  "bin": "zoth-egregore",
+  "commands": [
+    {
+      "command": "zoth-egregore lenses",
+      "exitCode": 0,
+      "durationMs": 112,
+      "totalLines": 14,
+      "stdout": "1307  ARTIFICER\u00b7CORRECTNESS\u00b7quant         correctness and logic\n3220  NEXUS\u00b7MAINTAINABILITY\u00b7recursive     maintainability and simplicity\n1677  DAEDALUS\u00b7HUMAN\u00b7quant                the human and social dimension\n 134  CANOPY\u00b7SCALABILITY\u00b7advocate         scalability and load behaviour\n2047  MIMIR\u00b7ETHICS\u00b7reductive              ethics and unintended harm\n 504  ORACLE\u00b7SECURITY\u00b7skeptic             security and abuse resistance\n2417  LETHE\u00b7CONCURRENCY\u00b7empirical         concurrency and race conditions\n 874  SCRIBE\u00b7CORRECTNESS\u00b7refuter          correctness and logic\n2787  AZOTH\u00b7MAINTAINABILITY\u00b7decisive      maintainability and simplicity\n1244  CHORUS\u00b7HUMAN\u00b7refuter                the human and social dimension\n3157  ANVIL\u00b7SCALABILITY\u00b7recursive         scalability and load behaviour\n1614  AETHER\u00b7ETHICS\u00b7quant                 ethics and unintended harm\n\ncoverage: {'n': 12, 'archetypes': 12, 'domains': 7, 'stances': 8, 'distinct_signatures': 12}"
+    },
+    {
+      "command": "zoth-egregore stats",
+      "exitCode": 0,
+      "durationMs": 158,
+      "totalLines": 63,
+      "stdout": "{\n  \"runs\": 0,\n  \"limiter\": {\n    \"rpm_limit\": 400,\n    \"tpm_limit\": 4000000,\n    \"used_requests_window\": 0,\n    \"used_tokens_window\": 0,\n    \"server_remaining_requests\": null,\n    \"server_remaining_tokens\": null,\n    \"pinned_until_s\": 0.0,\n    \"header_updates\": 0,\n    \"429s\": 0,\n    \"waits\": 0,\n    \"wait_s\": 0.0\n  },\n  \"budget\": {\n    \"request_spent_usd\": 0.0,\n    \"request_limit_usd\": 0.5,\n    \"day_spent_usd\": 0.0,\n    \"day_limit_usd\": 5.0,\n    \"day\": \"2026-12-22\",\n    \"calls\": 0,\n    \"denied\": 0\n  },\n  \"cache\": {\n    \"enabled\": true,\n    \"hits\": 0,\n    \"misses\": 0,\n    \"entries\": 27,\n    \"reuse_total\": 45,\n    \"hit_rate\": 0.0\n  },\n  \"provider\": {\n    \"calls\": 0,\n    \"errors\": 0,\n    \"retries\": 0,\n    \"tokens_in\": 0,\n    \"tokens_out\": 0,\n    \"cost_usd\": 0.0,\n    \"latency_s\": 0.0\n  },\n  \"zoth_environment\": {\n    \"tier\": \"zothos-native\",\n    \"zothos_detected\": true,\n    \"zoth_studio_detected\": true,\n    \"hermes_profile_detected\": true,\n    \"catalog_tools_total\": 88,\n    \"core_clis_installed\": 13,\n    \"core_clis_checked\": 14,\n    \"live_daemons\": []\n  },\n  \"config\": {\n    \"scout_model\": \"deepseek/deepseek-v4.1-flash\",\n    \"synth_model\": \"deepseek/deepseek-v4-pro\",\n    \"seed_agents\": 8,\n    \"min_agents\": 50,\n    \"max_agents\": 1000,\n    \"max_concurrency\": 64,\n    \"stop_agreement\": 0.72,\n    \"enable_codex\": true,"
+    },
+    {
+      "command": "zoth-egregore tools",
+      "exitCode": 0,
+      "durationMs": 117,
+      "totalLines": 5,
+      "stdout": "Zoth environment : zothos-native  (catalog=88 tools, core_clis=13/14)\nActive canons    : logic, code\n  [CLI ] adytum-planner           (adytum --status | GET http://127.0.0.1:8135/health)\n  [CLI ] neuro-memory-daemon      (neuro-memory-daemon --status | GET http://127.0.0.1:8094/health)\n  [CLI ] zoth-swarm-multiplexer   (zoth-swarm-multiplexer --status)"
+    }
+  ]
+}

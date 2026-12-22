@@ -1,0 +1,27 @@
+{
+  "id": "web-security-guard",
+  "bin": "web-security-guard",
+  "commands": [
+    {
+      "command": "web-security-guard platform",
+      "exitCode": 0,
+      "durationMs": 190,
+      "totalLines": 13,
+      "stdout": "\ud83d\udee1\ufe0f  Web Security Guard v1.0.0 | Zero-Dependency SecOps & MCP Server\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\ud83d\udda5\ufe0f  Multi-OS Runtime Environment Diagnostics\n\n  \u2022 Web Security Guard:  v1.0.0\n  \u2022 Python Interpreter:  3.12.13 (CPython)\n  \u2022 Operating System:    Linux 6.12.111+deb13-amd64 (x86_64)\n  \u2022 OS Name / Subsystem: posix (DirSep: '/', PathSep: ':')\n  \u2022 Host Machine Name:   zothos\n  \u2022 Byte Order:          little-endian\n  \u2022 OpenSSL / TLS:       OpenSSL 3.5.7 9 Jun 2026\n  \u2022 Terminal Colors:     Disabled / Monocrome\n  \u2022 Protocol Version:    MCP 2024-11-05 (JSON-RPC 2.0 stdio)"
+    },
+    {
+      "command": "web-security-guard --status --json",
+      "exitCode": 0,
+      "durationMs": 57,
+      "totalLines": 18,
+      "stdout": "{\n  \"id\": \"web-security-guard\",\n  \"repo\": \"web-security-guard\",\n  \"name\": \"Web Security Guard\",\n  \"version\": \"2.5.0\",\n  \"category\": \"Security & Recon\",\n  \"installed\": true,\n  \"repo_path\": \"/home/zoth/NullAITech/web-security-guard\",\n  \"native_cli\": \"/home/zoth/NullAITech/web-security-guard/src/web_security_guard/cli.py\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/web-security-guard\",\n  \"local_endpoint\": \"http://127.0.0.1:8125\",\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "web-security-guard --status",
+      "exitCode": 0,
+      "durationMs": 58,
+      "totalLines": 5,
+      "stdout": "\u2726 Web Security Guard (v2.5.0) \u2014 [Security & Recon]\n  Repository : /home/zoth/NullAITech/web-security-guard\n  Workbench  : http://127.0.0.1:3000/tools/web-security-guard\n  Local Port : http://127.0.0.1:8125\n  Access     : 100% Free & Open Access (\u2615 https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X | \u25ce GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK)"
+    }
+  ]
+}

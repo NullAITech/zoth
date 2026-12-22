@@ -1,0 +1,27 @@
+{
+  "id": "zoth-obsidian-tracker",
+  "bin": "zoth-obsidian-tracker",
+  "commands": [
+    {
+      "command": "zoth-obsidian-tracker --help",
+      "exitCode": 0,
+      "durationMs": 90,
+      "totalLines": 14,
+      "stdout": "usage: zoth-obsidian-tracker [-h] [--status] [--pillars] [--json] [--serve] [--port PORT] [--open]\n                             [--obsidian]\n\nZoth Obsidian Arsenal Tracker & Ecosystem Pillars CLI\n\noptions:\n  -h, --help   show this help message and exit\n  --status     Check tracker daemon health, pillars, APKs, and tool counts\n  --pillars    Display the 5 Sovereign Ecosystem Pillars & 7-APK Master Roadmap\n  --json       Output JSON status payload\n  --serve      Run standalone server daemon\n  --port PORT  Port to run on\n  --open       Open web app in default browser\n  --obsidian   Open Obsidian desktop application"
+    },
+    {
+      "command": "zoth-obsidian-tracker --status --json",
+      "exitCode": 0,
+      "durationMs": 224,
+      "totalLines": 13,
+      "stdout": "{\n  \"status\": \"healthy\",\n  \"app\": \"zoth-obsidian-tracker\",\n  \"vault\": \"Obsidian Vault\",\n  \"verified_tools\": 83,\n  \"core_studio_tools\": 80,\n  \"canon_wiki_notes\": 70,\n  \"total_canvases\": 22,\n  \"total_bases\": 25,\n  \"ecosystem_pillars\": 5,\n  \"mobile_apks\": 7,\n  \"port\": 8151\n}"
+    },
+    {
+      "command": "zoth-obsidian-tracker --status",
+      "exitCode": 0,
+      "durationMs": 108,
+      "totalLines": 6,
+      "stdout": "\ud83d\udfe2 Zoth Obsidian Tracker: ONLINE (Port :8151)\n   Verified Tools: 83/76 (72 Core + 4 Flagships \u00b7 100% Free & Open-Access)\n   Canon & Wiki Notes: 70 | JSON Canvases: 22 | Bases: 25\n   Ecosystem Pillars: 5 | Android/WearOS APKs: 7\n   Vault Path: Obsidian Vault\n   Web Dashboard: http://127.0.0.1:8151"
+    }
+  ]
+}

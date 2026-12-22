@@ -1,0 +1,27 @@
+{
+  "id": "audiocipher-stego-engine",
+  "bin": "audiocipher-stego-engine",
+  "commands": [
+    {
+      "command": "audiocipher-stego-engine --version",
+      "exitCode": 0,
+      "durationMs": 89,
+      "totalLines": 1,
+      "stdout": "audiocipher-stego-engine v2.6.0"
+    },
+    {
+      "command": "audiocipher-stego-engine --status --json",
+      "exitCode": 0,
+      "durationMs": 113,
+      "totalLines": 22,
+      "stdout": "{\n  \"id\": \"audiocipher-stego-engine\",\n  \"repo\": \"audiocipher-stego-engine\",\n  \"name\": \"AudioCipher Stego Studio\",\n  \"version\": \"2.6.0\",\n  \"category\": \"Security & OpSec\",\n  \"installed\": true,\n  \"repo_path\": \"/opt/audiocipher-stego-engine\",\n  \"native_cli\": \"/opt/audiocipher-stego-engine/src/audiocipher_stego_engine/cli.py\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/audiocipher-stego-engine\",\n  \"local_endpoint\": \"http://127.0.0.1:8096\",\n  \"mcp_command\": \"audiocipher-stego-engine mcp\",\n  \"mcp_tools_count\": 9,\n  \"daemon_online\": false,\n  \"daemon_health\": null,\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "audiocipher-stego-engine --status",
+      "exitCode": 0,
+      "durationMs": 99,
+      "totalLines": 6,
+      "stdout": "\u2726 AudioCipher Stego Studio (v2.6.0) \u2014 [Security & OpSec]\n  Install Path : /opt/audiocipher-stego-engine\n  Daemon       : READY (CLI Mode \u2014 http://127.0.0.1:8096 idle)\n  Workbench    : http://127.0.0.1:3000/tools/audiocipher-stego-engine\n  MCP Server   : audiocipher-stego-engine mcp (9 JSON-RPC 2.0 tools)\n  Access       : 100% Free & Open Access (\u2615 https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)"
+    }
+  ]
+}

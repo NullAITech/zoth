@@ -1,0 +1,20 @@
+{
+  "id": "aether-observatory",
+  "bin": "aether-observatory",
+  "commands": [
+    {
+      "command": "aether-observatory --version",
+      "exitCode": 0,
+      "durationMs": 58,
+      "totalLines": 1,
+      "stdout": "aether-observatory v2.0.0"
+    },
+    {
+      "command": "aether-observatory --help",
+      "exitCode": 0,
+      "durationMs": 54,
+      "totalLines": 14,
+      "stdout": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\n  \u2551  \ud83d\udef0  AETHER-OBSERVATORY v2.0.0 \u2014 Telemetry Workstation CLI     \u2551\n  \u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d\n\n  Usage:\n    aether-observatory --help                     show this help\n    aether-observatory --version                  show CLI version\n    aether-observatory status [--json]            machine snapshot + daemon health\n    aether-observatory constellation [--json]     live port/process star map\n    aether-observatory snapshot [--json]          record a telemetry frame now (POST)\n    aether-observatory mcp                        start stdio JSON-RPC 2.0 MCP server\n    aether-observatory serve [--port 8160]        run the workstation daemon\n\n  Workstation UI: http://127.0.0.1:8160"
+    }
+  ]
+}

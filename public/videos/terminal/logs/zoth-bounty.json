@@ -1,0 +1,27 @@
+{
+  "id": "zoth-bounty",
+  "bin": "zoth-bounty",
+  "commands": [
+    {
+      "command": "zoth-bounty --version",
+      "exitCode": 0,
+      "durationMs": 88,
+      "totalLines": 1,
+      "stdout": "zoth-bounty v1.0.0"
+    },
+    {
+      "command": "zoth-bounty --status --json",
+      "exitCode": 0,
+      "durationMs": 147,
+      "totalLines": 24,
+      "stdout": "{\n  \"id\": \"zoth-bounty\",\n  \"name\": \"Zoth Bounty Research Hub\",\n  \"version\": \"1.0.0\",\n  \"category\": \"Security & Enclave\",\n  \"installed\": true,\n  \"repo_path\": \"/opt/zoth-bounty\",\n  \"studio_url\": \"http://127.0.0.1:3000/tools/zoth-bounty\",\n  \"local_url\": \"http://127.0.0.1:9494\",\n  \"local_port\": 9494,\n  \"daemon_active\": true,\n  \"daemon_status\": {\n    \"ok\": true,\n    \"status\": \"healthy\",\n    \"tool\": \"zoth-bounty\",\n    \"version\": \"1.0.0\",\n    \"port\": 9494,\n    \"open_access\": true\n  },\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\"\n  }\n}"
+    },
+    {
+      "command": "zoth-bounty --status",
+      "exitCode": 0,
+      "durationMs": 105,
+      "totalLines": 5,
+      "stdout": "\u2726 Zoth Bounty Research Hub (v1.0.0) \u2014 [Security & Enclave]\n  Repository : /opt/zoth-bounty\n  Daemon     : ACTIVE (running) at http://127.0.0.1:9494\n  Workbench  : http://127.0.0.1:3000/tools/zoth-bounty\n  Access     : 100% Free & Open Access (https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "yara-sigma-forge",
+  "bin": "yara-sigma-forge",
+  "commands": [
+    {
+      "command": "yara-sigma-forge --version",
+      "exitCode": 0,
+      "durationMs": 88,
+      "totalLines": 1,
+      "stdout": "yara-sigma-forge v3.3.0"
+    },
+    {
+      "command": "yara-sigma-forge --status --json",
+      "exitCode": 0,
+      "durationMs": 131,
+      "totalLines": 22,
+      "stdout": "{\n  \"id\": \"yara-sigma-forge\",\n  \"repo\": \"yara-sigma-forge\",\n  \"name\": \"YARA-X & Sigma Threat Rule Forge\",\n  \"version\": \"3.3.0\",\n  \"category\": \"Security & Recon\",\n  \"installed\": true,\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/yara-sigma-forge\",\n  \"local_endpoint\": \"http://127.0.0.1:8133\",\n  \"daemon_running\": true,\n  \"threat_presets\": [\n    \"php-cgi-rce\",\n    \"agent-exfil-trap\",\n    \"elf-shellcode-stager\",\n    \"ransomware-shadow-copy\"\n  ],\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\"\n  },\n  \"status\": \"ONLINE\"\n}"
+    },
+    {
+      "command": "yara-sigma-forge --status",
+      "exitCode": 0,
+      "durationMs": 95,
+      "totalLines": 4,
+      "stdout": "YARA-X & Sigma Threat Rule Forge (v3.3.0) \u2014 [Security & Recon]\n  Workbench  : http://127.0.0.1:3000/tools/yara-sigma-forge\n  Local Port : http://127.0.0.1:8133 (Daemon: ONLINE)\n  Access     : 100% Free & Open Access (https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)"
+    }
+  ]
+}

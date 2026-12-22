@@ -1,0 +1,27 @@
+{
+  "id": "subsweep-lead-scanner",
+  "bin": "subsweep-lead-scanner",
+  "commands": [
+    {
+      "command": "subsweep-lead-scanner --version",
+      "exitCode": 0,
+      "durationMs": 59,
+      "totalLines": 1,
+      "stdout": "subsweep-lead-scanner v2.5.0"
+    },
+    {
+      "command": "subsweep-lead-scanner --status --json",
+      "exitCode": 0,
+      "durationMs": 55,
+      "totalLines": 18,
+      "stdout": "{\n  \"id\": \"subsweep-lead-scanner\",\n  \"repo\": \"subsweep-lead-scanner\",\n  \"name\": \"SubSweep Lead Scanner\",\n  \"version\": \"2.5.0\",\n  \"category\": \"Security & Recon\",\n  \"installed\": true,\n  \"repo_path\": \"/home/zoth/NullAITech/subsweep-lead-scanner\",\n  \"native_cli\": \"/home/zoth/NullAITech/subsweep-lead-scanner/src/subsweep_lead_scanner/cli.py\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/subsweep-lead-scanner\",\n  \"local_endpoint\": \"http://127.0.0.1:8090\",\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "subsweep-lead-scanner --status",
+      "exitCode": 0,
+      "durationMs": 59,
+      "totalLines": 6,
+      "stdout": "\u2726 SubSweep Lead Scanner (v2.5.0) \u2014 [Security & Recon]\n  Repository : /home/zoth/NullAITech/subsweep-lead-scanner\n  Workbench  : http://127.0.0.1:3000/tools/subsweep-lead-scanner\n  Local Port : http://127.0.0.1:8090\n  Access     : 100% Free & Open Access (\u2615 https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X | \u25ce GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK)\n  Subcommands: scan, subdomains, tech, leads, ports, policies, email, takeovers, mcp, serve, platform, test"
+    }
+  ]
+}

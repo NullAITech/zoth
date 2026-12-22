@@ -1,0 +1,27 @@
+{
+  "id": "promptmaster-studio",
+  "bin": "promptmaster-studio",
+  "commands": [
+    {
+      "command": "promptmaster-studio --help",
+      "exitCode": 0,
+      "durationMs": 215,
+      "totalLines": 39,
+      "stdout": "usage: promptmaster [-h] [-v] [--no-color]\n                    {optimize,lint,render,tokens,templates,curriculum,serve,mcp,platform,doctor,diagnostics,stats,test,redteam,cove,debate,diff,history,context,migrate,batch,score,export}\n                    ...\n\nPromptMaster Studio - High-Performance AI Prompt Engineering, Optimization, Linting & MCP Protocol Suite.\n\npositional arguments:\n  {optimize,lint,render,tokens,templates,curriculum,serve,mcp,platform,doctor,diagnostics,stats,test,redteam,cove,debate,diff,history,context,migrate,batch,score,export}\n                        Available subcommands\n    optimize            Enhance raw prompt with structured XML tags, persona, constraints, and CoT\n                        reasoning.\n    lint                Analyze prompt quality, clarity score, token estimate, and suggestions.\n    render              Render template with variable dictionary values.\n    tokens              Estimate token count and context window percentage for target model.\n    templates           List or search built-in production prompt templates.\n    curriculum          Retrieve prompt engineering curriculum lessons.\n    serve               Launch the PromptMaster Studio Web UI (design influenced by Material 3).\n    mcp                 Run Model Context Protocol (MCP) server over stdio.\n    platform            System diagnostics and platform health check.\n    doctor              System diagnostics and platform health check.\n    diagnostics         System diagnostics and platform health check.\n    stats               System diagnostics and platform health check.\n    test                Execute internal self-verification test runner.\n    redteam             Simulate adversarial jailbreak attacks and evaluate prompt vulnerability.\n    cove                Decompose a prompt into a 4-stage Chain-of-Verification (CoVe) hallucination\n                        prevention pipeline.\n    debate              Synthesize a multi-agent society-of-mind debate ensemble for complex reasoning.\n    diff                Compare two prompts and generate a structural diff report.\n    history             Manage prompt version history.\n    context             Analyze and optimize prompt for context window limits.\n    migrate             Migrate a prompt from one provider format to another.\n    batch               Process a batch of prompts through a pipeline.\n    score               Score a prompt using multi-dimensional rubric.\n    export              Export prompt in various formats.\n\noptions:\n  -h, --help            show this help message and exit\n  -v, --version         Show PromptMaster Studio version and exit.\n  --no-color            Disable ANSI color output."
+    },
+    {
+      "command": "promptmaster-studio platform",
+      "exitCode": 0,
+      "durationMs": 208,
+      "totalLines": 18,
+      "stdout": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\n\u2551  PromptMaster Studio v1.0.0 - Prompt Engineering & Protocol Suite     \u2551\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d\n\n\ud83e\ude7a System & Platform Diagnostics Report\n======================================================================\nPromptMaster Version  : 1.0.0\nMCP Protocol Version  : 2024-11-05\nOperating System      : Linux 6.12.111+deb13-amd64 (x86_64)\nPython Runtime        : 3.12.13 (/opt/zothos-ai-env/bin/python3)\nFilesystem Encoding   : utf-8\nDefault Text Encoding : utf-8\nApp Data Directory    : /home/zoth/.local/share/promptmaster_studio\nLoaded Templates      : 33\nLoaded Lessons        : 22\nModel Specs           : 24\nDependencies          : 100% Python Standard Library (Zero External Runtime Deps)\nOverall Health        : ALL SYSTEMS NOMINAL"
+    },
+    {
+      "command": "promptmaster-studio history",
+      "exitCode": 0,
+      "durationMs": 212,
+      "totalLines": 1,
+      "stdout": "No versions saved yet. Use 'history save' to start tracking."
+    }
+  ]
+}

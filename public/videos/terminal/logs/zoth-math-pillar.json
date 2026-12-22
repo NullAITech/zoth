@@ -1,0 +1,27 @@
+{
+  "id": "zoth-math-pillar",
+  "bin": "zoth-math-pillar",
+  "commands": [
+    {
+      "command": "zoth-math-pillar --status --json",
+      "exitCode": 0,
+      "durationMs": 92,
+      "totalLines": 30,
+      "stdout": "{\n  \"id\": \"zoth-math-pillar\",\n  \"alias\": \"zoth-math-pillar\",\n  \"name\": \"Zoth Math Pillars \\u2014 Hyperfocused 6+1 AI Math Lab & Live 4-Pillar Telemetry HUD\",\n  \"version\": \"3.0.0\",\n  \"port\": 9995,\n  \"udp_port\": 9996,\n  \"url\": \"http://127.0.0.1:9995\",\n  \"tailscale_url\": \"https://zothos.tailb0828c.ts.net:9995\",\n  \"modes\": [\n    \"6+1 AI Mathematical Pillars Interactive Lab (Linear, Calculus, Entropy, Hessian, Lyapunov, STDP, BFT)\",\n    \"Live 4-Pillar Telemetry Observatory (:9995 / UDP :9996)\",\n    \"Compact Pill Mode (--pill)\",\n    \"Agent Filter (--agent ALL|Antigravity|Ollama)\",\n    \"Braille TUI (zoth-math-pillar-tui)\",\n    \"Installable Dual-Theme PWA (:9995)\"\n  ],\n  \"pillars\": [\n    \"Pillar I: Linear Algebra & Shannon Entropy H(X) / Perplexity 2^H\",\n    \"Pillar II: Multivariable Calculus (AdamW/LoRA) & Token Kinematics (dT/dt)\",\n    \"Pillar III: Probability/Info Theory & KV Cache Context Cylinder\",\n    \"Pillar IV: Hessian Loss Manifolds & Empirical Markov Transition Matrix\",\n    \"Pillar V: Lyapunov & Phase Dynamics\",\n    \"Pillar VI: Neuromorphic STDP Plasticity\",\n    \"Pillar VII: Byzantine BFT Quorum Verifier\"\n  ],\n  \"live\": true,\n  \"engineered_by\": \"Neal Frazier Tech (@1nc0gn30) \\u2022 NullAI Platform\",\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\"\n}"
+    },
+    {
+      "command": "zoth-math-pillar --smoke-test",
+      "exitCode": 0,
+      "durationMs": 2016,
+      "totalLines": 11,
+      "stdout": "[Renderer Console] [lvl:2] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (at line 2023)\n[Renderer Console] [lvl:2] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. (at line 2023)\n[Renderer Console] [lvl:2] %cElectron Security Warning (Insecure Content-Security-Policy) font-weight: bold; This renderer process has either no Content Security\n  Policy set or a policy with \"unsafe-eval\" enabled. This exposes users of\n  this app to unnecessary security risks.\n\nFor more information and help, consult\nhttps://electronjs.org/docs/tutorial/security.\nThis warning will not show up\nonce the app is packaged. (at line 2)\n{\"tool\":\"zoth-math-pillar\",\"port\":9995,\"status\":\"OK\",\"title\":\"Zoth Math Pillars \u2014 Hyperfocused AI Mathematics Lab & Live 4-Pillar Telemetry\"}"
+    },
+    {
+      "command": "zoth-math-pillar --help",
+      "exitCode": 0,
+      "durationMs": 93,
+      "totalLines": 2,
+      "stdout": "Usage: zoth-math-pillar [desktop|--electron] [--pill|--compact] [--agent ALL|Antigravity|Ollama] [tui|--tui] [--status] [--json] [--smoke-test]\nEngineered by Neal Frazier Tech (@1nc0gn30) \u2022 NullAI Platform"
+    }
+  ]
+}

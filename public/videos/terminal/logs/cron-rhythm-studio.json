@@ -1,0 +1,27 @@
+{
+  "id": "cron-rhythm-studio",
+  "bin": "cron-rhythm-studio",
+  "commands": [
+    {
+      "command": "cron-rhythm-studio --version",
+      "exitCode": 0,
+      "durationMs": 86,
+      "totalLines": 1,
+      "stdout": "cron-rhythm-studio v2.7.0"
+    },
+    {
+      "command": "cron-rhythm-studio --status --json",
+      "exitCode": 0,
+      "durationMs": 184,
+      "totalLines": 39,
+      "stdout": "{\n  \"id\": \"cron-rhythm-studio\",\n  \"repo\": \"cron-rhythm-studio\",\n  \"name\": \"CronRhythm Studio\",\n  \"version\": \"2.7.0\",\n  \"category\": \"Automation\",\n  \"installed\": true,\n  \"runtime_mode\": \"opt\",\n  \"entrypoint\": \"cron_rhythm_studio.cli\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/cron-rhythm-studio\",\n  \"local_endpoint\": \"http://127.0.0.1:5174\",\n  \"daemon_running\": true,\n  \"subcommands\": [\n    \"desktop\",\n    \"diagnostics\",\n    \"doctor\",\n    \"dst-audit\",\n    \"fleet\",\n    \"humanize\",\n    \"mcp\",\n    \"next\",\n    \"parse\",\n    \"platform\",\n    \"presets\",\n    \"rhythm\",\n    \"serve\",\n    \"test\",\n    \"transpile\",\n    \"tui\",\n    \"tz-board\",\n    \"web\"\n  ],\n  \"license\": \"MIT (100% Free & Open Access)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "cron-rhythm-studio --status",
+      "exitCode": 0,
+      "durationMs": 97,
+      "totalLines": 6,
+      "stdout": "CronRhythm Studio v2.7.0 [Automation]\n  Runtime    : opt (cron_rhythm_studio.cli)\n  Daemon     : ONLINE (http://127.0.0.1:5174)\n  Studio URL : http://127.0.0.1:3000/tools/cron-rhythm-studio\n  Commands   : parse | next | humanize | transpile | rhythm | fleet | dst-audit | tz-board | presets | serve | tui | mcp | test\n  Support    : https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X | Solana: GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "schema-illustrator-studio",
+  "bin": "schema-illustrator-studio",
+  "commands": [
+    {
+      "command": "schema-illustrator-studio --version",
+      "exitCode": 0,
+      "durationMs": 151,
+      "totalLines": 1,
+      "stdout": "schema-illustrator-studio 0.1.0"
+    },
+    {
+      "command": "schema-illustrator-studio samples",
+      "exitCode": 0,
+      "durationMs": 156,
+      "totalLines": 43,
+      "stdout": "CREATE TABLE users (\n    id UUID PRIMARY KEY,\n    email VARCHAR(255) NOT NULL UNIQUE,\n    password_hash VARCHAR(255) NOT NULL,\n    full_name VARCHAR(120),\n    role VARCHAR(32) DEFAULT 'customer',\n    created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP\n);\n\nCREATE TABLE categories (\n    id UUID PRIMARY KEY,\n    name VARCHAR(100) NOT NULL UNIQUE,\n    slug VARCHAR(120) NOT NULL,\n    parent_id UUID REFERENCES categories(id)\n);\n\nCREATE TABLE products (\n    id UUID PRIMARY KEY,\n    category_id UUID NOT NULL REFERENCES categories(id),\n    title VARCHAR(200) NOT NULL,\n    description TEXT,\n    price DECIMAL(10,2) NOT NULL,\n    stock_quantity INT NOT NULL DEFAULT 0,\n    is_active BOOLEAN DEFAULT TRUE,\n    created_at TIMESTAMP NOT NULL\n);\n\nCREATE TABLE orders (\n    id UUID PRIMARY KEY,\n    user_id UUID NOT NULL REFERENCES users(id),\n    total_amount DECIMAL(12,2) NOT NULL,\n    status VARCHAR(50) DEFAULT 'pending',\n    shipping_address TEXT,\n    created_at TIMESTAMP NOT NULL\n);\n\nCREATE TABLE order_items (\n    id UUID PRIMARY KEY,\n    order_id UUID NOT NULL REFERENCES orders(id),\n    product_id UUID NOT NULL REFERENCES products(id),\n    unit_price DECIMAL(10,2) NOT NULL,\n    quantity INT NOT NULL\n);"
+    },
+    {
+      "command": "schema-illustrator-studio doctor",
+      "exitCode": 0,
+      "durationMs": 156,
+      "totalLines": 38,
+      "stdout": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\n\u2551   \u2726 Schema Illustrator Studio & Multi-Format MCP Server \u2726        \u2551\n\u2551   Universal Schema Transpiler, ERD Engine & Protocol v0.1.0           \u2551\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d\n\nSystem Diagnostics & Platform Report:\n  \u2022 Version:            0.1.0\n  \u2022 Python:             3.12.13 (/opt/zothos-ai-env/bin/python3)\n  \u2022 Platform:           Linux-6.12.111+deb13-amd64-x86_64-with-glibc2.41\n  \u2022 OS Kind:            Linux\n  \u2022 Terminal Encoding:  utf-8\n  \u2022 Stdout is TTY:      False\n  \u2022 Color Enabled:      False\n\nSupported Parsers (Zero Dependencies):\n  \u2713 JSON Schema (Draft 7, 2020-12)\n  \u2713 OpenAPI 3.0/3.1\n  \u2713 SQL DDL (Postgres, MySQL, SQLite)\n  \u2713 TypeScript Interfaces & Types\n  \u2713 GraphQL SDL\n\nSupported Transpilers:\n  \u2713 TypeScript + Zod\n  \u2713 Python Pydantic v2\n  \u2713 SQL DDL\n  \u2713 GraphQL SDL\n  \u2713 JSON Schema / OpenAPI\n  \u2713 SVG Vector ERD\n  \u2713 Mermaid erDiagram\n  \u2713 ASCII Box ERD\n\nRegistered Sample Schemas:\n  \u2713 ecommerce\n  \u2713 auth\n  \u2713 saas\n  \u2713 social\n\nAll subsystems operational and verified."
+    }
+  ]
+}

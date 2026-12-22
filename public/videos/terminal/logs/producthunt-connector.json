@@ -1,0 +1,20 @@
+{
+  "id": "producthunt-connector",
+  "bin": "producthunt-connector",
+  "commands": [
+    {
+      "command": "producthunt-connector --version",
+      "exitCode": 0,
+      "durationMs": 148,
+      "totalLines": 1,
+      "stdout": "zoth-ph 0.1.0"
+    },
+    {
+      "command": "producthunt-connector --help",
+      "exitCode": 0,
+      "durationMs": 158,
+      "totalLines": 16,
+      "stdout": "usage: zoth-ph [-h] [--version] {login,whoami,status,comments,badges,serve} ...\n\nProduct Hunt connector for Zoth OS. Read listing, diff URLs, never auto-post.\n\npositional arguments:\n  {login,whoami,status,comments,badges,serve}\n    login               Save developer token to ~/.config/zothos/producthunt.secret.json\n    whoami              Show the Product Hunt user for the saved token\n    status              Fetch ZOTHOS listing and diff desired website/GitHub\n    comments            List recent comments (does not reply)\n    badges              Print official featured and review badge HTML\n    serve               Local cockpit on 127.0.0.1:8121\n\noptions:\n  -h, --help            show this help message and exit\n  --version             show program's version number and exit"
+    }
+  ]
+}

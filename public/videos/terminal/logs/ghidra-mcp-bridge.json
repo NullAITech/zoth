@@ -1,0 +1,27 @@
+{
+  "id": "ghidra-mcp-bridge",
+  "bin": "ghidra-mcp-bridge",
+  "commands": [
+    {
+      "command": "ghidra-mcp-bridge tools",
+      "exitCode": 0,
+      "durationMs": 127,
+      "totalLines": 188,
+      "stdout": "[\n  {\n    \"name\": \"list_methods\",\n    \"description\": \"Enumerate exported, internal, and dynamic functions for a target executable binary.\",\n    \"inputSchema\": {\n      \"type\": \"object\",\n      \"properties\": {\n        \"program_id\": {\n          \"type\": \"string\",\n          \"description\": \"Target binary ID or filesystem path\"\n        },\n        \"filter\": {\n          \"type\": \"string\",\n          \"description\": \"Optional substring filter for function names\"\n        }\n      },\n      \"required\": [\n        \"program_id\"\n      ]\n    }\n  },\n  {\n    \"name\": \"decompile_function\",\n    \"description\": \"Decompile target function symbol or address to C pseudocode AST with active variable annotations.\",\n    \"inputSchema\": {\n      \"type\": \"object\",\n      \"properties\": {\n        \"program_id\": {\n          \"type\": \"string\",\n          \"description\": \"Target binary ID or filesystem path\"\n        },\n        \"function\": {\n          \"type\": \"string\",\n          \"description\": \"Function name or hexadecimal address to decompile\"\n        },\n        \"engine\": {\n          \"type\": \"string\",\n          \"description\": \"Decompiler engine: auto, r2, or ghidra\"\n        }\n      },\n      \"required\": [\n        \"program_id\",\n        \"function\"\n      ]\n    }\n  },\n  {\n    \"name\": \"disassemble_function\",\n    \"description\": \"Disassemble target function symbol or address to native Intel or AT&T instructions.\",\n    \"inputSchema\": {\n      \"type\": \"object\",\n      \"properties\": {\n        \"program_id\": {\n          \"type\": \"string\",\n          \"description\": \"Target binary ID or filesystem path\"\n        },\n        \"function\": {\n          \"type\": \"string\",\n          \"description\": \"Function name or hexadecimal address to disassemble\"\n        },"
+    },
+    {
+      "command": "ghidra-mcp-bridge --status --json",
+      "exitCode": 0,
+      "durationMs": 129,
+      "totalLines": 31,
+      "stdout": "{\n  \"id\": \"ghidra-mcp-bridge\",\n  \"repo\": \"ghidra-mcp-bridge\",\n  \"name\": \"GhidraMCP Binary Reverse Engineering Bridge\",\n  \"version\": \"3.7.0\",\n  \"category\": \"Security & Enclave\",\n  \"installed\": true,\n  \"install_dir\": \"/opt/ghidra-mcp-bridge\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/ghidra-mcp-bridge\",\n  \"local_endpoint\": \"http://127.0.0.1:8131\",\n  \"daemon_active\": false,\n  \"daemon_telemetry\": null,\n  \"mcp_tools_count\": 8,\n  \"engines\": {\n    \"ghidra_headless\": \"READY\",\n    \"radare2\": \"READY\",\n    \"objdump\": \"READY\",\n    \"readelf\": \"READY\",\n    \"strings\": \"READY\",\n    \"nm\": \"READY\",\n    \"agent_capsule_jail\": \"READY\",\n    \"pure_python_binary_parser\": \"READY\"\n  },\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"attribution\": \"Engineered by Neal Frazier Tech (@1nc0gn30) \\u2022 NullAI Platform\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "ghidra-mcp-bridge --status",
+      "exitCode": 0,
+      "durationMs": 123,
+      "totalLines": 8,
+      "stdout": "\u2726 GhidraMCP Binary Reverse Engineering Bridge (v3.7.0) \u2014 [Security & Enclave]\n  Install Dir : /opt/ghidra-mcp-bridge\n  Workbench   : http://127.0.0.1:3000/tools/ghidra-mcp-bridge\n  Local Port  : http://127.0.0.1:8131\n  Daemon      : OFFLINE (On-Demand)\n  MCP Tools   : 8 JSON-RPC 2.0 tools (HTTP /api/mcp + CLI stdio `mcp`)\n  Engines     : Ghidra=READY | r2=READY | objdump=READY | readelf=READY | jail=READY\n  Attribution : Engineered by Neal Frazier Tech (@1nc0gn30) \u2022 NullAI Platform"
+    }
+  ]
+}

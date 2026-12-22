@@ -1,0 +1,27 @@
+{
+  "id": "pod-mockup-forge",
+  "bin": "pod-mockup-forge",
+  "commands": [
+    {
+      "command": "pod-mockup-forge status",
+      "exitCode": 0,
+      "durationMs": 151,
+      "totalLines": 1,
+      "stdout": "POD Mockup Forge v2.5.0 | Status: ready | Port: 8119 | Templates: 8"
+    },
+    {
+      "command": "pod-mockup-forge list",
+      "exitCode": 0,
+      "durationMs": 144,
+      "totalLines": 43,
+      "stdout": "======================================================================\nPOD MOCKUP FORGE - AVAILABLE TEMPLATES (8)\n======================================================================\n\u2022 [gildan_18000_flatlay] Gildan 18000 Crewneck Sweatshirt (Flat Lay on Rustic Dark Oak Wood) (APPAREL)\n  Vibe: Flat Lay on Rustic Dark Oak Wood | Aspect: 1:1 (2000x2000px)\n  Print Zone: 720x840px at (640,560)\n  Colors: Sand, Forest Green, Ash Grey, Navy, Black\n----------------------------------------------------------------------\n\u2022 [comfort_colors_1717_hanger] Comfort Colors 1717 Garment-Dyed Tee (Minimalist Brass Hanger & Sunlit Stucco) (APPAREL)\n  Vibe: Minimalist Brass Hanger & Sunlit Stucco | Aspect: 4:3 (2700x2025px)\n  Print Zone: 810x891px at (944,648)\n  Colors: Pepper, Moss, Terracotta, Chambray, Ivory\n----------------------------------------------------------------------\n\u2022 [bella_canvas_3001_model] Bella+Canvas 3001 Unisex Tee (Urban Lifestyle Casual Daylight) (APPAREL)\n  Vibe: Urban Lifestyle Casual Daylight | Aspect: 1:1 (2000x2000px)\n  Print Zone: 640x800px at (680,520)\n  Colors: White, Heather Peach, Mauve, Dark Grey Heather, Olive\n----------------------------------------------------------------------\n\u2022 [ceramic_mug_15oz_kitchen] White Gloss Ceramic Mug 15oz (Carrara Marble Counter & French Press) (DRINKWARE)\n  Vibe: Carrara Marble Counter & French Press | Aspect: 1:1 (2000x2000px)\n  Print Zone: 800x760px at (600,720)\n  Colors: Pure Gloss White, Sage Two-Tone, Dusty Rose Two-Tone\n----------------------------------------------------------------------\n\u2022 [canvas_gallery_wrap_livingroom] Stretched Canvas Gallery Wrap 16x20 (Scandinavian Minimalist Living Room) (WALL ART)\n  Vibe: Scandinavian Minimalist Living Room | Aspect: 4:3 (2700x2025px)\n  Print Zone: 756x931px at (972,364)\n  Colors: Standard Wrap\n----------------------------------------------------------------------\n\u2022 [matte_poster_wood_frame] Museum-Quality Matte Paper Poster 18x24 (Natural Solid Oak Frame on Off-White Wall) (WALL ART)\n  Vibe: Natural Solid Oak Frame on Off-White Wall | Aspect: 1:1 (2000x2000px)\n  Print Zone: 880x1240px at (560,320)\n  Colors: Natural Oak Frame, Matte Black Frame, Clean White Frame\n----------------------------------------------------------------------\n\u2022 [canvas_tote_farmers_market] Heavyweight Cotton Market Tote (French Farmers Market & Fresh Peonies) (ACCESSORIES)\n  Vibe: French Farmers Market & Fresh Peonies | Aspect: 1:1 (2000x2000px)\n  Print Zone: 800x840px at (600,760)\n  Colors: Natural Cream, Classic Black\n----------------------------------------------------------------------\n\u2022 [phone_case_flatlay] Impact Dual-Layer Tough Phone Case (Obsidian Desk & Executive EDC Flat Lay) (ACCESSORIES)\n  Vibe: Obsidian Desk & Executive EDC Flat Lay | Aspect: 1:1 (2000x2000px)\n  Print Zone: 480x1040px at (760,480)\n  Colors: Glossy Shield, Matte Stealth\n----------------------------------------------------------------------"
+    },
+    {
+      "command": "pod-mockup-forge audit",
+      "exitCode": 0,
+      "durationMs": 149,
+      "totalLines": 10,
+      "stdout": "=================================================================\nETSY 2026 PHOTO COMPLIANCE AUDIT: \u2705 PASS (Score: 100/100)\nResolution: 2000x2000px | Aspect: 1:1 (Square) (1.00:1)\nFile Size:  3.50MB (Max: 20.0MB)\nChecks:\n  [\u2713] minimum_resolution_2000px\n  [\u2713] max_file_size_20mb\n  [\u2713] standard_aspect_ratio\n  [\u2717] srgb_color_space\n================================================================="
+    }
+  ]
+}

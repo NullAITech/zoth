@@ -1,0 +1,27 @@
+{
+  "id": "hexstrike-arsenal",
+  "bin": "hexstrike-arsenal",
+  "commands": [
+    {
+      "command": "hexstrike-arsenal --version",
+      "exitCode": 0,
+      "durationMs": 100,
+      "totalLines": 1,
+      "stdout": "hexstrike-arsenal v3.3.0"
+    },
+    {
+      "command": "hexstrike-arsenal status --json",
+      "exitCode": 0,
+      "durationMs": 114,
+      "totalLines": 22,
+      "stdout": "{\n  \"id\": \"hexstrike-arsenal\",\n  \"name\": \"HexStrike Security Arsenal\",\n  \"version\": \"3.3.0\",\n  \"root_dir\": \"~/NullAITech/NullAI-HexStrike-AI-Terminal\",\n  \"arsenal_count\": 156,\n  \"mcp_tool_count\": 8,\n  \"mcp_tools\": [\n    \"hexstrike_list_tools\",\n    \"hexstrike_generate_cmd\",\n    \"hexstrike_port_scan\",\n    \"hexstrike_target_intel\",\n    \"hexstrike_generate_report\",\n    \"hexstrike_audit_headers\",\n    \"hexstrike_shannon_entropy\",\n    \"hexstrike_audit_repo\"\n  ],\n  \"local_endpoint\": \"http://127.0.0.1:8138\",\n  \"studio_route\": \"http://127.0.0.1:3000/tools/hexstrike-arsenal\",\n  \"daemon_online\": false,\n  \"access\": \"100% Free & Open Access\"\n}"
+    },
+    {
+      "command": "hexstrike-arsenal entropy --text \"zoth-dualboot-sovereign-audit\"",
+      "exitCode": 0,
+      "durationMs": 122,
+      "totalLines": 5,
+      "stdout": "[+] Shannon Entropy Analysis: inline-input\n    Bytes          : 29 (17 unique)\n    Entropy        : 3.9094 / 8.0 bits/byte\n    Printable ASCII: 100.0%\n    Classification : NORMAL_TEXT_OR_CODE"
+    }
+  ]
+}

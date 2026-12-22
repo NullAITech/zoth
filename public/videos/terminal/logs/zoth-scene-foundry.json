@@ -1,0 +1,27 @@
+{
+  "id": "zoth-scene-foundry",
+  "bin": "zoth-scene-foundry",
+  "commands": [
+    {
+      "command": "zoth-scene-foundry --version",
+      "exitCode": 0,
+      "durationMs": 86,
+      "totalLines": 1,
+      "stdout": "zoth-scene-foundry v1.0.0"
+    },
+    {
+      "command": "zoth-scene-foundry --status --json",
+      "exitCode": 0,
+      "durationMs": 89,
+      "totalLines": 19,
+      "stdout": "{\n  \"id\": \"zoth-scene-foundry\",\n  \"name\": \"Zoth Scene Foundry\",\n  \"version\": \"1.0.0\",\n  \"category\": \"Media & 3D\",\n  \"installed\": true,\n  \"studio_url\": \"https://zoth.nullai.tech/tools/zoth-scene-foundry\",\n  \"local_url\": \"http://127.0.0.1:8823\",\n  \"local_port\": 8823,\n  \"daemon_active\": false,\n  \"daemon_status\": {\n    \"status\": \"inactive\"\n  },\n  \"gallery_url\": \"http://127.0.0.1:8823/gallery.html\",\n  \"license\": \"MIT\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\"\n  }\n}"
+    },
+    {
+      "command": "zoth-scene-foundry --status",
+      "exitCode": 0,
+      "durationMs": 91,
+      "totalLines": 5,
+      "stdout": "Zoth Scene Foundry (v1.0.0) \u2014 [Media & 3D]\n  Daemon     : INACTIVE at http://127.0.0.1:8823\n  Workbench  : http://127.0.0.1:3000/tools/zoth-scene-foundry\n  Gallery    : http://127.0.0.1:8823/gallery.html\n  Access     : 100% Free & Open Source (https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)"
+    }
+  ]
+}

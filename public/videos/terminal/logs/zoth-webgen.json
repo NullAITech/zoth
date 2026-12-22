@@ -1,0 +1,27 @@
+{
+  "id": "zoth-webgen",
+  "bin": "zoth-webgen",
+  "commands": [
+    {
+      "command": "zoth-webgen --version",
+      "exitCode": 0,
+      "durationMs": 139,
+      "totalLines": 1,
+      "stdout": "zoth-bolt v3.6.0"
+    },
+    {
+      "command": "zoth-webgen status",
+      "exitCode": 0,
+      "durationMs": 1075,
+      "totalLines": 2,
+      "stdout": "\u2726 Zoth Bolt Daemon Status: ONLINE (:5173) | Workbench: http://127.0.0.1:5173\n  Engine        : bolt.diy"
+    },
+    {
+      "command": "zoth-webgen providers",
+      "exitCode": 0,
+      "durationMs": 248,
+      "totalLines": 34,
+      "stdout": "{\n  \"providers\": [\n    {\n      \"name\": \"ZothLocal\",\n      \"isConfigured\": false,\n      \"configMethod\": \"none\"\n    },\n    {\n      \"name\": \"AntigravityGateway\",\n      \"isConfigured\": false,\n      \"configMethod\": \"none\"\n    },\n    {\n      \"name\": \"MuseCode\",\n      \"isConfigured\": false,\n      \"configMethod\": \"none\"\n    },\n    {\n      \"name\": \"OpenAILike\",\n      \"isConfigured\": false,\n      \"configMethod\": \"none\"\n    },\n    {\n      \"name\": \"LMStudio\",\n      \"isConfigured\": false,\n      \"configMethod\": \"none\"\n    },\n    {\n      \"name\": \"Ollama\",\n      \"isConfigured\": false,\n      \"configMethod\": \"none\"\n    }\n  ]\n}"
+    }
+  ]
+}

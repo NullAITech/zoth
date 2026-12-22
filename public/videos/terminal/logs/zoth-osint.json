@@ -1,0 +1,27 @@
+{
+  "id": "zoth-osint",
+  "bin": "zoth-osint",
+  "commands": [
+    {
+      "command": "zoth-osint --version",
+      "exitCode": 0,
+      "durationMs": 116,
+      "totalLines": 1,
+      "stdout": "zoth-osint v4.0.0"
+    },
+    {
+      "command": "zoth-osint --status --json",
+      "exitCode": 0,
+      "durationMs": 134,
+      "totalLines": 455,
+      "stdout": "{\n  \"total_tools\": 32,\n  \"installed_or_builtin\": 17,\n  \"target\": \"nullai.tech\",\n  \"tools\": [\n    {\n      \"id\": \"maigret\",\n      \"name\": \"Maigret\",\n      \"category\": \"Identity & Usernames\",\n      \"repo\": \"https://github.com/soxoj/maigret\",\n      \"stars\": \"14.5k+\",\n      \"binary\": \"maigret\",\n      \"install_cmd\": \"pipx install maigret\",\n      \"cmd_template\": \"maigret {target} --timeout 10 --no-progressbar -J simple\",\n      \"desc\": \"Collects a dossier on a person by username only, checking 3,000+ sites and recursively parsing profile metadata, links, and tags.\",\n      \"installed\": false,\n      \"binary_path\": null,\n      \"ready_command\": \"maigret nullai.tech --timeout 10 --no-progressbar -J simple\"\n    },\n    {\n      \"id\": \"sherlock\",\n      \"name\": \"Sherlock\",\n      \"category\": \"Identity & Usernames\",\n      \"repo\": \"https://github.com/sherlock-project/sherlock\",\n      \"stars\": \"61k+\",\n      \"binary\": \"sherlock\",\n      \"install_cmd\": \"pipx install sherlock-project\",\n      \"cmd_template\": \"sherlock {target} --timeout 5 --print-found\",\n      \"desc\": \"Hunt down social media accounts by username across 400+ social networks with concurrent HTTP probing.\",\n      \"installed\": true,\n      \"binary_path\": \"/usr/local/bin/sherlock\",\n      \"ready_command\": \"sherlock nullai.tech --timeout 5 --print-found\"\n    },\n    {\n      \"id\": \"whatsmyname\",\n      \"name\": \"WhatsMyName Web\",\n      \"category\": \"Identity & Usernames\",\n      \"repo\": \"https://github.com/WebBreacher/WhatsMyName\",\n      \"stars\": \"6.2k+\",\n      \"binary\": null,\n      \"install_cmd\": \"git clone https://github.com/WebBreacher/WhatsMyName\",\n      \"cmd_template\": \"curl -sL https://raw.githubusercontent.com/WebBreacher/WhatsMyName/main/wmn-data.json | jq '.sites | length'\",\n      \"desc\": \"Community-maintained JSON fingerprint dataset (`wmn-data.json`) powering high-accuracy username enumeration across 600+ platforms.\",\n      \"installed\": false,\n      \"binary_path\": null,\n      \"ready_command\": \"curl -sL https://raw.githubusercontent.com/WebBreacher/WhatsMyName/main/wmn-data.json | jq '.sites | length'\"\n    },\n    {\n      \"id\": \"ghunt\",\n      \"name\": \"GHunt\",\n      \"category\": \"Identity & Usernames\",\n      \"repo\": \"https://github.com/mxrch/GHunt\",\n      \"stars\": \"16.5k+\",\n      \"binary\": \"ghunt\",\n      \"install_cmd\": \"pipx install ghunt\",\n      \"cmd_template\": \"ghunt email {target}\",\n      \"desc\": \"Offensive Google OSINT framework extracting Gaia IDs, Maps reviews, public photos, Calendar availability, and YouTube channels.\",\n      \"installed\": false,\n      \"binary_path\": null,\n      \"ready_command\": \"ghunt email nullai.tech\""
+    },
+    {
+      "command": "zoth-osint --status",
+      "exitCode": 0,
+      "durationMs": 120,
+      "totalLines": 5,
+      "stdout": "\u2554\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2557\n\u2551  ZOTH-OSINT v4.0 // SOVEREIGN CORRELATION & 32-TOOL ORCHESTRATOR    \u2551\n\u2551  Engineered by 1nc0gn30 (@1nc0gn30) \u2022 NullAI Platform               \u2551\n\u255a\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u255d\nStatus: READY | Arsenal tools available: 17/32 | Local port: http://127.0.0.1:8149"
+    }
+  ]
+}

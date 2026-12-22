@@ -1,0 +1,27 @@
+{
+  "id": "nexus-3d-scene-studio",
+  "bin": "nexus-3d-scene-studio",
+  "commands": [
+    {
+      "command": "nexus-3d-scene-studio platform",
+      "exitCode": 0,
+      "durationMs": 173,
+      "totalLines": 14,
+      "stdout": "\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n  Nexus 3D Scene Studio - Runtime Diagnostics\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\n  OS Platform:          Linux 6.12.111+deb13-amd64 (x86_64)\n  Operating System:     Linux (64-bit: True)\n  Python Version:       3.12.13 (/opt/zothos-ai-env/bin/python3)\n  CPU Cores:            12\n  Total RAM:            31717.3 MB\n  Free Disk Space:      115.51 GB / 424.04 GB\n  Working Directory:    /home/zoth/NullAITech/nexus-3d-scene-studio\n  Temp Directory:       /tmp\n  Stdio Encoding:       stdout=utf-8, stderr=utf-8\n  Dependencies:         Zero external runtime dependencies (pure stdlib)\n\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550\u2550"
+    },
+    {
+      "command": "nexus-3d-scene-studio --status --json",
+      "exitCode": 0,
+      "durationMs": 66,
+      "totalLines": 18,
+      "stdout": "{\n  \"id\": \"nexus-3d-scene-studio\",\n  \"repo\": \"nexus-3d-scene-studio\",\n  \"name\": \"Nexus 3D Scene Studio\",\n  \"version\": \"2.5.0\",\n  \"category\": \"Media & 3D\",\n  \"installed\": true,\n  \"repo_path\": \"/home/zoth/NullAITech/nexus-3d-scene-studio\",\n  \"native_cli\": \"/home/zoth/NullAITech/nexus-3d-scene-studio/src/nexus_3d_scene_studio/cli.py\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/nexus-3d-scene-studio\",\n  \"local_endpoint\": \"http://127.0.0.1:8082\",\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "nexus-3d-scene-studio --status",
+      "exitCode": 0,
+      "durationMs": 58,
+      "totalLines": 5,
+      "stdout": "\u2726 Nexus 3D Scene Studio (v2.5.0) \u2014 [Media & 3D]\n  Repository : /home/zoth/NullAITech/nexus-3d-scene-studio\n  Workbench  : http://127.0.0.1:3000/tools/nexus-3d-scene-studio\n  Local Port : http://127.0.0.1:8082\n  Access     : 100% Free & Open Access (\u2615 https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X | \u25ce GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK)"
+    }
+  ]
+}

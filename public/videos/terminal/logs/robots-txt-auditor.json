@@ -1,0 +1,27 @@
+{
+  "id": "robots-txt-auditor",
+  "bin": "robots-txt-auditor",
+  "commands": [
+    {
+      "command": "robots-txt-auditor --version",
+      "exitCode": 0,
+      "durationMs": 136,
+      "totalLines": 1,
+      "stdout": "robots-txt-auditor v2.5.0"
+    },
+    {
+      "command": "robots-txt-auditor --status --json",
+      "exitCode": 0,
+      "durationMs": 195,
+      "totalLines": 26,
+      "stdout": "{\n  \"id\": \"robots-txt-auditor\",\n  \"repo\": \"robots-txt-auditor\",\n  \"name\": \"Robots.txt & AEO Auditor\",\n  \"version\": \"2.5.0\",\n  \"category\": \"Growth & SEO\",\n  \"installed\": true,\n  \"daemon_running\": true,\n  \"studio_workbench_url\": \"https://zoth.nullai.tech/tools/robots-txt-auditor\",\n  \"local_endpoint\": \"http://127.0.0.1:8086\",\n  \"daemon_telemetry\": {\n    \"status\": \"ok\",\n    \"service\": \"robots-txt-auditor\",\n    \"uptime\": 246020.04,\n    \"port\": 8086,\n    \"version\": \"2.5.0\",\n    \"features\": [\n      \"rfc-9309\",\n      \"ai-crawler-simulation\",\n      \"drift-shield\",\n      \"sitemap-indexer\"\n    ],\n    \"license\": \"100% Free & Open Access (Zero Paywalls)\"\n  },\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\"\n}"
+    },
+    {
+      "command": "robots-txt-auditor --status",
+      "exitCode": 0,
+      "durationMs": 151,
+      "totalLines": 16,
+      "stdout": "=====================================================\n  Robots.txt & AEO Auditor (v2.5.0)\n  100% in-browser RFC 9309 robots.txt parser, AI crawler simulator, drift detection, and AEO optimization.\n=====================================================\n  Installed:       Yes\n  Daemon Port:     http://127.0.0.1:8086 (Running)\n  Studio Route:    https://zoth.nullai.tech/tools/robots-txt-auditor\n  License:         100% Free & Open Access (Zero Paywalls)\n  Coffee Tip:      https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\n-----------------------------------------------------\nUsage:\n  robots-txt-auditor --status\n  robots-txt-auditor --presets\n  robots-txt-auditor --preset open_sovereign\n  robots-txt-auditor --audit /path/to/robots.txt [--json]\n====================================================="
+    }
+  ]
+}

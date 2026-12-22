@@ -1,0 +1,27 @@
+{
+  "id": "regex-droid-builder",
+  "bin": "regex-droid-builder",
+  "commands": [
+    {
+      "command": "regex-droid-builder --version",
+      "exitCode": 0,
+      "durationMs": 182,
+      "totalLines": 1,
+      "stdout": "regex-droid-builder 0.1.0"
+    },
+    {
+      "command": "regex-droid-builder presets",
+      "exitCode": 0,
+      "durationMs": 163,
+      "totalLines": 41,
+      "stdout": "\ud83e\udd16 Regex Droid Curated Presets Catalog\n\n  email          : Email Address (RFC 5322 Pragmatic) (Web & Identifiers)\n    Pattern: /^[\\w.+-]+@(?:[a-zA-Z0-9-]+\\.)+[a-zA-Z]{2,}$/\n    Matches typical email addresses with word characters, dots, pluses, or hyphens, an @ symbol, domain name, and a 2+ character TLD.\n\n  url            : HTTP / HTTPS Web URL (Web & Identifiers)\n    Pattern: /^https?:\\/\\/(?:localhost|(?:\\d{1,3}\\.){3}\\d{1,3}|(?:www\\.)?[-a-zA-Z0-9@:%._\\+~#=]{1,256}\\.[a-zA-Z0-9()]{1,6})(?::[0-9]{1,5})?(?:[-a-zA-Z0-9()@:%_\\+.~#?&//=]*)$/\n    Matches standard HTTP and HTTPS web URLs including optional www, domains, ports, paths, query strings, and anchor hashes.\n\n  ipv4           : IPv4 Address (0-255 Octets) (Network)\n    Pattern: /^(?:(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)\\.){3}(?:25[0-5]|2[0-4][0-9]|[01]?[0-9][0-9]?)$/\n    Matches valid IPv4 addresses where each of the 4 octets is strictly bounded between 0 and 255.\n\n  uuid_v4        : UUID v4 (Universally Unique Identifier) (Identifiers)\n    Pattern: /^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-4[0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}$/\n    Matches RFC 4122 compliant version-4 UUID strings (e.g. `f47ac10b-58cc-4372-a567-0e02b2c3d479`).\n\n  semver         : Semantic Version (SemVer 2.0) (Software Engineering)\n    Pattern: /^(?P<major>0|[1-9]\\d*)\\.(?P<minor>0|[1-9]\\d*)\\.(?P<patch>0|[1-9]\\d*)(?:-(?P<prerelease>(?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\\.(?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\\+(?P<buildmetadata>[0-9a-zA-Z-]+(?:\\.[0-9a-zA-Z-]+)*))?$/\n    Official SemVer 2.0 specification regex with major, minor, patch, prerelease, and build metadata capture groups.\n\n  hex_color      : Hexadecimal Color Code (#RGB / #RRGGBB / #RRGGBBAA) (Design & UI)\n    Pattern: /^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6}|[0-9a-fA-F]{8})$/\n    Matches 3, 6, or 8 digit hexadecimal CSS color codes with a leading hashtag.\n\n  phone_na       : North American Phone Number (Telecom)\n    Pattern: /^(?:\\+?1[-.\\s]?)?\\(?([0-9]{3})\\)?[-.\\s]?([0-9]{3})[-.\\s]?([0-9]{4})$/\n    Matches 10-digit North American telephone numbers with optional country code, parentheses, dots, spaces, or hyphens.\n\n  date_iso8601   : ISO 8601 Date (YYYY-MM-DD) (Date & Time)\n    Pattern: /^\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])$/\n    Matches standard calendar dates in ISO 8601 format (YYYY-MM-DD) with valid month (01-12) and day (01-31) ranges.\n\n  slug           : URL Kebab-Case Slug (Web & Identifiers)\n    Pattern: /^[a-z0-9]+(?:-[a-z0-9]+)*$/\n    Matches clean URL slugs consisting of lowercase alphanumeric words separated by single hyphens, without leading/trailing dashes.\n\n  jwt            : JSON Web Token (JWT) (Security & Auth)\n    Pattern: /^[A-Za-z0-9-_]+\\.[A-Za-z0-9-_]+\\.[A-Za-z0-9-_]*$/\n    Matches standard 3-part base64url encoded JSON Web Tokens separated by periods (Header.Payload.Signature)."
+    },
+    {
+      "command": "regex-droid-builder doctor",
+      "exitCode": 0,
+      "durationMs": 181,
+      "totalLines": 6,
+      "stdout": "\ud83e\udd16 Regex Droid Builder - System Diagnostics\n  Platform         : linux\n  Python Version   : 3.12.13\n  Presets Loaded   : 10\n  Zero Runtime Deps: YES (100% Python Standard Library)\n  Status           : HEALTHY"
+    }
+  ]
+}

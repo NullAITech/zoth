@@ -1,0 +1,27 @@
+{
+  "id": "datamosh-glitch-studio",
+  "bin": "datamosh-glitch-studio",
+  "commands": [
+    {
+      "command": "datamosh-glitch-studio --version",
+      "exitCode": 0,
+      "durationMs": 90,
+      "totalLines": 1,
+      "stdout": "datamosh-glitch-studio v2.7.0"
+    },
+    {
+      "command": "datamosh-glitch-studio --status --json",
+      "exitCode": 0,
+      "durationMs": 132,
+      "totalLines": 31,
+      "stdout": "{\n  \"id\": \"datamosh-glitch-studio\",\n  \"repo\": \"datamosh-glitch-studio\",\n  \"name\": \"Datamosh Glitch Studio\",\n  \"version\": \"2.7.0\",\n  \"category\": \"Media & 3D\",\n  \"installed\": true,\n  \"runtime_root\": \"/opt/datamosh-glitch-studio\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/datamosh-glitch-studio\",\n  \"local_endpoint\": \"http://127.0.0.1:8081\",\n  \"port\": 8081,\n  \"daemon_online\": true,\n  \"mcp_tools\": [\n    \"datamosh_apply\",\n    \"datamosh_generate_sequence\",\n    \"datamosh_presets\",\n    \"datamosh_corrupt_bytes\",\n    \"datamosh_motion_estimate\",\n    \"datamosh_liquid_melt\",\n    \"datamosh_bitplane_slice\",\n    \"datamosh_sierpinski_xor\",\n    \"datamosh_bitplane_mosaic\",\n    \"datamosh_diagnostics\"\n  ],\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "datamosh-glitch-studio --status",
+      "exitCode": 0,
+      "durationMs": 105,
+      "totalLines": 6,
+      "stdout": "\u2726 Datamosh Glitch Studio (v2.7.0) \u2014 [Media & 3D]\n  Runtime    : /opt/datamosh-glitch-studio\n  Workbench  : http://127.0.0.1:3000/tools/datamosh-glitch-studio\n  Local Port : http://127.0.0.1:8081 (ONLINE)\n  Commands   : mosh | presets | bitplane | xor | motion | melt | corrupt | serve | mcp | tui | test\n  Access     : 100% Free & Open Access (https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)"
+    }
+  ]
+}

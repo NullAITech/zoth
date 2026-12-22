@@ -1,0 +1,27 @@
+{
+  "id": "osint-scout-skill",
+  "bin": "osint-scout-skill",
+  "commands": [
+    {
+      "command": "osint-scout-skill --version",
+      "exitCode": 0,
+      "durationMs": 94,
+      "totalLines": 1,
+      "stdout": "osint-scout-skill v2.5.0"
+    },
+    {
+      "command": "osint-scout-skill --status --json",
+      "exitCode": 0,
+      "durationMs": 103,
+      "totalLines": 16,
+      "stdout": "{\n  \"id\": \"osint-scout-skill\",\n  \"repo\": \"osint-scout-skill\",\n  \"name\": \"Domain Intel OSINT Scout\",\n  \"version\": \"2.5.0\",\n  \"category\": \"Security & Recon\",\n  \"installed\": true,\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/osint-scout-skill\",\n  \"local_endpoint\": \"http://127.0.0.1:8085\",\n  \"daemon_active\": true,\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "osint-scout-skill --status",
+      "exitCode": 0,
+      "durationMs": 92,
+      "totalLines": 5,
+      "stdout": "Domain Intel OSINT Scout (v2.5.0) \u2014 [Security & Recon]\n  Workbench  : http://127.0.0.1:3000/tools/osint-scout-skill\n  Local Port : http://127.0.0.1:8085\n  Daemon     : ONLINE (Healthy)\n  Access     : 100% Free & Open Access (https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)"
+    }
+  ]
+}

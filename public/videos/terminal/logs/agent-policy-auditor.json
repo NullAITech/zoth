@@ -1,0 +1,27 @@
+{
+  "id": "agent-policy-auditor",
+  "bin": "agent-policy-auditor",
+  "commands": [
+    {
+      "command": "agent-policy-auditor --version",
+      "exitCode": 0,
+      "durationMs": 119,
+      "totalLines": 1,
+      "stdout": "agent-policy-auditor 2.6.0"
+    },
+    {
+      "command": "agent-policy-auditor status",
+      "exitCode": 0,
+      "durationMs": 143,
+      "totalLines": 13,
+      "stdout": "==============================================================\n  AGENT POLICY AUDITOR v2.6.0 \u2014 BROKER STATUS\n==============================================================\n  \u2022 Daemon Endpoint:      http://127.0.0.1:8106 (OFFLINE / LOCAL SQLITE)\n  \u2022 Total Leases Granted: 36\n  \u2022 Active Leases:        0\n  \u2022 Revoked Leases:       29\n  \u2022 Violations Blocked:   1\n  \u2022 Budget Allocated:     $17.00\n  \u2022 Budget Consumed:      $0.1500\n--------------------------------------------------------------\n  No active leases currently in effect.\n=============================================================="
+    },
+    {
+      "command": "agent-policy-auditor --status --json",
+      "exitCode": 0,
+      "durationMs": 129,
+      "totalLines": 19,
+      "stdout": "{\n  \"service\": \"agent-policy-auditor\",\n  \"version\": \"2.6.0\",\n  \"online\": false,\n  \"mode\": \"offline-sqlite\",\n  \"host\": \"127.0.0.1\",\n  \"port\": 8106,\n  \"endpoint\": \"http://127.0.0.1:8106\",\n  \"health\": null,\n  \"stats\": {\n    \"total_leases_granted\": 36,\n    \"active_leases_count\": 0,\n    \"revoked_leases_count\": 29,\n    \"violations_blocked\": 1,\n    \"total_budget_allocated_usd\": 17.0,\n    \"total_budget_consumed_usd\": 0.15\n  },\n  \"active_leases\": []\n}"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "zoth-bot",
+  "bin": "zoth-bot",
+  "commands": [
+    {
+      "command": "zoth-bot --version",
+      "exitCode": 0,
+      "durationMs": 89,
+      "totalLines": 1,
+      "stdout": "zoth-bot v1.0.0"
+    },
+    {
+      "command": "zoth-bot --status --json",
+      "exitCode": 0,
+      "durationMs": 167,
+      "totalLines": 28,
+      "stdout": "{\n  \"id\": \"zoth-bot\",\n  \"name\": \"Zoth Bot Desktop Companion\",\n  \"version\": \"1.0.0\",\n  \"category\": \"Swarm & Core\",\n  \"installed\": true,\n  \"repo_path\": \"/opt/zoth-bot\",\n  \"studio_url\": \"http://127.0.0.1:3000/tools/zoth-bot\",\n  \"local_url\": \"http://127.0.0.1:8146\",\n  \"local_port\": 8146,\n  \"summon_hotkeys\": [\n    \"Ctrl+Shift+Space\",\n    \"Super+Shift+Z\"\n  ],\n  \"daemon_active\": true,\n  \"daemon_status\": {\n    \"ok\": true,\n    \"status\": \"healthy\",\n    \"tool\": \"zoth-bot\",\n    \"version\": \"1.0.0\",\n    \"port\": 8146,\n    \"open_access\": true\n  },\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\"\n  }\n}"
+    },
+    {
+      "command": "zoth-bot --status",
+      "exitCode": 0,
+      "durationMs": 98,
+      "totalLines": 6,
+      "stdout": "\u2726 Zoth Bot Desktop Companion (v1.0.0) \u2014 [Swarm & Core]\n  Repository : /opt/zoth-bot\n  Daemon     : ACTIVE (running) at http://127.0.0.1:8146\n  Workbench  : http://127.0.0.1:3000/tools/zoth-bot\n  Hotkeys    : Ctrl+Shift+Space \u00b7 Super+Shift+Z\n  Access     : 100% Free & Open Access (https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "zoth-relay",
+  "bin": "zoth-relay",
+  "commands": [
+    {
+      "command": "zoth-relay --version",
+      "exitCode": 0,
+      "durationMs": 59,
+      "totalLines": 1,
+      "stdout": "zoth-relay v0.5.0"
+    },
+    {
+      "command": "zoth-relay --status --json",
+      "exitCode": 0,
+      "durationMs": 143,
+      "totalLines": 19,
+      "stdout": "{\n  \"id\": \"zoth-relay\",\n  \"repo\": \"zoth-relay\",\n  \"name\": \"Zoth Relay (MCP Agent Bridge)\",\n  \"version\": \"0.5.0\",\n  \"category\": \"Swarm & Core\",\n  \"installed\": true,\n  \"repo_path\": \"/home/zoth/NullAITech/zoth-relay\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/zoth-relay\",\n  \"local_endpoint\": \"http://127.0.0.1:8765\",\n  \"daemon_running\": true,\n  \"dashboard_url\": \"http://127.0.0.1:8765/dashboard\",\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"ONLINE\"\n}"
+    },
+    {
+      "command": "zoth-relay --status",
+      "exitCode": 0,
+      "durationMs": 93,
+      "totalLines": 6,
+      "stdout": "\u2726 Zoth Relay (MCP Agent Bridge) (v0.5.0) \u2014 [Swarm & Core]\n  Repository : /home/zoth/NullAITech/zoth-relay\n  Workbench  : http://127.0.0.1:3000/tools/zoth-relay\n  Local Port : http://127.0.0.1:8765 (Daemon: ONLINE)\n  Dashboard  : http://127.0.0.1:8765/dashboard\n  Access     : 100% Free & Open Access (\u2615 https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X | \u25ce GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK)"
+    }
+  ]
+}

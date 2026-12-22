@@ -1,0 +1,27 @@
+{
+  "id": "agent-voice-call",
+  "bin": "agent-voice-call",
+  "commands": [
+    {
+      "command": "agent-voice-call --version",
+      "exitCode": 0,
+      "durationMs": 120,
+      "totalLines": 1,
+      "stdout": "agent-voice-call 2.6.0"
+    },
+    {
+      "command": "agent-voice-call status",
+      "exitCode": 0,
+      "durationMs": 193,
+      "totalLines": 9,
+      "stdout": "======================================================================\n  AGENT VOICE CALL STATION v2.6.0 \u2022 PORT 8114\n======================================================================\n  \u2022 Daemon Status:     ONLINE (http://127.0.0.1:8114/health)\n  \u2022 Active TTS Engine: espeak-ng (local-first, cloud opt-in=False)\n  \u2022 Kokoro (:9394):    STANDBY\n  \u2022 Available Voices:  azoth, ghostbyte, athena, mercury, kitsune, chronos\n  \u2022 Access Guarantee:  100% Free & Open Access (Zero Paywalls)\n======================================================================"
+    },
+    {
+      "command": "agent-voice-call history",
+      "exitCode": 0,
+      "durationMs": 123,
+      "totalLines": 1,
+      "stdout": "[2026-11-26 09:32:14 UTC] call_3748b8b5c255 voice=azoth turns=2 duration=0.2s"
+    }
+  ]
+}

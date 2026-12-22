@@ -1,0 +1,20 @@
+{
+  "id": "agent-capsule-jail",
+  "bin": "agent-capsule-jail",
+  "commands": [
+    {
+      "command": "agent-capsule-jail --version",
+      "exitCode": 0,
+      "durationMs": 62,
+      "totalLines": 1,
+      "stdout": "agent-capsule-jail v2.6.0"
+    },
+    {
+      "command": "agent-capsule-jail --ui",
+      "exitCode": 0,
+      "durationMs": 53,
+      "totalLines": 2,
+      "stdout": "Standalone Workbench : http://127.0.0.1:8105\nZoth Studio Route    : http://127.0.0.1:3000/tools/agent-capsule-jail"
+    }
+  ]
+}

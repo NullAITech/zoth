@@ -1,0 +1,27 @@
+{
+  "id": "zothos-lite",
+  "bin": "zothos-lite",
+  "commands": [
+    {
+      "command": "zothos-lite --version",
+      "exitCode": 0,
+      "durationMs": 85,
+      "totalLines": 1,
+      "stdout": "zothos-lite v1.2 (Amnesic Monotone OS \u2022 56 AI Models / 8 Providers \u2022 :8145)"
+    },
+    {
+      "command": "zothos-lite status",
+      "exitCode": 0,
+      "durationMs": 161,
+      "totalLines": 128,
+      "stdout": "{\n  \"id\": \"zothos-lite\",\n  \"os\": \"ZothOS-Lite v1.2 (Tails-Style Amnesic Monotone OS)\",\n  \"theme\": \"Paper Ivory #F7F7F4 / Black Ink #000000 / Bayer Dither / Unicode U+2800 Braille\",\n  \"kernel\": \"Linux 6.12.x amd64 (toram noswap)\",\n  \"port\": 8145,\n  \"url\": \"http://127.0.0.1:8145\",\n  \"production_url\": \"https://zothos-lite.nullai.tech\",\n  \"daemon_active\": true,\n  \"hardware_support\": \"Universal x86_64 (Intel, AMD, NVIDIA, DRM/KMS, Mesa LLVMpipe)\",\n  \"ai_providers_count\": 8,\n  \"ai_models_count\": 56,\n  \"built_in_tools_count\": 6,\n  \"guide_topics_count\": 5,\n  \"os_cli_utilities\": [\n    \"zothos-lite\",\n    \"zothos-lite-tui\",\n    \"zoth-lite-models\",\n    \"zoth-lite-welcome\",\n    \"zoth-lite-storage\",\n    \"zoth-lite-pkg\"\n  ],\n  \"system_status\": {\n    \"ok\": true,\n    \"absoluteGuard\": {\n      \"throttleC\": 80,\n      \"pauseC\": 85,\n      \"enforced\": \"server-side\"\n    },\n    \"host\": \"zothos\",\n    \"platform\": \"linux 6.12.111+deb13-amd64 x64\",\n    \"uptimeSec\": 715007,\n    \"processUptimeSec\": 291908,\n    \"loadAvg\": {\n      \"load1\": 3.58,\n      \"load5\": 10.49,\n      \"load15\": 9.19\n    },\n    \"memory\": {\n      \"totalMb\": 31717,\n      \"usedMb\": 12459,\n      \"freeMb\": 19258,\n      \"usedPercent\": 39.3\n    },\n    \"thermals\": {\n      \"packageTempC\": 56,\n      \"coreMaxC\": 56,\n      \"coreAvgC\": 54.5,\n      \"maxTempCeilingC\": 76,\n      \"sensorsAvailable\": true,\n      \"sensorSource\": \"hwmon:coretemp/package\",\n      \"governorState\": \"OPTIMAL_COOL\",\n      \"throttled\": false\n    },\n    \"daemons\": [\n      {\n        \"id\": \"egress-sentinel-daemon\",\n        \"name\": \"Egress Sentinel & Tor Firewall\",\n        \"running\": true\n      },"
+    },
+    {
+      "command": "zothos-lite models",
+      "exitCode": 0,
+      "durationMs": 86,
+      "totalLines": 73,
+      "stdout": "=== ZothOS-Lite v1.2 \u2022 56 Curated AI Models Across 8 Providers ===\n\n[Ollama Local (LAN & Loopback) (ollama)] Endpoint: http://127.0.0.1:11434/v1/chat/completions\n  \u2022 qwen2.5-coder:7b\n  \u2022 qwen2.5-coder:32b\n  \u2022 deepseek-r1:8b\n  \u2022 deepseek-r1:14b\n  \u2022 hermes3:8b\n  \u2022 hermes3:70b\n  \u2022 llama3.3:70b\n  \u2022 llama3.2:3b\n  \u2022 mistral-small:24b\n  \u2022 phi4:14b\n\n[Hermes / Nous Research (Hermes Agent) (hermes)] Endpoint: https://inference-api.nousresearch.com/v1/chat/completions\n  \u2022 deepseek-flash\n  \u2022 hermes-4-405b\n  \u2022 hermes-3-llama-3.1-405b\n  \u2022 hermes-3-llama-3.1-70b\n  \u2022 hermes-3-llama-3.1-8b\n\n[DeepSeek (deepseek)] Endpoint: https://api.deepseek.com/v1/chat/completions\n  \u2022 deepseek-flash\n  \u2022 deepseek-chat\n  \u2022 deepseek-reasoner\n  \u2022 deepseek-coder\n\n[OpenRouter (Unified Gateway) (openrouter)] Endpoint: https://openrouter.ai/api/v1/chat/completions\n  \u2022 deepseek/deepseek-chat-v3-0324\n  \u2022 deepseek/deepseek-r1\n  \u2022 nousresearch/hermes-3-llama-3.1-405b\n  \u2022 nousresearch/hermes-3-llama-3.1-70b\n  \u2022 anthropic/claude-3.7-sonnet\n  \u2022 anthropic/claude-3.5-sonnet\n  \u2022 openai/gpt-4o\n  \u2022 openai/o3-mini\n  \u2022 meta-llama/llama-3.3-70b-instruct\n  \u2022 qwen/qwen-2.5-coder-32b-instruct\n  \u2022 google/gemini-2.0-flash-001\n\n[OpenAI (openai)] Endpoint: https://api.openai.com/v1/chat/completions\n  \u2022 gpt-4.1\n  \u2022 gpt-4.1-mini\n  \u2022 gpt-4o\n  \u2022 gpt-4o-mini\n  \u2022 o3\n  \u2022 o4-mini\n  \u2022 o3-mini\n\n[Anthropic Claude (anthropic)] Endpoint: https://api.anthropic.com/v1/messages\n  \u2022 claude-sonnet-4-20250514\n  \u2022 claude-opus-4-20250514\n  \u2022 claude-3-7-sonnet-20250219\n  \u2022 claude-3-5-sonnet-20241022\n  \u2022 claude-3-5-haiku-20241022\n  \u2022 claude-3-opus-20240229\n\n[Google Gemini (gemini)] Endpoint: https://generativelanguage.googleapis.com/v1beta/openai/chat/completions\n  \u2022 gemini-2.5-pro\n  \u2022 gemini-2.5-flash"
+    }
+  ]
+}

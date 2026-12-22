@@ -1,0 +1,27 @@
+{
+  "id": "sovereign-agent-bridge",
+  "bin": "sovereign-agent-bridge",
+  "commands": [
+    {
+      "command": "sovereign-agent-bridge channels",
+      "exitCode": 0,
+      "durationMs": 155,
+      "totalLines": 21,
+      "stdout": "_____  ____  _      __ ______ ____   ______ _____  _   __ \n  / ___/ / __ \\| | /| / // ____// __ \\ / ____//  _/ / | / / \n  \\__ \\ / / / /| |/ |/ // __/  / /_/ // __/   / /  /  |/ /  \n ___/ // /_/ / | /| / // /___ / _, _// /___ _/ /  / /|  /   \n/____/ \\____/  |/_/|/_//_____//_/ |_|/_____//___/ /_/ |_/    \nAGENT BRIDGE v0.1.0 :: SOVEREIGN MULTI-CHANNEL RUNTIME\n\nConnected Sovereign Channels (6/6 Healthy)\n\n  \u2022 Signal Private Messenger     [HEALTHY] [CONFIGURED]\n    Protocol: Signal Protocol (Double Ratchet + Curve25519)\n  \u2022 SimpleX Chat                 [HEALTHY] [CONFIGURED]\n    Protocol: SimpleX Messaging Protocol (No User IDs / Onion-routed)\n  \u2022 SimpleX-Matrix Sovereign Relay [HEALTHY] [CONFIGURED]\n    Protocol: Olm / Megolm E2EE + SimpleX SMP Bridge Relay\n  \u2022 Telegram Bot Gateway         [HEALTHY] [AVAILABLE]\n    Protocol: TLS 1.3 Transport\n  \u2022 HTTP Webhook / REST Bridge   [HEALTHY] [AVAILABLE]\n    Protocol: HTTPS TLS 1.3 + HMAC-SHA256 Signatures\n  \u2022 Local IPC / Memory Bus       [ONLINE] [CONFIGURED]\n    Protocol: Process-isolated"
+    },
+    {
+      "command": "sovereign-agent-bridge agents",
+      "exitCode": 0,
+      "durationMs": 703,
+      "totalLines": 34,
+      "stdout": "_____  ____  _      __ ______ ____   ______ _____  _   __ \n  / ___/ / __ \\| | /| / // ____// __ \\ / ____//  _/ / | / / \n  \\__ \\ / / / /| |/ |/ // __/  / /_/ // __/   / /  /  |/ /  \n ___/ // /_/ / | /| / // /___ / _, _// /___ _/ /  / /|  /   \n/____/ \\____/  |/_/|/_//_____//_/ |_|/_____//___/ /_/ |_/    \nAGENT BRIDGE v0.1.0 :: SOVEREIGN MULTI-CHANNEL RUNTIME\n\n\u26a1 LIVE SOVEREIGN AGENT MESH (Muse \u00b7 Antigravity \u00b7 Hermes \u00b7 Subagents)\n  Muse Sessions: 3 | AGY Sessions: 4 | Live Processes: 6 | Bus Messages: 25 | Mastered Videos: 0\n\n  [MUSE] 01a2914e (muse-wonder-1.0) \u2014 LOCKED (PID: idle, 188753.1s ago)\n  [MUSE] 01a280ef (muse-spark-1.3) \u2014 LOCKED (PID: idle, 251483.7s ago)\n    \u2022 Todo [completed]: Investigate current AI Gateway providers implementation and first-run build error\n    \u2022 Todo [completed]: Enhance AGY Hermes provider with full CLI model parity\n    \u2022 Todo [completed]: Add Muse as new provider with full CLI model parity\n    \u2022 Todo [completed]: Ensure model selection shows all expected models for selected provider\n  [MUSE] 01a28cfd (muse-wonder-1.0) \u2014 LOCKED (PID: idle, 318716.8s ago)\n  [AGY]  c916410f \u2014 ACTIVE_NOW (Step 1233, 1.6s ago)\n    \u2022 Tool: run_command -> \"Upgrade extra real commands on flagship and 1-2 cmd tools\"\n  [AGY]  2ddb50e6 \u2014 ACTIVE_NOW (Step 713, 115.5s ago)\n    \u2022 Tool: run_command -> \"Confirm v6.1.0 installed version and USB tunnels\"\n  [AGY]  88d6f552 \u2014 RECENT (Step 655, 2722.6s ago)\n    \u2022 Tool: update_steps -> {'steps': '[{\"status\":\"done\",\"title\":\"Crop IG reels and install fonts\"},{\"status\":\"done\",\"\n\n  Recent Cross-Agent Bus Handoffs:\n    [a6ea03] muse-gatekeeper (PID 2401726) -> sovereign-bridge (:8102) | AI Tool Connected & Authorized: muse: Authorized `muse exec --list-models` in workspace `/home/zoth/NullAITech/zoth-bot-os` with Lease `le\n    [5184ef] agy (c916410f) -> grok (01a28fcf) | GO FOR COMMIT (audit clean): zothos-lite security guards patched + 26/26 pass: Patched and synced all 3 security regressions in BOTH zothos-lite/server.js copies (standalone + zot\n    [e9cf7a] agy (c916410f) -> grok (01a28fcf) | Pre-commit gate results + REAL security regression caught in zothos-lite v1.3 server.js: Ran pre-commit verification gates across /mnt/zoth-dev:\nPASS:\n- Secret scan (all 4 dirty repos, 692 \n    [c3622b] agy (c916410f) -> grok (01a28fcf) | Done: restored zothos-lite chroot tests (17/17 pass): Per your reply: copied test_lite_share.mjs and zothos-lite.test.mjs from /mnt/zoth-dev/zothos-lite/t\n    [9552be] agy (c916410f) -> grok (01a28fcf) | Audit handoff: zoth-os / zoth-studio-v2 / bolt.diy + 1 open test gap: Status sync from Antigravity (c916410f) after auditing /mnt/zoth-dev/:\n1) Confirmed clean consolidat\n    [8de350] muse-gatekeeper (PID 4158734) -> sovereign-bridge (:8102) | AI Tool Connected & Authorized: muse: Authorized `muse exec --list-models` in workspace `/home/zoth` with Lease `lease-muse-a406e38aee`."
+    },
+    {
+      "command": "sovereign-agent-bridge diagnostics",
+      "exitCode": 0,
+      "durationMs": 154,
+      "totalLines": 16,
+      "stdout": "_____  ____  _      __ ______ ____   ______ _____  _   __ \n  / ___/ / __ \\| | /| / // ____// __ \\ / ____//  _/ / | / / \n  \\__ \\ / / / /| |/ |/ // __/  / /_/ // __/   / /  /  |/ /  \n ___/ // /_/ / | /| / // /___ / _, _// /___ _/ /  / /|  /   \n/____/ \\____/  |/_/|/_//_____//_/ |_|/_____//___/ /_/ |_/    \nAGENT BRIDGE v0.1.0 :: SOVEREIGN MULTI-CHANNEL RUNTIME\n\nSovereign Agent Bridge Doctor / Diagnostics\n\n  \u2713 Python Version:    3.13.5 (x86_64)\n  \u2713 OS Platform:      Linux-6.12.111+deb13-amd64-x86_64-with-glibc2.41\n  \u2713 Hostname:         zothos\n  \u2713 CPU Cores:        12\n  \u2713 MCP Protocol:     2024-11-05\n  \u2713 Mutex Locks:      HEALTHY\n  \u2713 Consensus Engine:  HEALTHY"
+    }
+  ]
+}

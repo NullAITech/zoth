@@ -1,0 +1,27 @@
+{
+  "id": "agent-egress-sentinel",
+  "bin": "agent-egress-sentinel",
+  "commands": [
+    {
+      "command": "agent-egress-sentinel --version",
+      "exitCode": 0,
+      "durationMs": 91,
+      "totalLines": 1,
+      "stdout": "agent-egress-sentinel v2.6.0"
+    },
+    {
+      "command": "agent-egress-sentinel --status --json",
+      "exitCode": 0,
+      "durationMs": 95,
+      "totalLines": 15,
+      "stdout": "{\n  \"id\": \"agent-egress-sentinel\",\n  \"repo\": \"agent-egress-sentinel\",\n  \"name\": \"Agent Egress Sentinel\",\n  \"version\": \"2.6.0\",\n  \"category\": \"Security & Network\",\n  \"installed\": true,\n  \"daemon_running\": false,\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/agent-egress-sentinel\",\n  \"local_endpoint\": \"http://127.0.0.1:8095\",\n  \"proxy_endpoint\": \"http://127.0.0.1:8195\",\n  \"daemon_telemetry\": null,\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"attribution\": \"Engineered by Neal Frazier Tech (@1nc0gn30) \\u2022 NullAI Platform\"\n}"
+    },
+    {
+      "command": "agent-egress-sentinel --status",
+      "exitCode": 0,
+      "durationMs": 97,
+      "totalLines": 21,
+      "stdout": "=====================================================\n  Agent Egress Sentinel (v2.6.0)\n  Zero-dependency userspace HTTP/HTTPS egress proxy, TLS SNI inspector, SSRF guard & radar.\n=====================================================\n  Installed:       Yes\n  Radar Server:    http://127.0.0.1:8095 (Offline)\n  Proxy Tunnel:    http://127.0.0.1:8195\n  Studio Route:    http://127.0.0.1:3000/tools/agent-egress-sentinel\n  License:         100% Free & Open Access (Zero Paywalls)\n  Coffee Tip:      https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\n  Solana Tip:      GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\n-----------------------------------------------------\nUsage:\n  agent-egress-sentinel serve --web-port 8095 --proxy-port 8195\n  agent-egress-sentinel --status | --json | --version\n  agent-egress-sentinel token\n  agent-egress-sentinel mcp --port 8095\n  agent-egress-sentinel tui --once\n  agent-egress-sentinel run -- <command...>\n  agent-egress-sentinel export -o agent-traffic.har\n====================================================="
+    }
+  ]
+}

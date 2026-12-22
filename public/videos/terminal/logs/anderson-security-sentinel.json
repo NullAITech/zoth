@@ -1,0 +1,27 @@
+{
+  "id": "anderson-security-sentinel",
+  "bin": "anderson-security-sentinel",
+  "commands": [
+    {
+      "command": "anderson-security-sentinel --version",
+      "exitCode": 0,
+      "durationMs": 89,
+      "totalLines": 1,
+      "stdout": "anderson-security-sentinel v2.6.0"
+    },
+    {
+      "command": "anderson-security-sentinel status",
+      "exitCode": 0,
+      "durationMs": 93,
+      "totalLines": 1,
+      "stdout": "\u2726 Anderson Security Sentinel v2.6.0 Daemon Status: OFFLINE (:8103) | Control Panel: http://127.0.0.1:8150"
+    },
+    {
+      "command": "anderson-security-sentinel --status --json",
+      "exitCode": 0,
+      "durationMs": 94,
+      "totalLines": 22,
+      "stdout": "{\n  \"id\": \"anderson-security-sentinel\",\n  \"repo\": \"anderson-security-sentinel\",\n  \"name\": \"Anderson Security Sentinel\",\n  \"version\": \"2.6.0\",\n  \"category\": \"Security & OpSec\",\n  \"installed\": true,\n  \"repo_path\": \"/opt/anderson-security-sentinel\",\n  \"native_cli\": \"/opt/anderson-security-sentinel/control/sentinel\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/anderson-security-sentinel\",\n  \"local_endpoint\": \"http://127.0.0.1:8103\",\n  \"control_panel_url\": \"http://127.0.0.1:8150\",\n  \"mcp_command\": \"anderson-security-sentinel mcp\",\n  \"daemon_online\": false,\n  \"daemon_info\": null,\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    }
+  ]
+}

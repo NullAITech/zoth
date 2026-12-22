@@ -1,0 +1,27 @@
+{
+  "id": "neuro-memory-daemon",
+  "bin": "neuro-memory-daemon",
+  "commands": [
+    {
+      "command": "neuro-memory-daemon --version",
+      "exitCode": 0,
+      "durationMs": 3,
+      "totalLines": 1,
+      "stdout": "neuro-memory-daemon v2.9.0 (Neal Frazier Tech \u2022 NullAI Platform)"
+    },
+    {
+      "command": "neuro-memory-daemon stats",
+      "exitCode": 0,
+      "durationMs": 1475,
+      "totalLines": 27,
+      "stdout": "\ud83d\udcca Memory Substrate Telemetry\n  \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u252c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n  \u2502 Metric                       \u2502 Value            \u2502\n  \u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n  \u2502 Total Memories               \u2502 12804            \u2502\n  \u2502 Total Synaptic Edges         \u2502 625975           \u2502\n  \u2502 Synaptic Density (edges/node)\u2502 48.89            \u2502\n  \u2502 Working Memory Slots         \u2502 0                \u2502\n  \u2502 Average Importance           \u2502 0.772            \u2502\n  \u2502 Average Accesses per Node    \u2502 1.18             \u2502\n  \u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n\n  Categories Breakdown:\n    \u2022 achievement: 2\n    \u2022 network_egress: 224\n    \u2022 security_chain: 262\n    \u2022 STRATEGY_MONETIZATION: 1\n    \u2022 episodic: 11678\n    \u2022 live_voice_dialogue: 8\n    \u2022 milestone: 1\n    \u2022 engineering_sprint: 3\n    \u2022 insight: 365\n    \u2022 semantic: 30\n    \u2022 procedural: 223\n    \u2022 architecture: 5\n    \u2022 timeline: 1\n    \u2022 test: 1"
+    },
+    {
+      "command": "neuro-memory-daemon platform",
+      "exitCode": 0,
+      "durationMs": 1396,
+      "totalLines": 10,
+      "stdout": "\ud83e\ude7a Neuro-Memory Substrate Doctor & Diagnostics\n  Substrate Health:   HEALTHY (Operational)\n  Daemon Version:     2.9.0\n  Storage DB Path:    /home/zoth/.neuro_memory/substrate.json\n  Database Exists:    Yes\n  DB Size on Disk:    81825896 bytes\n  Total Memory Nodes: 12804\n  OS / Platform:      Linux (x86_64)\n  Python Runtime:     v3.12.13\n  Uptime:             1.2s"
+    }
+  ]
+}

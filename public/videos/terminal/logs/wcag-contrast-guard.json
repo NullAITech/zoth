@@ -1,0 +1,27 @@
+{
+  "id": "wcag-contrast-guard",
+  "bin": "wcag-contrast-guard",
+  "commands": [
+    {
+      "command": "wcag-contrast-guard --version",
+      "exitCode": 0,
+      "durationMs": 57,
+      "totalLines": 1,
+      "stdout": "wcag-contrast-guard v2.5.0"
+    },
+    {
+      "command": "wcag-contrast-guard --status --json",
+      "exitCode": 0,
+      "durationMs": 188,
+      "totalLines": 19,
+      "stdout": "{\n  \"id\": \"wcag-contrast-guard\",\n  \"repo\": \"wcag-contrast-guard\",\n  \"name\": \"WCAG & APCA Contrast Guard Studio\",\n  \"version\": \"2.5.0\",\n  \"category\": \"accessibility\",\n  \"installed\": true,\n  \"repo_path\": \"/home/zoth/NullAITech/wcag-contrast-guard\",\n  \"native_cli\": \"/home/zoth/NullAITech/wcag-contrast-guard/src/wcag_contrast_guard/cli.py\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/wcag-contrast-guard\",\n  \"local_endpoint\": \"http://127.0.0.1:8150\",\n  \"daemon_live\": true,\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"ACTIVE\"\n}"
+    },
+    {
+      "command": "wcag-contrast-guard --status",
+      "exitCode": 0,
+      "durationMs": 96,
+      "totalLines": 18,
+      "stdout": "\u2726 WCAG & APCA Contrast Guard Studio (v2.5.0) \u2014 [ACCESSIBILITY]\n  Repository : /home/zoth/NullAITech/wcag-contrast-guard\n  Workbench  : http://127.0.0.1:3000/tools/wcag-contrast-guard\n  Web Studio : http://127.0.0.1:8150 (Daemon: ACTIVE)\n  Access     : 100% Free & Open Access (\u2615 https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X | \u25ce GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK)\n\nSubcommands available via native CLI (wcag-contrast-guard):\n  wcag-contrast-guard check <fg> <bg> [--json]       Evaluate WCAG 2.2 Level AA/AAA ratio\n  wcag-contrast-guard apca <fg> <bg> [--json]        Calculate APCA perceptual lightness contrast\n  wcag-contrast-guard harmonic <seed> [--css/--svg]   Generate compliant N-color harmonic palette\n  wcag-contrast-guard simulate <fg> <bg> [--json]    Simulate 8 color vision deficiencies\n  wcag-contrast-guard suggest <fg> <bg> [--ratio 4.5] CIEDE2000 minimal shift auto-remediation\n  wcag-contrast-guard focus [--thickness 2]          WCAG 2.2 SC 2.4.13 Focus Appearance evaluation\n  wcag-contrast-guard target [--width 44 --height 44] WCAG 2.2 SC 2.5.8 Target Size evaluation\n  wcag-contrast-guard scrim <text>                   Solve text-over-image background scrim\n  wcag-contrast-guard scan <file.css> [--json]       Audit CSS stylesheet color pairs\n  wcag-contrast-guard serve [--port 8150]            Launch Web Studio & REST API server\n  wcag-contrast-guard mcp                            Run Model Context Protocol stdio server"
+    }
+  ]
+}

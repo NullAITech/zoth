@@ -1,0 +1,27 @@
+{
+  "id": "agent-flight-recorder",
+  "bin": "agent-flight-recorder",
+  "commands": [
+    {
+      "command": "agent-flight-recorder --version",
+      "exitCode": 0,
+      "durationMs": 87,
+      "totalLines": 1,
+      "stdout": "agent-flight-recorder v2.6.0"
+    },
+    {
+      "command": "agent-flight-recorder --status --json",
+      "exitCode": 0,
+      "durationMs": 115,
+      "totalLines": 59,
+      "stdout": "{\n  \"id\": \"agent-flight-recorder\",\n  \"repo\": \"agent-flight-recorder\",\n  \"name\": \"Agent Flight Recorder\",\n  \"version\": \"2.6.0\",\n  \"category\": \"Forensics & Telemetry\",\n  \"installed\": true,\n  \"repo_path\": \"/home/zoth/NullAITech/agent-flight-recorder\",\n  \"native_cli\": \"/home/zoth/NullAITech/agent-flight-recorder/src/agent_flight_recorder/cli.py\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/agent-flight-recorder\",\n  \"local_endpoint\": \"http://127.0.0.1:8104\",\n  \"daemon_live\": false,\n  \"health\": null,\n  \"stats\": {\n    \"total_sessions\": 2,\n    \"total_events\": 192,\n    \"total_recorded_duration_s\": 0.51,\n    \"storage_size_bytes\": 147456,\n    \"storage_size_kb\": 144.0\n  },\n  \"recent_sessions\": [\n    {\n      \"session_id\": \"flt-318515c1ce\",\n      \"title\": \"Live Ingestion\",\n      \"command\": \"\",\n      \"start_time\": 1793460598.3352592,\n      \"end_time\": null,\n      \"duration_seconds\": 0.0,\n      \"exit_code\": 0,\n      \"status\": \"recording\",\n      \"event_count\": 67,\n      \"metadata_json\": \"{}\",\n      \"metadata\": {}\n    },\n    {\n      \"session_id\": \"flt-audit-2026\",\n      \"title\": \"Sovereign Security Audit Run\",\n      \"command\": \"python3 -c import time, sys; print('[STEP 1] Initializing enclave sandbox...'); time.sleep(0.15); print('[STEP 2] Auditing outbound egress sockets...'); time.sleep(0.15); sys.stderr.write('[WARN] Intercepted suspicious prompt header (score=0.92)\\\\n'); time.sleep(0.15); print('[STEP 3] Flight telemetry verified and sealed.')\",\n      \"start_time\": 1793459590.0838287,\n      \"end_time\": 1793459590.5952005,\n      \"duration_seconds\": 0.511,\n      \"exit_code\": 0,\n      \"status\": \"completed\",\n      \"event_count\": 13,\n      \"metadata_json\": \"{\\\"type\\\": \\\"cli_wrap\\\", \\\"pid\\\": 2541678}\",\n      \"metadata\": {\n        \"type\": \"cli_wrap\",\n        \"pid\": 2541678\n      }\n    }\n  ],\n  \"license\": \"100% Free & Open Access (MIT)\",\n  \"attribution\": \"Engineered by Neal Frazier Tech (@1nc0gn30) \\u2022 NullAI Platform\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "agent-flight-recorder --status",
+      "exitCode": 0,
+      "durationMs": 101,
+      "totalLines": 15,
+      "stdout": "\u2726 Agent Flight Recorder (v2.6.0) \u2014 [Forensics & Telemetry]\n  Repository : /home/zoth/NullAITech/agent-flight-recorder\n  Workbench  : http://127.0.0.1:3000/tools/agent-flight-recorder\n  Local Port : http://127.0.0.1:8104 (Daemon: OFFLINE)\n  SQLite DB  : 2 sessions, 192 events (144.0 KB)\n  Access     : 100% Free & Open Access (\u2615 https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)\n  Attribution: Engineered by Neal Frazier Tech (@1nc0gn30) \u2022 NullAI Platform\n\nSubcommands:\n  agent-flight-recorder record -- <cmd>              Record an agent execution session\n  agent-flight-recorder serve [--port 8104]          Launch Time-Scrubbing Flight Deck UI\n  agent-flight-recorder export --session <id>        Export standalone HTML incident bundle\n  agent-flight-recorder verify --session <id>        Verify SHA-256 hash chain integrity\n  agent-flight-recorder mcp                          Run stdio JSON-RPC 2.0 MCP server\n  agent-flight-recorder-tui [--once] [--json]        Launch live telemetry TUI"
+    }
+  ]
+}

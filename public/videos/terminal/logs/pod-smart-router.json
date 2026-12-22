@@ -1,0 +1,27 @@
+{
+  "id": "pod-smart-router",
+  "bin": "pod-smart-router",
+  "commands": [
+    {
+      "command": "pod-smart-router status",
+      "exitCode": 0,
+      "durationMs": 372,
+      "totalLines": 5,
+      "stdout": "POD SMART ROUTER v2.5.0\nDaemon Status: ONLINE (http://127.0.0.1:8117/health)\nCatalog Matrix: 10 benchmark items\nRouting Rules:  cheapest, fastest, balanced, domestic_only, customs_avoidance\nLicense:        MIT (100% Free & Open-Source)"
+    },
+    {
+      "command": "pod-smart-router matrix",
+      "exitCode": 0,
+      "durationMs": 158,
+      "totalLines": 43,
+      "stdout": "===========================================================================\nPOD CATALOG MATRIX (Printify vs Gelato)\n===========================================================================\n[gildan_18000] Gildan 18000 Heavy Blend Crewneck Sweatshirt\n  MSRP: $34.99 | Printify (Prem): $10.00 | Gelato Club: $11.50\n  Gelato Hubs: 12 countries | Printify Hubs: 4 countries\n---------------------------------------------------------------------------\n[comfort_colors_1717] Comfort Colors 1717 Garment-Dyed Heavyweight Tee\n  MSRP: $28.99 | Printify (Prem): $11.04 | Gelato Club: $13.20\n  Gelato Hubs: 3 countries | Printify Hubs: 1 countries\n---------------------------------------------------------------------------\n[bella_canvas_3001] Bella+Canvas 3001 Unisex Jersey Short Sleeve Tee\n  MSRP: $24.99 | Printify (Prem): $7.16 | Gelato Club: $8.10\n  Gelato Hubs: 14 countries | Printify Hubs: 5 countries\n---------------------------------------------------------------------------\n[ceramic_mug_15oz] White Gloss Ceramic Mug 15oz\n  MSRP: $21.99 | Printify (Prem): $5.44 | Gelato Club: $6.10\n  Gelato Hubs: 10 countries | Printify Hubs: 2 countries\n---------------------------------------------------------------------------\n[ceramic_mug_11oz] Classic Ceramic Coffee Mug 11oz\n  MSRP: $17.99 | Printify (Prem): $3.96 | Gelato Club: $4.60\n  Gelato Hubs: 14 countries | Printify Hubs: 4 countries\n---------------------------------------------------------------------------\n[canvas_gallery_wrap_16x20] Stretched Canvas Gallery Wrap 16x20 Inch\n  MSRP: $54.99 | Printify (Prem): $14.80 | Gelato Club: $15.80\n  Gelato Hubs: 14 countries | Printify Hubs: 3 countries\n---------------------------------------------------------------------------\n[matte_poster_18x24] Museum-Quality Matte Paper Poster 18x24 Inch\n  MSRP: $29.99 | Printify (Prem): $5.76 | Gelato Club: $5.90\n  Gelato Hubs: 16 countries | Printify Hubs: 4 countries\n---------------------------------------------------------------------------\n[canvas_tote_heavy] Heavyweight 100% Cotton Canvas Market Tote\n  MSRP: $24.99 | Printify (Prem): $5.76 | Gelato Club: $6.90\n  Gelato Hubs: 6 countries | Printify Hubs: 2 countries\n---------------------------------------------------------------------------\n[phone_case_tough] Impact Dual-Layer Tough Phone Case (iPhone/Samsung)\n  MSRP: $27.99 | Printify (Prem): $8.96 | Gelato Club: $9.40\n  Gelato Hubs: 12 countries | Printify Hubs: 4 countries\n---------------------------------------------------------------------------\n[glossy_sticker_3x3] Die-Cut Waterproof Vinyl Glossy Sticker 3x3 Inch\n  MSRP: $5.99 | Printify (Prem): $1.44 | Gelato Club: $1.65\n  Gelato Hubs: 12 countries | Printify Hubs: 2 countries\n---------------------------------------------------------------------------"
+    },
+    {
+      "command": "pod-smart-router --status --json",
+      "exitCode": 0,
+      "durationMs": 177,
+      "totalLines": 41,
+      "stdout": "{\n  \"status\": \"online\",\n  \"service\": \"pod-smart-router\",\n  \"version\": \"2.5.0\",\n  \"port\": 8117,\n  \"catalog_count\": 10,\n  \"supported_destinations\": [\n    \"US\",\n    \"CA\",\n    \"GB\",\n    \"DE\",\n    \"FR\",\n    \"IT\",\n    \"ES\",\n    \"AU\",\n    \"NZ\",\n    \"JP\",\n    \"NL\",\n    \"SE\",\n    \"GLOBAL\"\n  ],\n  \"routing_rules\": [\n    \"cheapest\",\n    \"fastest\",\n    \"balanced\",\n    \"domestic_only\",\n    \"customs_avoidance\"\n  ],\n  \"license\": \"MIT\",\n  \"daemon\": {\n    \"status\": \"healthy\",\n    \"service\": \"pod-smart-router\",\n    \"version\": \"1.0.0\",\n    \"port\": 8117,\n    \"uptime_seconds\": 198326.7,\n    \"partners\": {\n      \"printify\": \"catalog_matrix_active\",\n      \"gelato\": \"active\"\n    }\n  }\n}"
+    }
+  ]
+}

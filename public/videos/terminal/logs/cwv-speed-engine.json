@@ -1,0 +1,27 @@
+{
+  "id": "cwv-speed-engine",
+  "bin": "cwv-speed-engine",
+  "commands": [
+    {
+      "command": "cwv-speed-engine --version",
+      "exitCode": 0,
+      "durationMs": 62,
+      "totalLines": 1,
+      "stdout": "cwv-speed-engine v2.7.0"
+    },
+    {
+      "command": "cwv-speed-engine --status --json",
+      "exitCode": 0,
+      "durationMs": 63,
+      "totalLines": 19,
+      "stdout": "{\n  \"id\": \"cwv-speed-engine\",\n  \"repo\": \"cwv-speed-engine\",\n  \"name\": \"CWV Speed Engine\",\n  \"version\": \"2.7.0\",\n  \"category\": \"Autonomous Web\",\n  \"installed\": true,\n  \"runtime_root\": \"/opt/cwv-speed-engine\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/cwv-speed-engine\",\n  \"local_endpoint\": \"http://127.0.0.1:8128\",\n  \"port_8128_active\": true,\n  \"mcp_tools_count\": 8,\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"ACTIVE\"\n}"
+    },
+    {
+      "command": "cwv-speed-engine --status",
+      "exitCode": 0,
+      "durationMs": 61,
+      "totalLines": 6,
+      "stdout": "\u2726 CWV Speed Engine (v2.7.0) \u2014 [Autonomous Web]\n  Runtime    : /opt/cwv-speed-engine\n  Workbench  : http://127.0.0.1:3000/tools/cwv-speed-engine\n  Local Port : http://127.0.0.1:8128 (ACTIVE)\n  Subcmds    : serve | desktop | tui | audit | optimize | diff | speculation | budget | mcp | test\n  Access     : 100% Free & Open Access (\u2615 https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)"
+    }
+  ]
+}

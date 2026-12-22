@@ -1,0 +1,27 @@
+{
+  "id": "zoth-comfy-foundry",
+  "bin": "zoth-comfy",
+  "commands": [
+    {
+      "command": "zoth-comfy --version",
+      "exitCode": 0,
+      "durationMs": 115,
+      "totalLines": 1,
+      "stdout": "zoth-comfy 1.2.0"
+    },
+    {
+      "command": "zoth-comfy status",
+      "exitCode": 0,
+      "durationMs": 129,
+      "totalLines": 4,
+      "stdout": "Comfy Cloud Foundry v1.2.0 | base=https://cloud.comfy.org\n  API Key   : CONFIGURED (file)\n  Key URL   : https://platform.comfy.org/profile/api-keys\n  Presets   : hero-specimen, product-packshot, brand-relight, hero-loop, ui-texture-tile, og-social-card, mobile-app-icon, isometric-diorama"
+    },
+    {
+      "command": "zoth-comfy presets",
+      "exitCode": 0,
+      "durationMs": 105,
+      "totalLines": 8,
+      "stdout": "hero-specimen      ~6.3\u201312.7 credits/run (~$0.03\u2013$0.06) Art-directed 3D obsidian/gold/glass hero specimen (FLUX.2 Pro, 16:9 or 1:1)\n  product-packshot   ~6.3 credits/run (~$0.03)          Locked-lighting studio e-commerce packshot for Hatch/Hush/POD catalogs (FLUX.2 Pro)\n  brand-relight      ~8.4 credits/run (~$0.04)          FLUX.1 Kontext Pro image-to-image relight & brand aesthetic transfer\n  hero-loop          ~30\u201390 credits/run (~$0.14\u2013$0.43)  Ambient 1080p UI hero video loop workflow template (Partner Video Node)\n  ui-texture-tile    ~6.3 credits/run (~$0.03)          Seamless dark obsidian / warm alabaster tactile surface texture (1024\u00d71024, FLUX.2 Pro) for CSS background layers\n  og-social-card     ~6.3 credits/run (~$0.03)          High-craft 1200\u00d7630 OpenGraph / Twitter Card hero banner (FLUX.2 Pro) for Netlify production sites\n  mobile-app-icon    ~6.3 credits/run (~$0.03)          Squircle-safe Obsidian + Warm Gold mobile app icon emblem (1024\u00d71024, FLUX.2 Pro) for Zoth Bot OS / APKs / PWAs\n  isometric-diorama  ~6.3\u20139.5 credits/run (~$0.03\u2013$0.05) Architectural isometric 3D diorama specimen (1344\u00d7768, FLUX.2 Pro) for Zoth Civilization / Zoth Studio v2 cards"
+    }
+  ]
+}

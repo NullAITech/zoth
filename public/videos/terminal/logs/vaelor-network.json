@@ -1,0 +1,27 @@
+{
+  "id": "vaelor-network",
+  "bin": "vaelor-cli",
+  "commands": [
+    {
+      "command": "vaelor-cli status",
+      "exitCode": 0,
+      "durationMs": 177,
+      "totalLines": 24,
+      "stdout": "\u25c8 VAELOR (VLR) \u2014 Sovereign Account-Lattice Layer-1 Terminal CLI\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nNode Mode:        ONLINE (RPC :8140)\nProtocol & Chain: Vaelor Account-Lattice L1 (vaelor-mainnet-1)\nCirculating VLR:  556,714.8725 \u25c8\nTotal DAG Blocks: 22371 blocks\nFeeless Transfers:22371 ($0.00 gas forever)\nTotal Gas Saved:  $10066.95 Gas (22371 feeless txs)\nCashback Emitted: 14.1125 \u25c8 VLR\n\n\ud83c\udfdb\ufe0f 5-Validator BFT Quorum Consensus:\n  Quorum Size:    5 nodes (Threshold: 4 of 5 required)\n  BFT Finality:   100% BFT FINALITY (<20ms latency)\n  Anchor Nodes:   Norfolk \u2022 Virginia Beach \u2022 Richmond \u2022 Chesapeake \u2022 Outer Banks\n\n\ud83d\udcb0 8.5% APY Zero-Lockup Savings Vault:\n  Total Staked:   40,000 \u25c8 VLR\n  Compound APY:   8.5% APY (0-day unbonding)\n  Backing Demand: Proof-of-Useful-Work AI Inference & AST Audits\n\n\ud83d\udcb3 Merchant & Credit Rails:\n  Credit Limit:   91,410,590 \u25c8 VLR (0% APR, 30d grace)\n  Active Escrows: 1 protected transactions\n  Smart Receipts: 3 minted (365d warranties attached)"
+    },
+    {
+      "command": "vaelor-cli audit",
+      "exitCode": 0,
+      "durationMs": 161,
+      "totalLines": 10,
+      "stdout": "\u25c8 VAELOR (VLR) \u2014 Sovereign Account-Lattice Layer-1 Terminal CLI\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\n\ud83d\udd0d Enterprise Genesis-to-Head Chain Audit Verified!\n  Merkle State Root: d2973c9bb5ca2b836b67ea4233e82d37da23fc3984de55b9e6a52dd189190f58\n  Blocks Audited:    22371\n  Accounts Checked:  8\n  BFT Quorum Status: 5/5 FINALIZED_BFT\n  Supply Integrity:  100.000000% Exact Atomic Precision\n  WAL Fsync Status:  SYNCED (vaelor_blocks.wal.jsonl fsynced)\n  Audit Latency:     11ms"
+    },
+    {
+      "command": "vaelor-cli balance",
+      "exitCode": 0,
+      "durationMs": 184,
+      "totalLines": 21,
+      "stdout": "\u25c8 VAELOR (VLR) \u2014 Sovereign Account-Lattice Layer-1 Terminal CLI\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nAccount Handle:   @1nc0gn30 (1nc0gn30 (@1nc0gn30))\nL1 Address:       vlr1_8c7b259efcfd54bd30f9a61a6d7e0887\nMode:             Live RPC\n\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\nLiquid Balance:   21,079.4750 \u25c8 VLR (21,079,475,000 vael)\nStaked Savings:   25,000.0000 \u25c8 VLR (8.5% APY PoUW Vault)\nLocked in Escrow: 45.0000 \u25c8 VLR\n\n\ud83d\udcb3 Revolving Credit Facility (0% APR):\n  Credit Score:   760 / 850\n  Credit Limit:   20500.00 \u25c8 VLR\n  Available:      20500.00 \u25c8 VLR\n  Drawn Balance:  0.00 \u25c8 VLR (30-day grace period)\n\n\ud83d\udcdc Recent Micro-Blocks on Account Lattice:\n  #0 OPEN             7a63d91d5a8fd008... \u2713 Verified\n  #1 RECEIVE          ae16647fcece7859... \u2713 Verified\n  #2 STREAM_CREATE    23870406b98e8dfa... \u2713 Verified\n  #3 VOUCHER_ISSUE    ed0c91dac4c5b364... \u2713 Verified"
+    }
+  ]
+}

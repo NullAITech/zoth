@@ -1,682 +1,2624 @@
 {
-  "zoth-memory-vault": {
-    "src": "/videos/terminal/zoth-memory-vault.mp4",
-    "command": "zoth-memory-vault --help",
-    "exitCode": 0,
-    "durationMs": 134,
-    "bytes": 85113,
-    "poster": "/videos/terminal/posters/zoth-memory-vault.webp"
-  },
-  "pixel-cast": {
-    "src": "/videos/terminal/pixel-cast.mp4",
-    "command": "pixel-cast --help",
-    "exitCode": 0,
-    "durationMs": 103,
-    "bytes": 81428,
-    "poster": "/videos/terminal/posters/pixel-cast.webp"
-  },
-  "aether-observatory": {
-    "src": "/videos/terminal/aether-observatory.mp4",
-    "command": "aether-observatory --help",
-    "exitCode": 0,
-    "durationMs": 57,
-    "bytes": 71904,
-    "poster": "/videos/terminal/posters/aether-observatory.webp"
-  },
   "adytum-alchemist-ai-workflow": {
     "src": "/videos/terminal/adytum-alchemist-ai-workflow.mp4",
-    "command": "adytum-alchemist-ai-workflow --help",
-    "exitCode": 0,
-    "durationMs": 84,
-    "bytes": 79560,
-    "poster": "/videos/terminal/posters/adytum-alchemist-ai-workflow.webp"
-  },
-  "azoth-local-agent": {
-    "src": "/videos/terminal/azoth-local-agent.mp4",
-    "command": "azoth-local-agent --help",
-    "exitCode": 0,
-    "durationMs": 1578,
-    "bytes": 76144,
-    "poster": "/videos/terminal/posters/azoth-local-agent.webp"
-  },
-  "sovereign-agent-bridge": {
-    "src": "/videos/terminal/sovereign-agent-bridge.mp4",
-    "command": "sovereign-agent-bridge --help",
-    "exitCode": 0,
-    "durationMs": 217,
-    "bytes": 92447,
-    "poster": "/videos/terminal/posters/sovereign-agent-bridge.webp"
-  },
-  "neuro-memory-daemon": {
-    "src": "/videos/terminal/neuro-memory-daemon.mp4",
-    "command": "neuro-memory-daemon --help",
-    "exitCode": 0,
-    "durationMs": 155,
-    "bytes": 75905,
-    "poster": "/videos/terminal/posters/neuro-memory-daemon.webp"
-  },
-  "zoth-os": {
-    "src": "/videos/terminal/zoth-os.mp4",
-    "command": "zoth-os --help",
-    "exitCode": 0,
-    "durationMs": 138,
-    "bytes": 77970,
-    "poster": "/videos/terminal/posters/zoth-os.webp"
-  },
-  "vector-search-engine": {
-    "src": "/videos/terminal/vector-search-engine.mp4",
-    "command": "vector-search-engine --help",
-    "exitCode": 0,
-    "durationMs": 147,
-    "bytes": 77526,
-    "poster": "/videos/terminal/posters/vector-search-engine.webp"
-  },
-  "deepsearch-research-agent": {
-    "src": "/videos/terminal/deepsearch-research-agent.mp4",
-    "command": "deepsearch-research-agent --help",
-    "exitCode": 0,
-    "durationMs": 314,
-    "bytes": 82973,
-    "poster": "/videos/terminal/posters/deepsearch-research-agent.webp"
-  },
-  "promptmaster-studio": {
-    "src": "/videos/terminal/promptmaster-studio.mp4",
-    "command": "promptmaster-studio --help",
-    "exitCode": 0,
-    "durationMs": 254,
-    "bytes": 85509,
-    "poster": "/videos/terminal/posters/promptmaster-studio.webp"
-  },
-  "hexstrike-arsenal": {
-    "src": "/videos/terminal/hexstrike-arsenal.mp4",
-    "command": "hexstrike-arsenal --help",
-    "exitCode": 0,
-    "durationMs": 147,
-    "bytes": 77585,
-    "poster": "/videos/terminal/posters/hexstrike-arsenal.webp"
-  },
-  "envguard-secrets-vault": {
-    "src": "/videos/terminal/envguard-secrets-vault.mp4",
-    "command": "envguard-secrets-vault --help",
-    "exitCode": 0,
-    "durationMs": 266,
-    "bytes": 78513,
-    "poster": "/videos/terminal/posters/envguard-secrets-vault.webp"
-  },
-  "jwt-inspector-guard": {
-    "src": "/videos/terminal/jwt-inspector-guard.mp4",
-    "command": "jwt-inspector-guard --help",
-    "exitCode": 0,
-    "durationMs": 240,
-    "bytes": 79619,
-    "poster": "/videos/terminal/posters/jwt-inspector-guard.webp"
-  },
-  "payload-entropy-studio": {
-    "src": "/videos/terminal/payload-entropy-studio.mp4",
-    "command": "payload-entropy-studio --help",
-    "exitCode": 0,
-    "durationMs": 238,
-    "bytes": 86943,
-    "poster": "/videos/terminal/posters/payload-entropy-studio.webp"
-  },
-  "web-security-guard": {
-    "src": "/videos/terminal/web-security-guard.mp4",
-    "command": "web-security-guard --help",
-    "exitCode": 0,
-    "durationMs": 253,
-    "bytes": 83974,
-    "poster": "/videos/terminal/posters/web-security-guard.webp"
-  },
-  "polyglot-framework-exporter": {
-    "src": "/videos/terminal/polyglot-framework-exporter.mp4",
-    "command": "polyglot-framework-exporter --help",
-    "exitCode": 0,
-    "durationMs": 247,
-    "bytes": 78259,
-    "poster": "/videos/terminal/posters/polyglot-framework-exporter.webp"
+    "poster": "/videos/terminal/posters/adytum-alchemist-ai-workflow.webp",
+    "log": "/videos/terminal/logs/adytum-alchemist-ai-workflow.json",
+    "bin": "adytum-alchemist-ai-workflow",
+    "commandCount": 3,
+    "durationSec": 8.67,
+    "bytes": 388918,
+    "posterBytes": 97582,
+    "commands": [
+      {
+        "command": "adytum-alchemist-ai-workflow --version",
+        "exitCode": 0,
+        "durationMs": 64,
+        "totalLines": 1
+      },
+      {
+        "command": "adytum-alchemist-ai-workflow list",
+        "exitCode": 0,
+        "durationMs": 61,
+        "totalLines": 22
+      },
+      {
+        "command": "adytum-alchemist-ai-workflow invariants",
+        "exitCode": 0,
+        "durationMs": 61,
+        "totalLines": 24
+      }
+    ]
   },
   "aeo-graph-engine": {
     "src": "/videos/terminal/aeo-graph-engine.mp4",
-    "command": "aeo-graph-engine --help",
-    "exitCode": 0,
-    "durationMs": 278,
-    "bytes": 88951,
-    "poster": "/videos/terminal/posters/aeo-graph-engine.webp"
+    "poster": "/videos/terminal/posters/aeo-graph-engine.webp",
+    "log": "/videos/terminal/logs/aeo-graph-engine.json",
+    "bin": "aeo-graph-engine",
+    "commandCount": 3,
+    "durationSec": 7.67,
+    "bytes": 67989,
+    "posterBytes": 47248,
+    "commands": [
+      {
+        "command": "aeo-graph-engine --version",
+        "exitCode": 0,
+        "durationMs": 85,
+        "totalLines": 1
+      },
+      {
+        "command": "aeo-graph-engine platform",
+        "exitCode": 0,
+        "durationMs": 247,
+        "totalLines": 12
+      },
+      {
+        "command": "aeo-graph-engine --dry-run --niche developer_tools",
+        "exitCode": 0,
+        "durationMs": 231,
+        "totalLines": 1
+      }
+    ]
   },
-  "cwv-speed-engine": {
-    "src": "/videos/terminal/cwv-speed-engine.mp4",
-    "command": "cwv-speed-engine --help",
-    "exitCode": 0,
-    "durationMs": 98,
-    "bytes": 71628,
-    "poster": "/videos/terminal/posters/cwv-speed-engine.webp"
-  },
-  "vision-gesture-control": {
-    "src": "/videos/terminal/vision-gesture-control.mp4",
-    "command": "vision-gesture-control --help",
-    "exitCode": 0,
-    "durationMs": 89,
-    "bytes": 79867,
-    "poster": "/videos/terminal/posters/vision-gesture-control.webp"
-  },
-  "subsweep-lead-scanner": {
-    "src": "/videos/terminal/subsweep-lead-scanner.mp4",
-    "command": "subsweep-lead-scanner --help",
-    "exitCode": 0,
-    "durationMs": 71,
-    "bytes": 78600,
-    "poster": "/videos/terminal/posters/subsweep-lead-scanner.webp"
-  },
-  "omnipost-social-engine": {
-    "src": "/videos/terminal/omnipost-social-engine.mp4",
-    "command": "omnipost-social-engine --help",
-    "exitCode": 0,
-    "durationMs": 81,
-    "bytes": 79914,
-    "poster": "/videos/terminal/posters/omnipost-social-engine.webp"
-  },
-  "cron-rhythm-studio": {
-    "src": "/videos/terminal/cron-rhythm-studio.mp4",
-    "command": "cron-rhythm-studio --help",
-    "exitCode": 0,
-    "durationMs": 117,
-    "bytes": 74688,
-    "poster": "/videos/terminal/posters/cron-rhythm-studio.webp"
-  },
-  "certpath-roadmap-studio": {
-    "src": "/videos/terminal/certpath-roadmap-studio.mp4",
-    "command": "certpath-roadmap-studio --help",
-    "exitCode": 0,
-    "durationMs": 260,
-    "bytes": 83325,
-    "poster": "/videos/terminal/posters/certpath-roadmap-studio.webp"
-  },
-  "pwa-manifest-builder": {
-    "src": "/videos/terminal/pwa-manifest-builder.mp4",
-    "command": "pwa-manifest-builder --help",
-    "exitCode": 0,
-    "durationMs": 289,
-    "bytes": 84348,
-    "poster": "/videos/terminal/posters/pwa-manifest-builder.webp"
-  },
-  "regex-droid-builder": {
-    "src": "/videos/terminal/regex-droid-builder.mp4",
-    "command": "regex-droid-builder --help",
-    "exitCode": 0,
-    "durationMs": 405,
-    "bytes": 79693,
-    "poster": "/videos/terminal/posters/regex-droid-builder.webp"
-  },
-  "schema-illustrator-studio": {
-    "src": "/videos/terminal/schema-illustrator-studio.mp4",
-    "command": "schema-illustrator-studio --help",
-    "exitCode": 0,
-    "durationMs": 239,
-    "bytes": 88517,
-    "poster": "/videos/terminal/posters/schema-illustrator-studio.webp"
-  },
-  "zoth-webgen": {
-    "src": "/videos/terminal/zoth-webgen.mp4",
-    "command": "zoth-webgen --help",
-    "exitCode": 0,
-    "durationMs": 247,
-    "bytes": 90265,
-    "poster": "/videos/terminal/posters/zoth-webgen.webp"
-  },
-  "zoth-swarm-multiplexer": {
-    "src": "/videos/terminal/zoth-swarm-multiplexer.mp4",
-    "command": "zoth-swarm-multiplexer --help",
-    "exitCode": 0,
-    "durationMs": 236,
-    "bytes": 65928,
-    "poster": "/videos/terminal/posters/zoth-swarm-multiplexer.webp"
-  },
-  "webmcp-protocol-inspector": {
-    "src": "/videos/terminal/webmcp-protocol-inspector.mp4",
-    "command": "webmcp-protocol-inspector --help",
-    "exitCode": 0,
-    "durationMs": 166,
-    "bytes": 72750,
-    "poster": "/videos/terminal/posters/webmcp-protocol-inspector.webp"
-  },
-  "anderson-security-sentinel": {
-    "src": "/videos/terminal/anderson-security-sentinel.mp4",
-    "command": "anderson-security-sentinel --help",
-    "exitCode": 0,
-    "durationMs": 288,
-    "bytes": 88768,
-    "poster": "/videos/terminal/posters/anderson-security-sentinel.webp"
-  },
-  "badge3d-coin-generator": {
-    "src": "/videos/terminal/badge3d-coin-generator.mp4",
-    "command": "badge3d-coin-generator --help",
-    "exitCode": 0,
-    "durationMs": 377,
-    "bytes": 76516,
-    "poster": "/videos/terminal/posters/badge3d-coin-generator.webp"
-  },
-  "robots-txt-auditor": {
-    "src": "/videos/terminal/robots-txt-auditor.mp4",
-    "command": "robots-txt-auditor --help",
-    "exitCode": 0,
-    "durationMs": 364,
-    "bytes": 76470,
-    "poster": "/videos/terminal/posters/robots-txt-auditor.webp"
-  },
-  "city-desk": {
-    "src": "/videos/terminal/city-desk.mp4",
-    "command": "city-desk --help",
-    "exitCode": 0,
-    "durationMs": 250,
-    "bytes": 79460,
-    "poster": "/videos/terminal/posters/city-desk.webp"
-  },
-  "agent-egress-sentinel": {
-    "src": "/videos/terminal/agent-egress-sentinel.mp4",
-    "command": "agent-egress-sentinel --help",
-    "exitCode": 0,
-    "durationMs": 218,
-    "bytes": 78344,
-    "poster": "/videos/terminal/posters/agent-egress-sentinel.webp"
-  },
-  "agent-mock-twin": {
-    "src": "/videos/terminal/agent-mock-twin.mp4",
-    "command": "agent-mock-twin --help",
-    "exitCode": 0,
-    "durationMs": 209,
-    "bytes": 76928,
-    "poster": "/videos/terminal/posters/agent-mock-twin.webp"
-  },
-  "agent-prompt-firewall": {
-    "src": "/videos/terminal/agent-prompt-firewall.mp4",
-    "command": "agent-prompt-firewall --help",
-    "exitCode": 0,
-    "durationMs": 217,
-    "bytes": 75972,
-    "poster": "/videos/terminal/posters/agent-prompt-firewall.webp"
-  },
-  "wcag-contrast-guard": {
-    "src": "/videos/terminal/wcag-contrast-guard.mp4",
-    "command": "wcag-contrast-guard --help",
-    "exitCode": 0,
-    "durationMs": 138,
-    "bytes": 83642,
-    "poster": "/videos/terminal/posters/wcag-contrast-guard.webp"
-  },
-  "agent-flight-recorder": {
-    "src": "/videos/terminal/agent-flight-recorder.mp4",
-    "command": "agent-flight-recorder --help",
-    "exitCode": 0,
-    "durationMs": 241,
-    "bytes": 85306,
-    "poster": "/videos/terminal/posters/agent-flight-recorder.webp"
-  },
-  "agent-capsule-jail": {
-    "src": "/videos/terminal/agent-capsule-jail.mp4",
-    "command": "agent-capsule-jail --help",
-    "exitCode": 0,
-    "durationMs": 162,
-    "bytes": 84417,
-    "poster": "/videos/terminal/posters/agent-capsule-jail.webp"
-  },
-  "agent-policy-auditor": {
-    "src": "/videos/terminal/agent-policy-auditor.mp4",
-    "command": "agent-policy-auditor --help",
-    "exitCode": 0,
-    "durationMs": 340,
-    "bytes": 72597,
-    "poster": "/videos/terminal/posters/agent-policy-auditor.webp"
-  },
-  "etsy-pod-forge": {
-    "src": "/videos/terminal/etsy-pod-forge.mp4",
-    "command": "etsy-pod-forge --help",
-    "exitCode": 0,
-    "durationMs": 351,
-    "bytes": 80862,
-    "poster": "/videos/terminal/posters/etsy-pod-forge.webp"
-  },
-  "etsy-connector": {
-    "src": "/videos/terminal/etsy-connector.mp4",
-    "command": "etsy-connector --help",
-    "exitCode": 0,
-    "durationMs": 318,
-    "bytes": 83418,
-    "poster": "/videos/terminal/posters/etsy-connector.webp"
-  },
-  "mcp-lens": {
-    "src": "/videos/terminal/mcp-lens.mp4",
-    "command": "mcp-lens --help",
-    "exitCode": 0,
-    "durationMs": 298,
-    "bytes": 77880,
-    "poster": "/videos/terminal/posters/mcp-lens.webp"
+  "aether-observatory": {
+    "src": "/videos/terminal/aether-observatory.mp4",
+    "poster": "/videos/terminal/posters/aether-observatory.webp",
+    "log": "/videos/terminal/logs/aether-observatory.json",
+    "bin": "aether-observatory",
+    "commandCount": 2,
+    "durationSec": 5.75,
+    "bytes": 59396,
+    "posterBytes": 48304,
+    "commands": [
+      {
+        "command": "aether-observatory --version",
+        "exitCode": 0,
+        "durationMs": 58,
+        "totalLines": 1
+      },
+      {
+        "command": "aether-observatory --help",
+        "exitCode": 0,
+        "durationMs": 54,
+        "totalLines": 14
+      }
+    ]
   },
   "agent-budget-sentinel": {
     "src": "/videos/terminal/agent-budget-sentinel.mp4",
-    "command": "agent-budget-sentinel --help",
-    "exitCode": 0,
-    "durationMs": 484,
-    "bytes": 81873,
-    "poster": "/videos/terminal/posters/agent-budget-sentinel.webp"
+    "poster": "/videos/terminal/posters/agent-budget-sentinel.webp",
+    "log": "/videos/terminal/logs/agent-budget-sentinel.json",
+    "bin": "agent-budget-sentinel",
+    "commandCount": 3,
+    "durationSec": 8.25,
+    "bytes": 168130,
+    "posterBytes": 53520,
+    "commands": [
+      {
+        "command": "agent-budget-sentinel --version",
+        "exitCode": 0,
+        "durationMs": 195,
+        "totalLines": 1
+      },
+      {
+        "command": "agent-budget-sentinel status",
+        "exitCode": 0,
+        "durationMs": 259,
+        "totalLines": 10
+      },
+      {
+        "command": "agent-budget-sentinel --status --json",
+        "exitCode": 0,
+        "durationMs": 231,
+        "totalLines": 67
+      }
+    ]
+  },
+  "agent-capsule-jail": {
+    "src": "/videos/terminal/agent-capsule-jail.mp4",
+    "poster": "/videos/terminal/posters/agent-capsule-jail.webp",
+    "log": "/videos/terminal/logs/agent-capsule-jail.json",
+    "bin": "agent-capsule-jail",
+    "commandCount": 2,
+    "durationSec": 5.17,
+    "bytes": 39773,
+    "posterBytes": 26520,
+    "commands": [
+      {
+        "command": "agent-capsule-jail --version",
+        "exitCode": 0,
+        "durationMs": 62,
+        "totalLines": 1
+      },
+      {
+        "command": "agent-capsule-jail --ui",
+        "exitCode": 0,
+        "durationMs": 53,
+        "totalLines": 2
+      }
+    ]
+  },
+  "agent-egress-sentinel": {
+    "src": "/videos/terminal/agent-egress-sentinel.mp4",
+    "poster": "/videos/terminal/posters/agent-egress-sentinel.webp",
+    "log": "/videos/terminal/logs/agent-egress-sentinel.json",
+    "bin": "agent-egress-sentinel",
+    "commandCount": 3,
+    "durationSec": 8.5,
+    "bytes": 247239,
+    "posterBytes": 65344,
+    "commands": [
+      {
+        "command": "agent-egress-sentinel --version",
+        "exitCode": 0,
+        "durationMs": 91,
+        "totalLines": 1
+      },
+      {
+        "command": "agent-egress-sentinel --status --json",
+        "exitCode": 0,
+        "durationMs": 95,
+        "totalLines": 15
+      },
+      {
+        "command": "agent-egress-sentinel --status",
+        "exitCode": 0,
+        "durationMs": 97,
+        "totalLines": 21
+      }
+    ]
+  },
+  "agent-flight-recorder": {
+    "src": "/videos/terminal/agent-flight-recorder.mp4",
+    "poster": "/videos/terminal/posters/agent-flight-recorder.webp",
+    "log": "/videos/terminal/logs/agent-flight-recorder.json",
+    "bin": "agent-flight-recorder",
+    "commandCount": 3,
+    "durationSec": 8.5,
+    "bytes": 281080,
+    "posterBytes": 75068,
+    "commands": [
+      {
+        "command": "agent-flight-recorder --version",
+        "exitCode": 0,
+        "durationMs": 87,
+        "totalLines": 1
+      },
+      {
+        "command": "agent-flight-recorder --status --json",
+        "exitCode": 0,
+        "durationMs": 115,
+        "totalLines": 59
+      },
+      {
+        "command": "agent-flight-recorder --status",
+        "exitCode": 0,
+        "durationMs": 101,
+        "totalLines": 15
+      }
+    ]
   },
   "agent-gods-eye": {
     "src": "/videos/terminal/agent-gods-eye.mp4",
-    "command": "agent-gods-eye --help",
-    "exitCode": 0,
-    "durationMs": 347,
-    "bytes": 72274,
-    "poster": "/videos/terminal/posters/agent-gods-eye.webp"
+    "poster": "/videos/terminal/posters/agent-gods-eye.webp",
+    "log": "/videos/terminal/logs/agent-gods-eye.json",
+    "bin": "agent-gods-eye",
+    "commandCount": 3,
+    "durationSec": 7.67,
+    "bytes": 116450,
+    "posterBytes": 60110,
+    "commands": [
+      {
+        "command": "agent-gods-eye --version",
+        "exitCode": 0,
+        "durationMs": 143,
+        "totalLines": 1
+      },
+      {
+        "command": "agent-gods-eye --help",
+        "exitCode": 0,
+        "durationMs": 126,
+        "totalLines": 22
+      },
+      {
+        "command": "agent-gods-eye --status --json",
+        "exitCode": 0,
+        "durationMs": 128,
+        "totalLines": 1
+      }
+    ]
   },
-  "shopify-connector": {
-    "src": "/videos/terminal/shopify-connector.mp4",
-    "command": "shopify-connector --help",
-    "exitCode": 0,
-    "durationMs": 371,
-    "bytes": 75515,
-    "poster": "/videos/terminal/posters/shopify-connector.webp"
+  "agent-mock-twin": {
+    "src": "/videos/terminal/agent-mock-twin.mp4",
+    "poster": "/videos/terminal/posters/agent-mock-twin.webp",
+    "log": "/videos/terminal/logs/agent-mock-twin.json",
+    "bin": "agent-mock-twin",
+    "commandCount": 3,
+    "durationSec": 8.08,
+    "bytes": 142938,
+    "posterBytes": 40650,
+    "commands": [
+      {
+        "command": "agent-mock-twin --version",
+        "exitCode": 0,
+        "durationMs": 146,
+        "totalLines": 1
+      },
+      {
+        "command": "agent-mock-twin status",
+        "exitCode": 0,
+        "durationMs": 140,
+        "totalLines": 11
+      },
+      {
+        "command": "agent-mock-twin --status --json",
+        "exitCode": 0,
+        "durationMs": 134,
+        "totalLines": 17
+      }
+    ]
   },
-  "printify-connector": {
-    "src": "/videos/terminal/printify-connector.mp4",
-    "command": "printify-connector --help",
-    "exitCode": 0,
-    "durationMs": 335,
-    "bytes": 78935,
-    "poster": "/videos/terminal/posters/printify-connector.webp"
+  "agent-policy-auditor": {
+    "src": "/videos/terminal/agent-policy-auditor.mp4",
+    "poster": "/videos/terminal/posters/agent-policy-auditor.webp",
+    "log": "/videos/terminal/logs/agent-policy-auditor.json",
+    "bin": "agent-policy-auditor",
+    "commandCount": 3,
+    "durationSec": 8.42,
+    "bytes": 170214,
+    "posterBytes": 47320,
+    "commands": [
+      {
+        "command": "agent-policy-auditor --version",
+        "exitCode": 0,
+        "durationMs": 119,
+        "totalLines": 1
+      },
+      {
+        "command": "agent-policy-auditor status",
+        "exitCode": 0,
+        "durationMs": 143,
+        "totalLines": 13
+      },
+      {
+        "command": "agent-policy-auditor --status --json",
+        "exitCode": 0,
+        "durationMs": 129,
+        "totalLines": 19
+      }
+    ]
   },
-  "gelato-connector": {
-    "src": "/videos/terminal/gelato-connector.mp4",
-    "command": "gelato-connector --help",
-    "exitCode": 0,
-    "durationMs": 199,
-    "bytes": 76433,
-    "poster": "/videos/terminal/posters/gelato-connector.webp"
+  "agent-prompt-firewall": {
+    "src": "/videos/terminal/agent-prompt-firewall.mp4",
+    "poster": "/videos/terminal/posters/agent-prompt-firewall.webp",
+    "log": "/videos/terminal/logs/agent-prompt-firewall.json",
+    "bin": "agent-prompt-firewall",
+    "commandCount": 3,
+    "durationSec": 8.5,
+    "bytes": 280483,
+    "posterBytes": 76104,
+    "commands": [
+      {
+        "command": "agent-prompt-firewall --version",
+        "exitCode": 0,
+        "durationMs": 86,
+        "totalLines": 1
+      },
+      {
+        "command": "agent-prompt-firewall --status --json",
+        "exitCode": 0,
+        "durationMs": 91,
+        "totalLines": 22
+      },
+      {
+        "command": "agent-prompt-firewall --status",
+        "exitCode": 0,
+        "durationMs": 90,
+        "totalLines": 15
+      }
+    ]
   },
   "agent-voice-call": {
     "src": "/videos/terminal/agent-voice-call.mp4",
-    "command": "agent-voice-call --help",
-    "exitCode": 0,
-    "durationMs": 386,
-    "bytes": 74667,
-    "poster": "/videos/terminal/posters/agent-voice-call.webp"
+    "poster": "/videos/terminal/posters/agent-voice-call.webp",
+    "log": "/videos/terminal/logs/agent-voice-call.json",
+    "bin": "agent-voice-call",
+    "commandCount": 3,
+    "durationSec": 7.33,
+    "bytes": 64664,
+    "posterBytes": 45150,
+    "commands": [
+      {
+        "command": "agent-voice-call --version",
+        "exitCode": 0,
+        "durationMs": 120,
+        "totalLines": 1
+      },
+      {
+        "command": "agent-voice-call status",
+        "exitCode": 0,
+        "durationMs": 193,
+        "totalLines": 9
+      },
+      {
+        "command": "agent-voice-call history",
+        "exitCode": 0,
+        "durationMs": 123,
+        "totalLines": 1
+      }
+    ]
   },
-  "pod-smart-router": {
-    "src": "/videos/terminal/pod-smart-router.mp4",
-    "command": "pod-smart-router --help",
-    "exitCode": 0,
-    "durationMs": 204,
-    "bytes": 72724,
-    "poster": "/videos/terminal/posters/pod-smart-router.webp"
-  },
-  "digital-asset-forge": {
-    "src": "/videos/terminal/digital-asset-forge.mp4",
-    "command": "digital-asset-forge --help",
-    "exitCode": 0,
-    "durationMs": 170,
-    "bytes": 74904,
-    "poster": "/videos/terminal/posters/digital-asset-forge.webp"
-  },
-  "pod-mockup-forge": {
-    "src": "/videos/terminal/pod-mockup-forge.mp4",
-    "command": "pod-mockup-forge --help",
-    "exitCode": 0,
-    "durationMs": 181,
-    "bytes": 81737,
-    "poster": "/videos/terminal/posters/pod-mockup-forge.webp"
-  },
-  "pod-margin-sentinel": {
-    "src": "/videos/terminal/pod-margin-sentinel.mp4",
-    "command": "pod-margin-sentinel --help",
-    "exitCode": 0,
-    "durationMs": 168,
-    "bytes": 78997,
-    "poster": "/videos/terminal/posters/pod-margin-sentinel.webp"
+  "anderson-security-sentinel": {
+    "src": "/videos/terminal/anderson-security-sentinel.mp4",
+    "poster": "/videos/terminal/posters/anderson-security-sentinel.webp",
+    "log": "/videos/terminal/logs/anderson-security-sentinel.json",
+    "bin": "anderson-security-sentinel",
+    "commandCount": 3,
+    "durationSec": 7.83,
+    "bytes": 123049,
+    "posterBytes": 68144,
+    "commands": [
+      {
+        "command": "anderson-security-sentinel --version",
+        "exitCode": 0,
+        "durationMs": 89,
+        "totalLines": 1
+      },
+      {
+        "command": "anderson-security-sentinel status",
+        "exitCode": 0,
+        "durationMs": 93,
+        "totalLines": 1
+      },
+      {
+        "command": "anderson-security-sentinel --status --json",
+        "exitCode": 0,
+        "durationMs": 94,
+        "totalLines": 22
+      }
+    ]
   },
   "audiocipher-stego-engine": {
     "src": "/videos/terminal/audiocipher-stego-engine.mp4",
-    "command": "audiocipher-stego-engine --help",
-    "exitCode": 0,
-    "durationMs": 261,
-    "bytes": 87282,
-    "poster": "/videos/terminal/posters/audiocipher-stego-engine.webp"
+    "poster": "/videos/terminal/posters/audiocipher-stego-engine.webp",
+    "log": "/videos/terminal/logs/audiocipher-stego-engine.json",
+    "bin": "audiocipher-stego-engine",
+    "commandCount": 3,
+    "durationSec": 8.08,
+    "bytes": 187876,
+    "posterBytes": 76298,
+    "commands": [
+      {
+        "command": "audiocipher-stego-engine --version",
+        "exitCode": 0,
+        "durationMs": 89,
+        "totalLines": 1
+      },
+      {
+        "command": "audiocipher-stego-engine --status --json",
+        "exitCode": 0,
+        "durationMs": 113,
+        "totalLines": 22
+      },
+      {
+        "command": "audiocipher-stego-engine --status",
+        "exitCode": 0,
+        "durationMs": 99,
+        "totalLines": 6
+      }
+    ]
   },
-  "cyber-turtle-studio": {
-    "src": "/videos/terminal/cyber-turtle-studio.mp4",
-    "command": "cyber-turtle-studio --help",
-    "exitCode": 0,
-    "durationMs": 412,
-    "bytes": 76628,
-    "poster": "/videos/terminal/posters/cyber-turtle-studio.webp"
+  "azoth-local-agent": {
+    "src": "/videos/terminal/azoth-local-agent.mp4",
+    "poster": "/videos/terminal/posters/azoth-local-agent.webp",
+    "log": "/videos/terminal/logs/azoth-local-agent.json",
+    "bin": "azoth-local-agent",
+    "commandCount": 3,
+    "durationSec": 8.5,
+    "bytes": 192484,
+    "posterBytes": 47494,
+    "commands": [
+      {
+        "command": "azoth-local-agent --version",
+        "exitCode": 0,
+        "durationMs": 1172,
+        "totalLines": 1
+      },
+      {
+        "command": "azoth-local-agent --status --json",
+        "exitCode": 0,
+        "durationMs": 1168,
+        "totalLines": 151
+      },
+      {
+        "command": "azoth-local-agent --status",
+        "exitCode": 0,
+        "durationMs": 1170,
+        "totalLines": 18
+      }
+    ]
   },
-  "datamosh-glitch-studio": {
-    "src": "/videos/terminal/datamosh-glitch-studio.mp4",
-    "command": "datamosh-glitch-studio --help",
-    "exitCode": 0,
-    "durationMs": 252,
-    "bytes": 78580,
-    "poster": "/videos/terminal/posters/datamosh-glitch-studio.webp"
+  "badge3d-coin-generator": {
+    "src": "/videos/terminal/badge3d-coin-generator.mp4",
+    "poster": "/videos/terminal/posters/badge3d-coin-generator.webp",
+    "log": "/videos/terminal/logs/badge3d-coin-generator.json",
+    "bin": "badge3d-coin-generator",
+    "commandCount": 3,
+    "durationSec": 8.5,
+    "bytes": 268223,
+    "posterBytes": 48826,
+    "commands": [
+      {
+        "command": "badge3d-coin-generator --version",
+        "exitCode": 0,
+        "durationMs": 215,
+        "totalLines": 1
+      },
+      {
+        "command": "badge3d-coin-generator presets",
+        "exitCode": 0,
+        "durationMs": 218,
+        "totalLines": 20
+      },
+      {
+        "command": "badge3d-coin-generator diagnostics",
+        "exitCode": 0,
+        "durationMs": 441,
+        "totalLines": 38
+      }
+    ]
   },
-  "nexus-3d-scene-studio": {
-    "src": "/videos/terminal/nexus-3d-scene-studio.mp4",
-    "command": "nexus-3d-scene-studio --help",
-    "exitCode": 0,
-    "durationMs": 549,
-    "bytes": 77567,
-    "poster": "/videos/terminal/posters/nexus-3d-scene-studio.webp"
+  "certpath-roadmap-studio": {
+    "src": "/videos/terminal/certpath-roadmap-studio.mp4",
+    "poster": "/videos/terminal/posters/certpath-roadmap-studio.webp",
+    "log": "/videos/terminal/logs/certpath-roadmap-studio.json",
+    "bin": "certpath-roadmap-studio",
+    "commandCount": 3,
+    "durationSec": 8.67,
+    "bytes": 268020,
+    "posterBytes": 67286,
+    "commands": [
+      {
+        "command": "certpath-roadmap-studio --version",
+        "exitCode": 0,
+        "durationMs": 91,
+        "totalLines": 1
+      },
+      {
+        "command": "certpath-roadmap-studio stats",
+        "exitCode": 0,
+        "durationMs": 256,
+        "totalLines": 29
+      },
+      {
+        "command": "certpath-roadmap-studio roles",
+        "exitCode": 0,
+        "durationMs": 234,
+        "totalLines": 14
+      }
+    ]
   },
-  "ufo-sacred-geometry": {
-    "src": "/videos/terminal/ufo-sacred-geometry.mp4",
-    "command": "ufo-sacred-geometry --help",
-    "exitCode": 0,
-    "durationMs": 562,
-    "bytes": 81211,
-    "poster": "/videos/terminal/posters/ufo-sacred-geometry.webp"
-  },
-  "likeness-desk": {
-    "src": "/videos/terminal/likeness-desk.mp4",
-    "command": "likeness-desk --help",
-    "exitCode": 0,
-    "durationMs": 247,
-    "bytes": 84579,
-    "poster": "/videos/terminal/posters/likeness-desk.webp"
-  },
-  "osint-scout-skill": {
-    "src": "/videos/terminal/osint-scout-skill.mp4",
-    "command": "osint-scout-skill --help",
-    "exitCode": 0,
-    "durationMs": 270,
-    "bytes": 74310,
-    "poster": "/videos/terminal/posters/osint-scout-skill.webp"
-  },
-  "zoth-osint": {
-    "src": "/videos/terminal/zoth-osint.mp4",
-    "command": "zoth-osint --help",
-    "exitCode": 0,
-    "durationMs": 363,
-    "bytes": 81623,
-    "poster": "/videos/terminal/posters/zoth-osint.webp"
-  },
-  "zoth-bolt": {
-    "src": "/videos/terminal/zoth-bolt.mp4",
-    "command": "zoth-bolt --help",
-    "exitCode": 0,
-    "durationMs": 248,
-    "bytes": 89274,
-    "poster": "/videos/terminal/posters/zoth-bolt.webp"
-  },
-  "zoth-civilization": {
-    "src": "/videos/terminal/zoth-civilization.mp4",
-    "command": "zoth-civilization --help",
-    "exitCode": 0,
-    "durationMs": 257,
-    "bytes": 77764,
-    "poster": "/videos/terminal/posters/zoth-civilization.webp"
-  },
-  "storefront-catalog": {
-    "src": "/videos/terminal/storefront-catalog.mp4",
-    "command": "storefront-catalog --help",
-    "exitCode": 0,
-    "durationMs": 531,
-    "bytes": 56945,
-    "poster": "/videos/terminal/posters/storefront-catalog.webp"
-  },
-  "shodan-surface-sentinel": {
-    "src": "/videos/terminal/shodan-surface-sentinel.mp4",
-    "command": "shodan-surface-sentinel --help",
-    "exitCode": 0,
-    "durationMs": 249,
-    "bytes": 76824,
-    "poster": "/videos/terminal/posters/shodan-surface-sentinel.webp"
-  },
-  "ghidra-mcp-bridge": {
-    "src": "/videos/terminal/ghidra-mcp-bridge.mp4",
-    "command": "ghidra-mcp-bridge --help",
-    "exitCode": 0,
-    "durationMs": 449,
-    "bytes": 92341,
-    "poster": "/videos/terminal/posters/ghidra-mcp-bridge.webp"
-  },
-  "zoth-ascii-magic": {
-    "src": "/videos/terminal/zoth-ascii-magic.mp4",
-    "command": "zoth-ascii-magic --help",
-    "exitCode": 0,
-    "durationMs": 266,
-    "bytes": 82891,
-    "poster": "/videos/terminal/posters/zoth-ascii-magic.webp"
-  },
-  "yara-sigma-forge": {
-    "src": "/videos/terminal/yara-sigma-forge.mp4",
-    "command": "yara-sigma-forge --help",
-    "exitCode": 0,
-    "durationMs": 261,
-    "bytes": 84656,
-    "poster": "/videos/terminal/posters/yara-sigma-forge.webp"
-  },
-  "reality-shader-forge": {
-    "src": "/videos/terminal/reality-shader-forge.mp4",
-    "command": "reality-shader-forge --help",
-    "exitCode": 0,
-    "durationMs": 266,
-    "bytes": 81875,
-    "poster": "/videos/terminal/posters/reality-shader-forge.webp"
-  },
-  "producthunt-connector": {
-    "src": "/videos/terminal/producthunt-connector.mp4",
-    "command": "producthunt-connector --help",
-    "exitCode": 0,
-    "durationMs": 420,
-    "bytes": 79374,
-    "poster": "/videos/terminal/posters/producthunt-connector.webp"
-  },
-  "zoth-relay": {
-    "src": "/videos/terminal/zoth-relay.mp4",
-    "command": "zoth-relay --help",
-    "exitCode": 0,
-    "durationMs": 217,
-    "bytes": 70954,
-    "poster": "/videos/terminal/posters/zoth-relay.webp"
-  },
-  "zela-glasses-guide": {
-    "src": "/videos/terminal/zela-glasses-guide.mp4",
-    "command": "zela-glasses-guide --help",
-    "exitCode": 0,
-    "durationMs": 268,
-    "bytes": 70856,
-    "poster": "/videos/terminal/posters/zela-glasses-guide.webp"
-  },
-  "zoth-bot": {
-    "src": "/videos/terminal/zoth-bot.mp4",
-    "command": "zoth-bot --help",
-    "exitCode": 0,
-    "durationMs": 377,
-    "bytes": 72009,
-    "poster": "/videos/terminal/posters/zoth-bot.webp"
-  },
-  "zoth-bounty": {
-    "src": "/videos/terminal/zoth-bounty.mp4",
-    "command": "zoth-bounty --help",
-    "exitCode": 0,
-    "durationMs": 293,
-    "bytes": 74393,
-    "poster": "/videos/terminal/posters/zoth-bounty.webp"
-  },
-  "zoth-scene-foundry": {
-    "src": "/videos/terminal/zoth-scene-foundry.mp4",
-    "command": "zoth-scene-foundry --help",
-    "exitCode": 0,
-    "durationMs": 256,
-    "bytes": 76124,
-    "poster": "/videos/terminal/posters/zoth-scene-foundry.webp"
-  },
-  "zoth-math-pillar": {
-    "src": "/videos/terminal/zoth-math-pillar.mp4",
-    "command": "zoth-math-pillar --help",
-    "exitCode": 0,
-    "durationMs": 251,
-    "bytes": 38381,
-    "poster": "/videos/terminal/posters/zoth-math-pillar.webp"
-  },
-  "zothos-lite": {
-    "src": "/videos/terminal/zothos-lite.mp4",
-    "command": "zothos-lite --help",
-    "exitCode": 0,
-    "durationMs": 254,
-    "bytes": 85714,
-    "poster": "/videos/terminal/posters/zothos-lite.webp"
-  },
-  "zothnet": {
-    "src": "/videos/terminal/zothnet.mp4",
-    "command": "zothnet --help",
-    "exitCode": 0,
-    "durationMs": 24,
-    "bytes": 81510,
-    "poster": "/videos/terminal/posters/zothnet.webp"
+  "city-desk": {
+    "src": "/videos/terminal/city-desk.mp4",
+    "poster": "/videos/terminal/posters/city-desk.webp",
+    "log": "/videos/terminal/logs/city-desk.json",
+    "bin": "city-desk",
+    "commandCount": 3,
+    "durationSec": 7.67,
+    "bytes": 178879,
+    "posterBytes": 61582,
+    "commands": [
+      {
+        "command": "city-desk --version",
+        "exitCode": 0,
+        "durationMs": 88,
+        "totalLines": 1
+      },
+      {
+        "command": "city-desk --status --json",
+        "exitCode": 0,
+        "durationMs": 211,
+        "totalLines": 27
+      },
+      {
+        "command": "city-desk --status",
+        "exitCode": 0,
+        "durationMs": 117,
+        "totalLines": 6
+      }
+    ]
   },
   "creatorplaybooks": {
     "src": "/videos/terminal/creatorplaybooks.mp4",
-    "command": "creatorplaybooks --help",
-    "exitCode": 0,
-    "durationMs": 30,
-    "bytes": 85362,
-    "poster": "/videos/terminal/posters/creatorplaybooks.webp"
+    "poster": "/videos/terminal/posters/creatorplaybooks.webp",
+    "log": "/videos/terminal/logs/creatorplaybooks.json",
+    "bin": "creatorplaybooks",
+    "commandCount": 3,
+    "durationSec": 7.5,
+    "bytes": 83809,
+    "posterBytes": 67634,
+    "commands": [
+      {
+        "command": "creatorplaybooks --version",
+        "exitCode": 0,
+        "durationMs": 4,
+        "totalLines": 1
+      },
+      {
+        "command": "creatorplaybooks --help",
+        "exitCode": 0,
+        "durationMs": 5,
+        "totalLines": 14
+      },
+      {
+        "command": "creatorplaybooks --status --json",
+        "exitCode": 0,
+        "durationMs": 26,
+        "totalLines": 2
+      }
+    ]
   },
-  "zoth-obsidian-tracker": {
-    "src": "/videos/terminal/zoth-obsidian-tracker.mp4",
-    "command": "zoth-obsidian-tracker --help",
-    "exitCode": 0,
-    "durationMs": 322,
-    "bytes": 70432,
-    "poster": "/videos/terminal/posters/zoth-obsidian-tracker.webp"
+  "cron-rhythm-studio": {
+    "src": "/videos/terminal/cron-rhythm-studio.mp4",
+    "poster": "/videos/terminal/posters/cron-rhythm-studio.webp",
+    "log": "/videos/terminal/logs/cron-rhythm-studio.json",
+    "bin": "cron-rhythm-studio",
+    "commandCount": 3,
+    "durationSec": 8.17,
+    "bytes": 169466,
+    "posterBytes": 60652,
+    "commands": [
+      {
+        "command": "cron-rhythm-studio --version",
+        "exitCode": 0,
+        "durationMs": 86,
+        "totalLines": 1
+      },
+      {
+        "command": "cron-rhythm-studio --status --json",
+        "exitCode": 0,
+        "durationMs": 184,
+        "totalLines": 39
+      },
+      {
+        "command": "cron-rhythm-studio --status",
+        "exitCode": 0,
+        "durationMs": 97,
+        "totalLines": 6
+      }
+    ]
   },
-  "zoth-x-connector": {
-    "src": "/videos/terminal/zoth-x-connector.mp4",
-    "command": "zoth-x-connector --help",
-    "exitCode": 0,
-    "durationMs": 147,
-    "bytes": 64117,
-    "poster": "/videos/terminal/posters/zoth-x-connector.webp"
+  "cwv-speed-engine": {
+    "src": "/videos/terminal/cwv-speed-engine.mp4",
+    "poster": "/videos/terminal/posters/cwv-speed-engine.webp",
+    "log": "/videos/terminal/logs/cwv-speed-engine.json",
+    "bin": "cwv-speed-engine",
+    "commandCount": 3,
+    "durationSec": 7.92,
+    "bytes": 167084,
+    "posterBytes": 71510,
+    "commands": [
+      {
+        "command": "cwv-speed-engine --version",
+        "exitCode": 0,
+        "durationMs": 62,
+        "totalLines": 1
+      },
+      {
+        "command": "cwv-speed-engine --status --json",
+        "exitCode": 0,
+        "durationMs": 63,
+        "totalLines": 19
+      },
+      {
+        "command": "cwv-speed-engine --status",
+        "exitCode": 0,
+        "durationMs": 61,
+        "totalLines": 6
+      }
+    ]
   },
-  "zoth-egregore": {
-    "src": "/videos/terminal/zoth-egregore.mp4",
-    "command": "zoth-egregore --help",
-    "exitCode": 0,
-    "durationMs": 371,
-    "bytes": 61739,
-    "poster": "/videos/terminal/posters/zoth-egregore.webp"
+  "cyber-turtle-studio": {
+    "src": "/videos/terminal/cyber-turtle-studio.mp4",
+    "poster": "/videos/terminal/posters/cyber-turtle-studio.webp",
+    "log": "/videos/terminal/logs/cyber-turtle-studio.json",
+    "bin": "cyber-turtle-studio",
+    "commandCount": 3,
+    "durationSec": 8.42,
+    "bytes": 292253,
+    "posterBytes": 78128,
+    "commands": [
+      {
+        "command": "cyber-turtle-studio --version",
+        "exitCode": 0,
+        "durationMs": 86,
+        "totalLines": 1
+      },
+      {
+        "command": "cyber-turtle-studio presets",
+        "exitCode": 0,
+        "durationMs": 137,
+        "totalLines": 47
+      },
+      {
+        "command": "cyber-turtle-studio platform",
+        "exitCode": 0,
+        "durationMs": 135,
+        "totalLines": 11
+      }
+    ]
   },
-  "zoth-bot-os": {
-    "src": "/videos/terminal/zoth-bot-os.mp4",
-    "command": "zoth-bot-os --help",
-    "exitCode": 0,
-    "durationMs": 26,
-    "bytes": 90050,
-    "poster": "/videos/terminal/posters/zoth-bot-os.webp"
+  "datamosh-glitch-studio": {
+    "src": "/videos/terminal/datamosh-glitch-studio.mp4",
+    "poster": "/videos/terminal/posters/datamosh-glitch-studio.webp",
+    "log": "/videos/terminal/logs/datamosh-glitch-studio.json",
+    "bin": "datamosh-glitch-studio",
+    "commandCount": 3,
+    "durationSec": 7.92,
+    "bytes": 153451,
+    "posterBytes": 65060,
+    "commands": [
+      {
+        "command": "datamosh-glitch-studio --version",
+        "exitCode": 0,
+        "durationMs": 90,
+        "totalLines": 1
+      },
+      {
+        "command": "datamosh-glitch-studio --status --json",
+        "exitCode": 0,
+        "durationMs": 132,
+        "totalLines": 31
+      },
+      {
+        "command": "datamosh-glitch-studio --status",
+        "exitCode": 0,
+        "durationMs": 105,
+        "totalLines": 6
+      }
+    ]
+  },
+  "deepsearch-research-agent": {
+    "src": "/videos/terminal/deepsearch-research-agent.mp4",
+    "poster": "/videos/terminal/posters/deepsearch-research-agent.webp",
+    "log": "/videos/terminal/logs/deepsearch-research-agent.json",
+    "bin": "deepsearch-research-agent",
+    "commandCount": 3,
+    "durationSec": 8.42,
+    "bytes": 301782,
+    "posterBytes": 53252,
+    "commands": [
+      {
+        "command": "deepsearch-research-agent --version",
+        "exitCode": 0,
+        "durationMs": 88,
+        "totalLines": 1
+      },
+      {
+        "command": "deepsearch-research-agent --help",
+        "exitCode": 0,
+        "durationMs": 214,
+        "totalLines": 24
+      },
+      {
+        "command": "deepsearch-research-agent platform",
+        "exitCode": 0,
+        "durationMs": 420,
+        "totalLines": 33
+      }
+    ]
+  },
+  "digital-asset-forge": {
+    "src": "/videos/terminal/digital-asset-forge.mp4",
+    "poster": "/videos/terminal/posters/digital-asset-forge.webp",
+    "log": "/videos/terminal/logs/digital-asset-forge.json",
+    "bin": "digital-asset-forge",
+    "commandCount": 3,
+    "durationSec": 7.92,
+    "bytes": 117901,
+    "posterBytes": 67728,
+    "commands": [
+      {
+        "command": "digital-asset-forge --version",
+        "exitCode": 0,
+        "durationMs": 136,
+        "totalLines": 1
+      },
+      {
+        "command": "digital-asset-forge status",
+        "exitCode": 0,
+        "durationMs": 194,
+        "totalLines": 1
+      },
+      {
+        "command": "digital-asset-forge guide",
+        "exitCode": 0,
+        "durationMs": 144,
+        "totalLines": 53
+      }
+    ]
+  },
+  "envguard-secrets-vault": {
+    "src": "/videos/terminal/envguard-secrets-vault.mp4",
+    "poster": "/videos/terminal/posters/envguard-secrets-vault.webp",
+    "log": "/videos/terminal/logs/envguard-secrets-vault.json",
+    "bin": "envguard-secrets-vault",
+    "commandCount": 3,
+    "durationSec": 8.42,
+    "bytes": 311053,
+    "posterBytes": 52862,
+    "commands": [
+      {
+        "command": "envguard-secrets-vault --version",
+        "exitCode": 0,
+        "durationMs": 89,
+        "totalLines": 1
+      },
+      {
+        "command": "envguard-secrets-vault --help",
+        "exitCode": 0,
+        "durationMs": 207,
+        "totalLines": 26
+      },
+      {
+        "command": "envguard-secrets-vault platform",
+        "exitCode": 0,
+        "durationMs": 207,
+        "totalLines": 35
+      }
+    ]
+  },
+  "etsy-connector": {
+    "src": "/videos/terminal/etsy-connector.mp4",
+    "poster": "/videos/terminal/posters/etsy-connector.webp",
+    "log": "/videos/terminal/logs/etsy-connector.json",
+    "bin": "etsy-connector",
+    "commandCount": 3,
+    "durationSec": 7.67,
+    "bytes": 87180,
+    "posterBytes": 47426,
+    "commands": [
+      {
+        "command": "etsy-connector --version",
+        "exitCode": 0,
+        "durationMs": 108,
+        "totalLines": 1
+      },
+      {
+        "command": "etsy-connector status",
+        "exitCode": 0,
+        "durationMs": 116,
+        "totalLines": 1
+      },
+      {
+        "command": "etsy-connector --status --json",
+        "exitCode": 0,
+        "durationMs": 107,
+        "totalLines": 17
+      }
+    ]
+  },
+  "etsy-pod-forge": {
+    "src": "/videos/terminal/etsy-pod-forge.mp4",
+    "poster": "/videos/terminal/posters/etsy-pod-forge.webp",
+    "log": "/videos/terminal/logs/etsy-pod-forge.json",
+    "bin": "etsy-pod-forge",
+    "commandCount": 3,
+    "durationSec": 7.67,
+    "bytes": 96048,
+    "posterBytes": 47426,
+    "commands": [
+      {
+        "command": "etsy-pod-forge --version",
+        "exitCode": 0,
+        "durationMs": 154,
+        "totalLines": 1
+      },
+      {
+        "command": "etsy-pod-forge status",
+        "exitCode": 0,
+        "durationMs": 166,
+        "totalLines": 7
+      },
+      {
+        "command": "etsy-pod-forge --status --json",
+        "exitCode": 0,
+        "durationMs": 161,
+        "totalLines": 12
+      }
+    ]
+  },
+  "gelato-connector": {
+    "src": "/videos/terminal/gelato-connector.mp4",
+    "poster": "/videos/terminal/posters/gelato-connector.webp",
+    "log": "/videos/terminal/logs/gelato-connector.json",
+    "bin": "gelato-connector",
+    "commandCount": 3,
+    "durationSec": 8.0,
+    "bytes": 191970,
+    "posterBytes": 57658,
+    "commands": [
+      {
+        "command": "gelato-connector --version",
+        "exitCode": 0,
+        "durationMs": 104,
+        "totalLines": 1
+      },
+      {
+        "command": "gelato-connector status",
+        "exitCode": 0,
+        "durationMs": 129,
+        "totalLines": 10
+      },
+      {
+        "command": "gelato-connector catalog",
+        "exitCode": 0,
+        "durationMs": 103,
+        "totalLines": 222
+      }
+    ]
+  },
+  "ghidra-mcp-bridge": {
+    "src": "/videos/terminal/ghidra-mcp-bridge.mp4",
+    "poster": "/videos/terminal/posters/ghidra-mcp-bridge.webp",
+    "log": "/videos/terminal/logs/ghidra-mcp-bridge.json",
+    "bin": "ghidra-mcp-bridge",
+    "commandCount": 3,
+    "durationSec": 8.67,
+    "bytes": 352302,
+    "posterBytes": 67950,
+    "commands": [
+      {
+        "command": "ghidra-mcp-bridge tools",
+        "exitCode": 0,
+        "durationMs": 127,
+        "totalLines": 188
+      },
+      {
+        "command": "ghidra-mcp-bridge --status --json",
+        "exitCode": 0,
+        "durationMs": 129,
+        "totalLines": 31
+      },
+      {
+        "command": "ghidra-mcp-bridge --status",
+        "exitCode": 0,
+        "durationMs": 123,
+        "totalLines": 8
+      }
+    ]
+  },
+  "hexstrike-arsenal": {
+    "src": "/videos/terminal/hexstrike-arsenal.mp4",
+    "poster": "/videos/terminal/posters/hexstrike-arsenal.webp",
+    "log": "/videos/terminal/logs/hexstrike-arsenal.json",
+    "bin": "hexstrike-arsenal",
+    "commandCount": 3,
+    "durationSec": 8.0,
+    "bytes": 121191,
+    "posterBytes": 53474,
+    "commands": [
+      {
+        "command": "hexstrike-arsenal --version",
+        "exitCode": 0,
+        "durationMs": 100,
+        "totalLines": 1
+      },
+      {
+        "command": "hexstrike-arsenal status --json",
+        "exitCode": 0,
+        "durationMs": 114,
+        "totalLines": 22
+      },
+      {
+        "command": "hexstrike-arsenal entropy --text \"zoth-dualboot-sovereign-audit\"",
+        "exitCode": 0,
+        "durationMs": 122,
+        "totalLines": 5
+      }
+    ]
+  },
+  "jwt-inspector-guard": {
+    "src": "/videos/terminal/jwt-inspector-guard.mp4",
+    "poster": "/videos/terminal/posters/jwt-inspector-guard.webp",
+    "log": "/videos/terminal/logs/jwt-inspector-guard.json",
+    "bin": "jwt-inspector-guard",
+    "commandCount": 3,
+    "durationSec": 8.33,
+    "bytes": 251608,
+    "posterBytes": 58720,
+    "commands": [
+      {
+        "command": "jwt-inspector-guard --version",
+        "exitCode": 0,
+        "durationMs": 135,
+        "totalLines": 1
+      },
+      {
+        "command": "jwt-inspector-guard samples",
+        "exitCode": 0,
+        "durationMs": 147,
+        "totalLines": 133
+      },
+      {
+        "command": "jwt-inspector-guard --status --json",
+        "exitCode": 0,
+        "durationMs": 231,
+        "totalLines": 12
+      }
+    ]
+  },
+  "likeness-desk": {
+    "src": "/videos/terminal/likeness-desk.mp4",
+    "poster": "/videos/terminal/posters/likeness-desk.webp",
+    "log": "/videos/terminal/logs/likeness-desk.json",
+    "bin": "likeness-desk",
+    "commandCount": 3,
+    "durationSec": 8.17,
+    "bytes": 192357,
+    "posterBytes": 64542,
+    "commands": [
+      {
+        "command": "likeness-desk --version",
+        "exitCode": 0,
+        "durationMs": 92,
+        "totalLines": 1
+      },
+      {
+        "command": "likeness-desk --status --json",
+        "exitCode": 0,
+        "durationMs": 94,
+        "totalLines": 32
+      },
+      {
+        "command": "likeness-desk --status",
+        "exitCode": 0,
+        "durationMs": 98,
+        "totalLines": 10
+      }
+    ]
+  },
+  "mcp-lens": {
+    "src": "/videos/terminal/mcp-lens.mp4",
+    "poster": "/videos/terminal/posters/mcp-lens.webp",
+    "log": "/videos/terminal/logs/mcp-lens.json",
+    "bin": "mcp-lens",
+    "commandCount": 3,
+    "durationSec": 7.83,
+    "bytes": 239306,
+    "posterBytes": 48250,
+    "commands": [
+      {
+        "command": "mcp-lens --version",
+        "exitCode": 0,
+        "durationMs": 120,
+        "totalLines": 1
+      },
+      {
+        "command": "mcp-lens --help",
+        "exitCode": 0,
+        "durationMs": 115,
+        "totalLines": 31
+      },
+      {
+        "command": "mcp-lens --status --json",
+        "exitCode": 0,
+        "durationMs": 119,
+        "totalLines": 18
+      }
+    ]
+  },
+  "neuro-memory-daemon": {
+    "src": "/videos/terminal/neuro-memory-daemon.mp4",
+    "poster": "/videos/terminal/posters/neuro-memory-daemon.webp",
+    "log": "/videos/terminal/logs/neuro-memory-daemon.json",
+    "bin": "neuro-memory-daemon",
+    "commandCount": 3,
+    "durationSec": 8.33,
+    "bytes": 165151,
+    "posterBytes": 47670,
+    "commands": [
+      {
+        "command": "neuro-memory-daemon --version",
+        "exitCode": 0,
+        "durationMs": 3,
+        "totalLines": 1
+      },
+      {
+        "command": "neuro-memory-daemon stats",
+        "exitCode": 0,
+        "durationMs": 1475,
+        "totalLines": 27
+      },
+      {
+        "command": "neuro-memory-daemon platform",
+        "exitCode": 0,
+        "durationMs": 1396,
+        "totalLines": 10
+      }
+    ]
+  },
+  "nexus-3d-scene-studio": {
+    "src": "/videos/terminal/nexus-3d-scene-studio.mp4",
+    "poster": "/videos/terminal/posters/nexus-3d-scene-studio.webp",
+    "log": "/videos/terminal/logs/nexus-3d-scene-studio.json",
+    "bin": "nexus-3d-scene-studio",
+    "commandCount": 3,
+    "durationSec": 8.75,
+    "bytes": 353266,
+    "posterBytes": 76908,
+    "commands": [
+      {
+        "command": "nexus-3d-scene-studio platform",
+        "exitCode": 0,
+        "durationMs": 173,
+        "totalLines": 14
+      },
+      {
+        "command": "nexus-3d-scene-studio --status --json",
+        "exitCode": 0,
+        "durationMs": 66,
+        "totalLines": 18
+      },
+      {
+        "command": "nexus-3d-scene-studio --status",
+        "exitCode": 0,
+        "durationMs": 58,
+        "totalLines": 5
+      }
+    ]
+  },
+  "omnipost-social-engine": {
+    "src": "/videos/terminal/omnipost-social-engine.mp4",
+    "poster": "/videos/terminal/posters/omnipost-social-engine.webp",
+    "log": "/videos/terminal/logs/omnipost-social-engine.json",
+    "bin": "omnipost-social-engine",
+    "commandCount": 3,
+    "durationSec": 8.0,
+    "bytes": 180497,
+    "posterBytes": 81046,
+    "commands": [
+      {
+        "command": "omnipost-social-engine --version",
+        "exitCode": 0,
+        "durationMs": 59,
+        "totalLines": 1
+      },
+      {
+        "command": "omnipost-social-engine --status --json",
+        "exitCode": 0,
+        "durationMs": 56,
+        "totalLines": 18
+      },
+      {
+        "command": "omnipost-social-engine --status",
+        "exitCode": 0,
+        "durationMs": 69,
+        "totalLines": 6
+      }
+    ]
+  },
+  "osint-scout-skill": {
+    "src": "/videos/terminal/osint-scout-skill.mp4",
+    "poster": "/videos/terminal/posters/osint-scout-skill.webp",
+    "log": "/videos/terminal/logs/osint-scout-skill.json",
+    "bin": "osint-scout-skill",
+    "commandCount": 3,
+    "durationSec": 7.92,
+    "bytes": 136055,
+    "posterBytes": 59520,
+    "commands": [
+      {
+        "command": "osint-scout-skill --version",
+        "exitCode": 0,
+        "durationMs": 94,
+        "totalLines": 1
+      },
+      {
+        "command": "osint-scout-skill --status --json",
+        "exitCode": 0,
+        "durationMs": 103,
+        "totalLines": 16
+      },
+      {
+        "command": "osint-scout-skill --status",
+        "exitCode": 0,
+        "durationMs": 92,
+        "totalLines": 5
+      }
+    ]
+  },
+  "payload-entropy-studio": {
+    "src": "/videos/terminal/payload-entropy-studio.mp4",
+    "poster": "/videos/terminal/posters/payload-entropy-studio.webp",
+    "log": "/videos/terminal/logs/payload-entropy-studio.json",
+    "bin": "payload-entropy-studio",
+    "commandCount": 3,
+    "durationSec": 8.75,
+    "bytes": 245160,
+    "posterBytes": 64072,
+    "commands": [
+      {
+        "command": "payload-entropy-studio doctor",
+        "exitCode": 0,
+        "durationMs": 169,
+        "totalLines": 5
+      },
+      {
+        "command": "payload-entropy-studio status",
+        "exitCode": 0,
+        "durationMs": 213,
+        "totalLines": 13
+      },
+      {
+        "command": "payload-entropy-studio --status --json",
+        "exitCode": 0,
+        "durationMs": 57,
+        "totalLines": 18
+      }
+    ]
+  },
+  "pixel-cast": {
+    "src": "/videos/terminal/pixel-cast.mp4",
+    "poster": "/videos/terminal/posters/pixel-cast.webp",
+    "log": "/videos/terminal/logs/pixel-cast.json",
+    "bin": "pixel-cast",
+    "commandCount": 3,
+    "durationSec": 8.67,
+    "bytes": 387791,
+    "posterBytes": 38160,
+    "commands": [
+      {
+        "command": "pixel-cast --help",
+        "exitCode": 0,
+        "durationMs": 97,
+        "totalLines": 27
+      },
+      {
+        "command": "pixel-cast status",
+        "exitCode": 0,
+        "durationMs": 360,
+        "totalLines": 26
+      },
+      {
+        "command": "pixel-cast --status --json",
+        "exitCode": 0,
+        "durationMs": 337,
+        "totalLines": 416
+      }
+    ]
+  },
+  "pod-margin-sentinel": {
+    "src": "/videos/terminal/pod-margin-sentinel.mp4",
+    "poster": "/videos/terminal/posters/pod-margin-sentinel.webp",
+    "log": "/videos/terminal/logs/pod-margin-sentinel.json",
+    "bin": "pod-margin-sentinel",
+    "commandCount": 3,
+    "durationSec": 8.75,
+    "bytes": 349722,
+    "posterBytes": 43786,
+    "commands": [
+      {
+        "command": "pod-margin-sentinel status",
+        "exitCode": 0,
+        "durationMs": 217,
+        "totalLines": 5
+      },
+      {
+        "command": "pod-margin-sentinel benchmarks",
+        "exitCode": 0,
+        "durationMs": 152,
+        "totalLines": 31
+      },
+      {
+        "command": "pod-margin-sentinel --status --json",
+        "exitCode": 0,
+        "durationMs": 184,
+        "totalLines": 23
+      }
+    ]
+  },
+  "pod-mockup-forge": {
+    "src": "/videos/terminal/pod-mockup-forge.mp4",
+    "poster": "/videos/terminal/posters/pod-mockup-forge.webp",
+    "log": "/videos/terminal/logs/pod-mockup-forge.json",
+    "bin": "pod-mockup-forge",
+    "commandCount": 3,
+    "durationSec": 7.83,
+    "bytes": 245721,
+    "posterBytes": 60012,
+    "commands": [
+      {
+        "command": "pod-mockup-forge status",
+        "exitCode": 0,
+        "durationMs": 151,
+        "totalLines": 1
+      },
+      {
+        "command": "pod-mockup-forge list",
+        "exitCode": 0,
+        "durationMs": 144,
+        "totalLines": 43
+      },
+      {
+        "command": "pod-mockup-forge audit",
+        "exitCode": 0,
+        "durationMs": 149,
+        "totalLines": 10
+      }
+    ]
+  },
+  "pod-smart-router": {
+    "src": "/videos/terminal/pod-smart-router.mp4",
+    "poster": "/videos/terminal/posters/pod-smart-router.webp",
+    "log": "/videos/terminal/logs/pod-smart-router.json",
+    "bin": "pod-smart-router",
+    "commandCount": 3,
+    "durationSec": 8.42,
+    "bytes": 350310,
+    "posterBytes": 36428,
+    "commands": [
+      {
+        "command": "pod-smart-router status",
+        "exitCode": 0,
+        "durationMs": 372,
+        "totalLines": 5
+      },
+      {
+        "command": "pod-smart-router matrix",
+        "exitCode": 0,
+        "durationMs": 158,
+        "totalLines": 43
+      },
+      {
+        "command": "pod-smart-router --status --json",
+        "exitCode": 0,
+        "durationMs": 177,
+        "totalLines": 41
+      }
+    ]
+  },
+  "polyglot-framework-exporter": {
+    "src": "/videos/terminal/polyglot-framework-exporter.mp4",
+    "poster": "/videos/terminal/posters/polyglot-framework-exporter.webp",
+    "log": "/videos/terminal/logs/polyglot-framework-exporter.json",
+    "bin": "polyglot-framework-exporter",
+    "commandCount": 3,
+    "durationSec": 8.67,
+    "bytes": 292570,
+    "posterBytes": 54808,
+    "commands": [
+      {
+        "command": "polyglot-framework-exporter --version",
+        "exitCode": 0,
+        "durationMs": 58,
+        "totalLines": 1
+      },
+      {
+        "command": "polyglot-framework-exporter --help",
+        "exitCode": 0,
+        "durationMs": 194,
+        "totalLines": 25
+      },
+      {
+        "command": "polyglot-framework-exporter frameworks",
+        "exitCode": 0,
+        "durationMs": 211,
+        "totalLines": 32
+      }
+    ]
+  },
+  "printify-connector": {
+    "src": "/videos/terminal/printify-connector.mp4",
+    "poster": "/videos/terminal/posters/printify-connector.webp",
+    "log": "/videos/terminal/logs/printify-connector.json",
+    "bin": "printify-connector",
+    "commandCount": 3,
+    "durationSec": 8.67,
+    "bytes": 278691,
+    "posterBytes": 43542,
+    "commands": [
+      {
+        "command": "printify-connector status",
+        "exitCode": 0,
+        "durationMs": 138,
+        "totalLines": 9
+      },
+      {
+        "command": "printify-connector providers",
+        "exitCode": 0,
+        "durationMs": 131,
+        "totalLines": 68
+      },
+      {
+        "command": "printify-connector --status --json",
+        "exitCode": 0,
+        "durationMs": 146,
+        "totalLines": 11
+      }
+    ]
+  },
+  "producthunt-connector": {
+    "src": "/videos/terminal/producthunt-connector.mp4",
+    "poster": "/videos/terminal/posters/producthunt-connector.webp",
+    "log": "/videos/terminal/logs/producthunt-connector.json",
+    "bin": "producthunt-connector",
+    "commandCount": 2,
+    "durationSec": 5.75,
+    "bytes": 66050,
+    "posterBytes": 55020,
+    "commands": [
+      {
+        "command": "producthunt-connector --version",
+        "exitCode": 0,
+        "durationMs": 148,
+        "totalLines": 1
+      },
+      {
+        "command": "producthunt-connector --help",
+        "exitCode": 0,
+        "durationMs": 158,
+        "totalLines": 16
+      }
+    ]
+  },
+  "promptmaster-studio": {
+    "src": "/videos/terminal/promptmaster-studio.mp4",
+    "poster": "/videos/terminal/posters/promptmaster-studio.webp",
+    "log": "/videos/terminal/logs/promptmaster-studio.json",
+    "bin": "promptmaster-studio",
+    "commandCount": 3,
+    "durationSec": 8.58,
+    "bytes": 333897,
+    "posterBytes": 52552,
+    "commands": [
+      {
+        "command": "promptmaster-studio --help",
+        "exitCode": 0,
+        "durationMs": 215,
+        "totalLines": 39
+      },
+      {
+        "command": "promptmaster-studio platform",
+        "exitCode": 0,
+        "durationMs": 208,
+        "totalLines": 18
+      },
+      {
+        "command": "promptmaster-studio history",
+        "exitCode": 0,
+        "durationMs": 212,
+        "totalLines": 1
+      }
+    ]
+  },
+  "pwa-manifest-builder": {
+    "src": "/videos/terminal/pwa-manifest-builder.mp4",
+    "poster": "/videos/terminal/posters/pwa-manifest-builder.webp",
+    "log": "/videos/terminal/logs/pwa-manifest-builder.json",
+    "bin": "pwa-manifest-builder",
+    "commandCount": 3,
+    "durationSec": 8.67,
+    "bytes": 366304,
+    "posterBytes": 77082,
+    "commands": [
+      {
+        "command": "pwa-manifest-builder diagnostics",
+        "exitCode": 0,
+        "durationMs": 193,
+        "totalLines": 24
+      },
+      {
+        "command": "pwa-manifest-builder --status --json",
+        "exitCode": 0,
+        "durationMs": 55,
+        "totalLines": 18
+      },
+      {
+        "command": "pwa-manifest-builder --status",
+        "exitCode": 0,
+        "durationMs": 55,
+        "totalLines": 5
+      }
+    ]
+  },
+  "reality-shader-forge": {
+    "src": "/videos/terminal/reality-shader-forge.mp4",
+    "poster": "/videos/terminal/posters/reality-shader-forge.webp",
+    "log": "/videos/terminal/logs/reality-shader-forge.json",
+    "bin": "reality-shader-forge",
+    "commandCount": 3,
+    "durationSec": 8.08,
+    "bytes": 120755,
+    "posterBytes": 53406,
+    "commands": [
+      {
+        "command": "reality-shader-forge --version",
+        "exitCode": 0,
+        "durationMs": 90,
+        "totalLines": 1
+      },
+      {
+        "command": "reality-shader-forge --status --json",
+        "exitCode": 0,
+        "durationMs": 132,
+        "totalLines": 29
+      },
+      {
+        "command": "reality-shader-forge --status",
+        "exitCode": 0,
+        "durationMs": 90,
+        "totalLines": 4
+      }
+    ]
+  },
+  "regex-droid-builder": {
+    "src": "/videos/terminal/regex-droid-builder.mp4",
+    "poster": "/videos/terminal/posters/regex-droid-builder.webp",
+    "log": "/videos/terminal/logs/regex-droid-builder.json",
+    "bin": "regex-droid-builder",
+    "commandCount": 3,
+    "durationSec": 8.08,
+    "bytes": 213976,
+    "posterBytes": 67946,
+    "commands": [
+      {
+        "command": "regex-droid-builder --version",
+        "exitCode": 0,
+        "durationMs": 182,
+        "totalLines": 1
+      },
+      {
+        "command": "regex-droid-builder presets",
+        "exitCode": 0,
+        "durationMs": 163,
+        "totalLines": 41
+      },
+      {
+        "command": "regex-droid-builder doctor",
+        "exitCode": 0,
+        "durationMs": 181,
+        "totalLines": 6
+      }
+    ]
+  },
+  "robots-txt-auditor": {
+    "src": "/videos/terminal/robots-txt-auditor.mp4",
+    "poster": "/videos/terminal/posters/robots-txt-auditor.webp",
+    "log": "/videos/terminal/logs/robots-txt-auditor.json",
+    "bin": "robots-txt-auditor",
+    "commandCount": 3,
+    "durationSec": 8.58,
+    "bytes": 246382,
+    "posterBytes": 55796,
+    "commands": [
+      {
+        "command": "robots-txt-auditor --version",
+        "exitCode": 0,
+        "durationMs": 136,
+        "totalLines": 1
+      },
+      {
+        "command": "robots-txt-auditor --status --json",
+        "exitCode": 0,
+        "durationMs": 195,
+        "totalLines": 26
+      },
+      {
+        "command": "robots-txt-auditor --status",
+        "exitCode": 0,
+        "durationMs": 151,
+        "totalLines": 16
+      }
+    ]
+  },
+  "schema-illustrator-studio": {
+    "src": "/videos/terminal/schema-illustrator-studio.mp4",
+    "poster": "/videos/terminal/posters/schema-illustrator-studio.webp",
+    "log": "/videos/terminal/logs/schema-illustrator-studio.json",
+    "bin": "schema-illustrator-studio",
+    "commandCount": 3,
+    "durationSec": 8.42,
+    "bytes": 253323,
+    "posterBytes": 49090,
+    "commands": [
+      {
+        "command": "schema-illustrator-studio --version",
+        "exitCode": 0,
+        "durationMs": 151,
+        "totalLines": 1
+      },
+      {
+        "command": "schema-illustrator-studio samples",
+        "exitCode": 0,
+        "durationMs": 156,
+        "totalLines": 43
+      },
+      {
+        "command": "schema-illustrator-studio doctor",
+        "exitCode": 0,
+        "durationMs": 156,
+        "totalLines": 38
+      }
+    ]
+  },
+  "shodan-surface-sentinel": {
+    "src": "/videos/terminal/shodan-surface-sentinel.mp4",
+    "poster": "/videos/terminal/posters/shodan-surface-sentinel.webp",
+    "log": "/videos/terminal/logs/shodan-surface-sentinel.json",
+    "bin": "shodan-surface-sentinel",
+    "commandCount": 3,
+    "durationSec": 8.0,
+    "bytes": 149051,
+    "posterBytes": 67484,
+    "commands": [
+      {
+        "command": "shodan-surface-sentinel --version",
+        "exitCode": 0,
+        "durationMs": 92,
+        "totalLines": 1
+      },
+      {
+        "command": "shodan-surface-sentinel --status --json",
+        "exitCode": 0,
+        "durationMs": 125,
+        "totalLines": 25
+      },
+      {
+        "command": "shodan-surface-sentinel --status",
+        "exitCode": 0,
+        "durationMs": 94,
+        "totalLines": 6
+      }
+    ]
+  },
+  "shopify-connector": {
+    "src": "/videos/terminal/shopify-connector.mp4",
+    "poster": "/videos/terminal/posters/shopify-connector.webp",
+    "log": "/videos/terminal/logs/shopify-connector.json",
+    "bin": "shopify-connector",
+    "commandCount": 3,
+    "durationSec": 8.08,
+    "bytes": 164865,
+    "posterBytes": 49326,
+    "commands": [
+      {
+        "command": "shopify-connector --version",
+        "exitCode": 0,
+        "durationMs": 131,
+        "totalLines": 1
+      },
+      {
+        "command": "shopify-connector status",
+        "exitCode": 0,
+        "durationMs": 177,
+        "totalLines": 9
+      },
+      {
+        "command": "shopify-connector --status --json",
+        "exitCode": 0,
+        "durationMs": 150,
+        "totalLines": 19
+      }
+    ]
+  },
+  "sovereign-agent-bridge": {
+    "src": "/videos/terminal/sovereign-agent-bridge.mp4",
+    "poster": "/videos/terminal/posters/sovereign-agent-bridge.webp",
+    "log": "/videos/terminal/logs/sovereign-agent-bridge.json",
+    "bin": "sovereign-agent-bridge",
+    "commandCount": 3,
+    "durationSec": 9.08,
+    "bytes": 519489,
+    "posterBytes": 57464,
+    "commands": [
+      {
+        "command": "sovereign-agent-bridge channels",
+        "exitCode": 0,
+        "durationMs": 155,
+        "totalLines": 21
+      },
+      {
+        "command": "sovereign-agent-bridge agents",
+        "exitCode": 0,
+        "durationMs": 703,
+        "totalLines": 34
+      },
+      {
+        "command": "sovereign-agent-bridge diagnostics",
+        "exitCode": 0,
+        "durationMs": 154,
+        "totalLines": 16
+      }
+    ]
+  },
+  "storefront-catalog": {
+    "src": "/videos/terminal/storefront-catalog.mp4",
+    "poster": "/videos/terminal/posters/storefront-catalog.webp",
+    "log": "/videos/terminal/logs/storefront-catalog.json",
+    "bin": "storefront-catalog",
+    "commandCount": 3,
+    "durationSec": 7.58,
+    "bytes": 65060,
+    "posterBytes": 43412,
+    "commands": [
+      {
+        "command": "storefront-catalog --version",
+        "exitCode": 0,
+        "durationMs": 161,
+        "totalLines": 1
+      },
+      {
+        "command": "storefront-catalog --status --json",
+        "exitCode": 0,
+        "durationMs": 179,
+        "totalLines": 10
+      },
+      {
+        "command": "storefront-catalog --status",
+        "exitCode": 0,
+        "durationMs": 164,
+        "totalLines": 1
+      }
+    ]
+  },
+  "subsweep-lead-scanner": {
+    "src": "/videos/terminal/subsweep-lead-scanner.mp4",
+    "poster": "/videos/terminal/posters/subsweep-lead-scanner.webp",
+    "log": "/videos/terminal/logs/subsweep-lead-scanner.json",
+    "bin": "subsweep-lead-scanner",
+    "commandCount": 3,
+    "durationSec": 8.17,
+    "bytes": 215444,
+    "posterBytes": 78978,
+    "commands": [
+      {
+        "command": "subsweep-lead-scanner --version",
+        "exitCode": 0,
+        "durationMs": 59,
+        "totalLines": 1
+      },
+      {
+        "command": "subsweep-lead-scanner --status --json",
+        "exitCode": 0,
+        "durationMs": 55,
+        "totalLines": 18
+      },
+      {
+        "command": "subsweep-lead-scanner --status",
+        "exitCode": 0,
+        "durationMs": 59,
+        "totalLines": 6
+      }
+    ]
+  },
+  "ufo-sacred-geometry": {
+    "src": "/videos/terminal/ufo-sacred-geometry.mp4",
+    "poster": "/videos/terminal/posters/ufo-sacred-geometry.webp",
+    "log": "/videos/terminal/logs/ufo-sacred-geometry.json",
+    "bin": "ufo-sacred-geometry",
+    "commandCount": 3,
+    "durationSec": 8.33,
+    "bytes": 286872,
+    "posterBytes": 82722,
+    "commands": [
+      {
+        "command": "ufo-sacred-geometry --version",
+        "exitCode": 0,
+        "durationMs": 185,
+        "totalLines": 1
+      },
+      {
+        "command": "ufo-sacred-geometry presets",
+        "exitCode": 0,
+        "durationMs": 180,
+        "totalLines": 35
+      },
+      {
+        "command": "ufo-sacred-geometry platform",
+        "exitCode": 0,
+        "durationMs": 198,
+        "totalLines": 9
+      }
+    ]
+  },
+  "vaelor-network": {
+    "src": "/videos/terminal/vaelor-network.mp4",
+    "poster": "/videos/terminal/posters/vaelor-network.webp",
+    "log": "/videos/terminal/logs/vaelor-network.json",
+    "bin": "vaelor-cli",
+    "commandCount": 3,
+    "durationSec": 8.08,
+    "bytes": 457233,
+    "posterBytes": 54132,
+    "commands": [
+      {
+        "command": "vaelor-cli status",
+        "exitCode": 0,
+        "durationMs": 177,
+        "totalLines": 24
+      },
+      {
+        "command": "vaelor-cli audit",
+        "exitCode": 0,
+        "durationMs": 161,
+        "totalLines": 10
+      },
+      {
+        "command": "vaelor-cli balance",
+        "exitCode": 0,
+        "durationMs": 184,
+        "totalLines": 21
+      }
+    ]
+  },
+  "vector-search-engine": {
+    "src": "/videos/terminal/vector-search-engine.mp4",
+    "poster": "/videos/terminal/posters/vector-search-engine.webp",
+    "log": "/videos/terminal/logs/vector-search-engine.json",
+    "bin": "vector-search-engine",
+    "commandCount": 3,
+    "durationSec": 7.92,
+    "bytes": 112952,
+    "posterBytes": 40882,
+    "commands": [
+      {
+        "command": "vector-search-engine --version",
+        "exitCode": 0,
+        "durationMs": 3,
+        "totalLines": 1
+      },
+      {
+        "command": "vector-search-engine list",
+        "exitCode": 0,
+        "durationMs": 97,
+        "totalLines": 4
+      },
+      {
+        "command": "vector-search-engine diagnostics",
+        "exitCode": 0,
+        "durationMs": 342,
+        "totalLines": 25
+      }
+    ]
+  },
+  "vision-gesture-control": {
+    "src": "/videos/terminal/vision-gesture-control.mp4",
+    "poster": "/videos/terminal/posters/vision-gesture-control.webp",
+    "log": "/videos/terminal/logs/vision-gesture-control.json",
+    "bin": "vision-gesture-control",
+    "commandCount": 3,
+    "durationSec": 8.0,
+    "bytes": 200196,
+    "posterBytes": 79038,
+    "commands": [
+      {
+        "command": "vision-gesture-control --version",
+        "exitCode": 0,
+        "durationMs": 59,
+        "totalLines": 1
+      },
+      {
+        "command": "vision-gesture-control --status --json",
+        "exitCode": 0,
+        "durationMs": 55,
+        "totalLines": 18
+      },
+      {
+        "command": "vision-gesture-control --status",
+        "exitCode": 0,
+        "durationMs": 56,
+        "totalLines": 6
+      }
+    ]
+  },
+  "wcag-contrast-guard": {
+    "src": "/videos/terminal/wcag-contrast-guard.mp4",
+    "poster": "/videos/terminal/posters/wcag-contrast-guard.webp",
+    "log": "/videos/terminal/logs/wcag-contrast-guard.json",
+    "bin": "wcag-contrast-guard",
+    "commandCount": 3,
+    "durationSec": 8.67,
+    "bytes": 436680,
+    "posterBytes": 95006,
+    "commands": [
+      {
+        "command": "wcag-contrast-guard --version",
+        "exitCode": 0,
+        "durationMs": 57,
+        "totalLines": 1
+      },
+      {
+        "command": "wcag-contrast-guard --status --json",
+        "exitCode": 0,
+        "durationMs": 188,
+        "totalLines": 19
+      },
+      {
+        "command": "wcag-contrast-guard --status",
+        "exitCode": 0,
+        "durationMs": 96,
+        "totalLines": 18
+      }
+    ]
+  },
+  "web-security-guard": {
+    "src": "/videos/terminal/web-security-guard.mp4",
+    "poster": "/videos/terminal/posters/web-security-guard.webp",
+    "log": "/videos/terminal/logs/web-security-guard.json",
+    "bin": "web-security-guard",
+    "commandCount": 3,
+    "durationSec": 8.5,
+    "bytes": 339937,
+    "posterBytes": 75142,
+    "commands": [
+      {
+        "command": "web-security-guard platform",
+        "exitCode": 0,
+        "durationMs": 190,
+        "totalLines": 13
+      },
+      {
+        "command": "web-security-guard --status --json",
+        "exitCode": 0,
+        "durationMs": 57,
+        "totalLines": 18
+      },
+      {
+        "command": "web-security-guard --status",
+        "exitCode": 0,
+        "durationMs": 58,
+        "totalLines": 5
+      }
+    ]
+  },
+  "webmcp-protocol-inspector": {
+    "src": "/videos/terminal/webmcp-protocol-inspector.mp4",
+    "poster": "/videos/terminal/posters/webmcp-protocol-inspector.webp",
+    "log": "/videos/terminal/logs/webmcp-protocol-inspector.json",
+    "bin": "webmcp-protocol-inspector",
+    "commandCount": 3,
+    "durationSec": 7.92,
+    "bytes": 117062,
+    "posterBytes": 62104,
+    "commands": [
+      {
+        "command": "webmcp-protocol-inspector --version",
+        "exitCode": 0,
+        "durationMs": 86,
+        "totalLines": 1
+      },
+      {
+        "command": "webmcp-protocol-inspector --status --json",
+        "exitCode": 0,
+        "durationMs": 135,
+        "totalLines": 32
+      },
+      {
+        "command": "webmcp-protocol-inspector --status",
+        "exitCode": 0,
+        "durationMs": 90,
+        "totalLines": 3
+      }
+    ]
+  },
+  "yara-sigma-forge": {
+    "src": "/videos/terminal/yara-sigma-forge.mp4",
+    "poster": "/videos/terminal/posters/yara-sigma-forge.webp",
+    "log": "/videos/terminal/logs/yara-sigma-forge.json",
+    "bin": "yara-sigma-forge",
+    "commandCount": 3,
+    "durationSec": 7.83,
+    "bytes": 125267,
+    "posterBytes": 58534,
+    "commands": [
+      {
+        "command": "yara-sigma-forge --version",
+        "exitCode": 0,
+        "durationMs": 88,
+        "totalLines": 1
+      },
+      {
+        "command": "yara-sigma-forge --status --json",
+        "exitCode": 0,
+        "durationMs": 131,
+        "totalLines": 22
+      },
+      {
+        "command": "yara-sigma-forge --status",
+        "exitCode": 0,
+        "durationMs": 95,
+        "totalLines": 4
+      }
+    ]
+  },
+  "zela-glasses-guide": {
+    "src": "/videos/terminal/zela-glasses-guide.mp4",
+    "poster": "/videos/terminal/posters/zela-glasses-guide.webp",
+    "log": "/videos/terminal/logs/zela-glasses-guide.json",
+    "bin": "zela-glasses-guide",
+    "commandCount": 3,
+    "durationSec": 8.08,
+    "bytes": 153985,
+    "posterBytes": 63548,
+    "commands": [
+      {
+        "command": "zela-glasses-guide --version",
+        "exitCode": 0,
+        "durationMs": 88,
+        "totalLines": 1
+      },
+      {
+        "command": "zela-glasses-guide --status --json",
+        "exitCode": 0,
+        "durationMs": 134,
+        "totalLines": 26
+      },
+      {
+        "command": "zela-glasses-guide --status",
+        "exitCode": 0,
+        "durationMs": 112,
+        "totalLines": 5
+      }
+    ]
+  },
+  "zoth-ascii-magic": {
+    "src": "/videos/terminal/zoth-ascii-magic.mp4",
+    "poster": "/videos/terminal/posters/zoth-ascii-magic.webp",
+    "log": "/videos/terminal/logs/zoth-ascii-magic.json",
+    "bin": "zoth-ascii-magic",
+    "commandCount": 3,
+    "durationSec": 8.33,
+    "bytes": 292844,
+    "posterBytes": 45788,
+    "commands": [
+      {
+        "command": "zoth-ascii-magic --version",
+        "exitCode": 0,
+        "durationMs": 87,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-ascii-magic --help",
+        "exitCode": 0,
+        "durationMs": 88,
+        "totalLines": 27
+      },
+      {
+        "command": "zoth-ascii-magic --status --json",
+        "exitCode": 0,
+        "durationMs": 85,
+        "totalLines": 35
+      }
+    ]
   },
   "zoth-autobot": {
     "src": "/videos/terminal/zoth-autobot.mp4",
-    "command": "zoth-autobot --help",
-    "exitCode": 0,
-    "durationMs": 16,
-    "bytes": 115378,
-    "poster": "/videos/terminal/posters/zoth-autobot.webp"
+    "poster": "/videos/terminal/posters/zoth-autobot.webp",
+    "log": "/videos/terminal/logs/zoth-autobot.json",
+    "bin": "zoth-autobot",
+    "commandCount": 3,
+    "durationSec": 8.75,
+    "bytes": 323788,
+    "posterBytes": 67162,
+    "commands": [
+      {
+        "command": "zoth-autobot status --local --json",
+        "exitCode": 0,
+        "durationMs": 201,
+        "totalLines": 9
+      },
+      {
+        "command": "zoth-autobot doctor --local --no-bridges",
+        "exitCode": 0,
+        "durationMs": 297,
+        "totalLines": 95
+      },
+      {
+        "command": "zoth-autobot --help",
+        "exitCode": 0,
+        "durationMs": 5,
+        "totalLines": 45
+      }
+    ]
+  },
+  "zoth-bolt": {
+    "src": "/videos/terminal/zoth-bolt.mp4",
+    "poster": "/videos/terminal/posters/zoth-bolt.webp",
+    "log": "/videos/terminal/logs/zoth-bolt.json",
+    "bin": "zoth-bolt",
+    "commandCount": 3,
+    "durationSec": 7.25,
+    "bytes": 91844,
+    "posterBytes": 38758,
+    "commands": [
+      {
+        "command": "zoth-bolt --version",
+        "exitCode": 0,
+        "durationMs": 91,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-bolt status",
+        "exitCode": 0,
+        "durationMs": 96,
+        "totalLines": 2
+      },
+      {
+        "command": "zoth-bolt providers",
+        "exitCode": 0,
+        "durationMs": 106,
+        "totalLines": 34
+      }
+    ]
+  },
+  "zoth-bot": {
+    "src": "/videos/terminal/zoth-bot.mp4",
+    "poster": "/videos/terminal/posters/zoth-bot.webp",
+    "log": "/videos/terminal/logs/zoth-bot.json",
+    "bin": "zoth-bot",
+    "commandCount": 3,
+    "durationSec": 7.42,
+    "bytes": 127742,
+    "posterBytes": 55264,
+    "commands": [
+      {
+        "command": "zoth-bot --version",
+        "exitCode": 0,
+        "durationMs": 89,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-bot --status --json",
+        "exitCode": 0,
+        "durationMs": 167,
+        "totalLines": 28
+      },
+      {
+        "command": "zoth-bot --status",
+        "exitCode": 0,
+        "durationMs": 98,
+        "totalLines": 6
+      }
+    ]
+  },
+  "zoth-bot-os": {
+    "src": "/videos/terminal/zoth-bot-os.mp4",
+    "poster": "/videos/terminal/posters/zoth-bot-os.webp",
+    "log": "/videos/terminal/logs/zoth-bot-os.json",
+    "bin": "zoth-bot-os",
+    "commandCount": 3,
+    "durationSec": 6.58,
+    "bytes": 65261,
+    "posterBytes": 47460,
+    "commands": [
+      {
+        "command": "zoth-bot-os version",
+        "exitCode": 0,
+        "durationMs": 41,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-bot-os system",
+        "exitCode": 0,
+        "durationMs": 387,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-bot-os telemetry",
+        "exitCode": 0,
+        "durationMs": 49,
+        "totalLines": 1
+      }
+    ]
+  },
+  "zoth-bounty": {
+    "src": "/videos/terminal/zoth-bounty.mp4",
+    "poster": "/videos/terminal/posters/zoth-bounty.webp",
+    "log": "/videos/terminal/logs/zoth-bounty.json",
+    "bin": "zoth-bounty",
+    "commandCount": 3,
+    "durationSec": 7.67,
+    "bytes": 115759,
+    "posterBytes": 56736,
+    "commands": [
+      {
+        "command": "zoth-bounty --version",
+        "exitCode": 0,
+        "durationMs": 88,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-bounty --status --json",
+        "exitCode": 0,
+        "durationMs": 147,
+        "totalLines": 24
+      },
+      {
+        "command": "zoth-bounty --status",
+        "exitCode": 0,
+        "durationMs": 105,
+        "totalLines": 5
+      }
+    ]
+  },
+  "zoth-civilization": {
+    "src": "/videos/terminal/zoth-civilization.mp4",
+    "poster": "/videos/terminal/posters/zoth-civilization.webp",
+    "log": "/videos/terminal/logs/zoth-civilization.json",
+    "bin": "zoth-civilization",
+    "commandCount": 3,
+    "durationSec": 8.25,
+    "bytes": 148339,
+    "posterBytes": 59078,
+    "commands": [
+      {
+        "command": "zoth-civilization --version",
+        "exitCode": 0,
+        "durationMs": 86,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-civilization status",
+        "exitCode": 0,
+        "durationMs": 164,
+        "totalLines": 11
+      },
+      {
+        "command": "zoth-civilization reflections",
+        "exitCode": 0,
+        "durationMs": 107,
+        "totalLines": 855
+      }
+    ]
+  },
+  "zoth-comfy-foundry": {
+    "src": "/videos/terminal/zoth-comfy-foundry.mp4",
+    "poster": "/videos/terminal/posters/zoth-comfy-foundry.webp",
+    "log": "/videos/terminal/logs/zoth-comfy-foundry.json",
+    "bin": "zoth-comfy",
+    "commandCount": 3,
+    "durationSec": 7.25,
+    "bytes": 189405,
+    "posterBytes": 88312,
+    "commands": [
+      {
+        "command": "zoth-comfy --version",
+        "exitCode": 0,
+        "durationMs": 115,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-comfy status",
+        "exitCode": 0,
+        "durationMs": 129,
+        "totalLines": 4
+      },
+      {
+        "command": "zoth-comfy presets",
+        "exitCode": 0,
+        "durationMs": 105,
+        "totalLines": 8
+      }
+    ]
+  },
+  "zoth-egregore": {
+    "src": "/videos/terminal/zoth-egregore.mp4",
+    "poster": "/videos/terminal/posters/zoth-egregore.webp",
+    "log": "/videos/terminal/logs/zoth-egregore.json",
+    "bin": "zoth-egregore",
+    "commandCount": 3,
+    "durationSec": 8.0,
+    "bytes": 276131,
+    "posterBytes": 52752,
+    "commands": [
+      {
+        "command": "zoth-egregore lenses",
+        "exitCode": 0,
+        "durationMs": 112,
+        "totalLines": 14
+      },
+      {
+        "command": "zoth-egregore stats",
+        "exitCode": 0,
+        "durationMs": 158,
+        "totalLines": 63
+      },
+      {
+        "command": "zoth-egregore tools",
+        "exitCode": 0,
+        "durationMs": 117,
+        "totalLines": 5
+      }
+    ]
+  },
+  "zoth-math-pillar": {
+    "src": "/videos/terminal/zoth-math-pillar.mp4",
+    "poster": "/videos/terminal/posters/zoth-math-pillar.webp",
+    "log": "/videos/terminal/logs/zoth-math-pillar.json",
+    "bin": "zoth-math-pillar",
+    "commandCount": 3,
+    "durationSec": 8.42,
+    "bytes": 410526,
+    "posterBytes": 76188,
+    "commands": [
+      {
+        "command": "zoth-math-pillar --status --json",
+        "exitCode": 0,
+        "durationMs": 92,
+        "totalLines": 30
+      },
+      {
+        "command": "zoth-math-pillar --smoke-test",
+        "exitCode": 0,
+        "durationMs": 2016,
+        "totalLines": 11
+      },
+      {
+        "command": "zoth-math-pillar --help",
+        "exitCode": 0,
+        "durationMs": 93,
+        "totalLines": 2
+      }
+    ]
+  },
+  "zoth-memory-vault": {
+    "src": "/videos/terminal/zoth-memory-vault.mp4",
+    "poster": "/videos/terminal/posters/zoth-memory-vault.webp",
+    "log": "/videos/terminal/logs/zoth-memory-vault.json",
+    "bin": "zoth-memory-vault",
+    "commandCount": 3,
+    "durationSec": 9.0,
+    "bytes": 518079,
+    "posterBytes": 80692,
+    "commands": [
+      {
+        "command": "zoth-memory-vault stats",
+        "exitCode": 0,
+        "durationMs": 1794,
+        "totalLines": 15
+      },
+      {
+        "command": "zoth-memory-vault categories",
+        "exitCode": 0,
+        "durationMs": 334,
+        "totalLines": 16
+      },
+      {
+        "command": "zoth-memory-vault patterns",
+        "exitCode": 0,
+        "durationMs": 135,
+        "totalLines": 24
+      }
+    ]
+  },
+  "zoth-obsidian-tracker": {
+    "src": "/videos/terminal/zoth-obsidian-tracker.mp4",
+    "poster": "/videos/terminal/posters/zoth-obsidian-tracker.webp",
+    "log": "/videos/terminal/logs/zoth-obsidian-tracker.json",
+    "bin": "zoth-obsidian-tracker",
+    "commandCount": 3,
+    "durationSec": 8.58,
+    "bytes": 238565,
+    "posterBytes": 52242,
+    "commands": [
+      {
+        "command": "zoth-obsidian-tracker --help",
+        "exitCode": 0,
+        "durationMs": 90,
+        "totalLines": 14
+      },
+      {
+        "command": "zoth-obsidian-tracker --status --json",
+        "exitCode": 0,
+        "durationMs": 224,
+        "totalLines": 13
+      },
+      {
+        "command": "zoth-obsidian-tracker --status",
+        "exitCode": 0,
+        "durationMs": 108,
+        "totalLines": 6
+      }
+    ]
+  },
+  "zoth-os": {
+    "src": "/videos/terminal/zoth-os.mp4",
+    "poster": "/videos/terminal/posters/zoth-os.webp",
+    "log": "/videos/terminal/logs/zoth-os.json",
+    "bin": "zoth-os",
+    "commandCount": 3,
+    "durationSec": 7.33,
+    "bytes": 183549,
+    "posterBytes": 71410,
+    "commands": [
+      {
+        "command": "zoth-os --version",
+        "exitCode": 0,
+        "durationMs": 104,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-os status",
+        "exitCode": 0,
+        "durationMs": 92,
+        "totalLines": 22
+      },
+      {
+        "command": "zoth-os desktops",
+        "exitCode": 0,
+        "durationMs": 91,
+        "totalLines": 8
+      }
+    ]
+  },
+  "zoth-osint": {
+    "src": "/videos/terminal/zoth-osint.mp4",
+    "poster": "/videos/terminal/posters/zoth-osint.webp",
+    "log": "/videos/terminal/logs/zoth-osint.json",
+    "bin": "zoth-osint",
+    "commandCount": 3,
+    "durationSec": 7.67,
+    "bytes": 124971,
+    "posterBytes": 58220,
+    "commands": [
+      {
+        "command": "zoth-osint --version",
+        "exitCode": 0,
+        "durationMs": 116,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-osint --status --json",
+        "exitCode": 0,
+        "durationMs": 134,
+        "totalLines": 455
+      },
+      {
+        "command": "zoth-osint --status",
+        "exitCode": 0,
+        "durationMs": 120,
+        "totalLines": 5
+      }
+    ]
+  },
+  "zoth-redblue-arena": {
+    "src": "/videos/terminal/zoth-redblue-arena.mp4",
+    "poster": "/videos/terminal/posters/zoth-redblue-arena.webp",
+    "log": "/videos/terminal/logs/zoth-redblue-arena.json",
+    "bin": "zoth-redblue",
+    "commandCount": 3,
+    "durationSec": 6.92,
+    "bytes": 53127,
+    "posterBytes": 32656,
+    "commands": [
+      {
+        "command": "zoth-redblue sandbox-status",
+        "exitCode": 0,
+        "durationMs": 227,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-redblue matrix",
+        "exitCode": 0,
+        "durationMs": 100,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-redblue sigma-test",
+        "exitCode": 0,
+        "durationMs": 107,
+        "totalLines": 1
+      }
+    ]
+  },
+  "zoth-relay": {
+    "src": "/videos/terminal/zoth-relay.mp4",
+    "poster": "/videos/terminal/posters/zoth-relay.webp",
+    "log": "/videos/terminal/logs/zoth-relay.json",
+    "bin": "zoth-relay",
+    "commandCount": 3,
+    "durationSec": 7.75,
+    "bytes": 192771,
+    "posterBytes": 74406,
+    "commands": [
+      {
+        "command": "zoth-relay --version",
+        "exitCode": 0,
+        "durationMs": 59,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-relay --status --json",
+        "exitCode": 0,
+        "durationMs": 143,
+        "totalLines": 19
+      },
+      {
+        "command": "zoth-relay --status",
+        "exitCode": 0,
+        "durationMs": 93,
+        "totalLines": 6
+      }
+    ]
+  },
+  "zoth-scene-foundry": {
+    "src": "/videos/terminal/zoth-scene-foundry.mp4",
+    "poster": "/videos/terminal/posters/zoth-scene-foundry.webp",
+    "log": "/videos/terminal/logs/zoth-scene-foundry.json",
+    "bin": "zoth-scene-foundry",
+    "commandCount": 3,
+    "durationSec": 8.08,
+    "bytes": 147852,
+    "posterBytes": 58668,
+    "commands": [
+      {
+        "command": "zoth-scene-foundry --version",
+        "exitCode": 0,
+        "durationMs": 86,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-scene-foundry --status --json",
+        "exitCode": 0,
+        "durationMs": 89,
+        "totalLines": 19
+      },
+      {
+        "command": "zoth-scene-foundry --status",
+        "exitCode": 0,
+        "durationMs": 91,
+        "totalLines": 5
+      }
+    ]
+  },
+  "zoth-swarm-multiplexer": {
+    "src": "/videos/terminal/zoth-swarm-multiplexer.mp4",
+    "poster": "/videos/terminal/posters/zoth-swarm-multiplexer.webp",
+    "log": "/videos/terminal/logs/zoth-swarm-multiplexer.json",
+    "bin": "zoth-swarm-multiplexer",
+    "commandCount": 3,
+    "durationSec": 9.25,
+    "bytes": 375737,
+    "posterBytes": 54520,
+    "commands": [
+      {
+        "command": "zoth-swarm-multiplexer status",
+        "exitCode": 0,
+        "durationMs": 156,
+        "totalLines": 29
+      },
+      {
+        "command": "zoth-swarm-multiplexer status --json",
+        "exitCode": 0,
+        "durationMs": 167,
+        "totalLines": 491
+      },
+      {
+        "command": "zoth-swarm-multiplexer --help",
+        "exitCode": 0,
+        "durationMs": 140,
+        "totalLines": 15
+      }
+    ]
+  },
+  "zoth-webgen": {
+    "src": "/videos/terminal/zoth-webgen.mp4",
+    "poster": "/videos/terminal/posters/zoth-webgen.webp",
+    "log": "/videos/terminal/logs/zoth-webgen.json",
+    "bin": "zoth-webgen",
+    "commandCount": 3,
+    "durationSec": 7.25,
+    "bytes": 92992,
+    "posterBytes": 40402,
+    "commands": [
+      {
+        "command": "zoth-webgen --version",
+        "exitCode": 0,
+        "durationMs": 139,
+        "totalLines": 1
+      },
+      {
+        "command": "zoth-webgen status",
+        "exitCode": 0,
+        "durationMs": 1075,
+        "totalLines": 2
+      },
+      {
+        "command": "zoth-webgen providers",
+        "exitCode": 0,
+        "durationMs": 248,
+        "totalLines": 34
+      }
+    ]
+  },
+  "zoth-x-connector": {
+    "src": "/videos/terminal/zoth-x-connector.mp4",
+    "poster": "/videos/terminal/posters/zoth-x-connector.webp",
+    "log": "/videos/terminal/logs/zoth-x-connector.json",
+    "bin": "zoth-x-connector",
+    "commandCount": 3,
+    "durationSec": 8.17,
+    "bytes": 210637,
+    "posterBytes": 44672,
+    "commands": [
+      {
+        "command": "zoth-x-connector --help",
+        "exitCode": 0,
+        "durationMs": 52,
+        "totalLines": 9
+      },
+      {
+        "command": "zoth-x-connector --status --json",
+        "exitCode": 0,
+        "durationMs": 62,
+        "totalLines": 20
+      },
+      {
+        "command": "zoth-x-connector --status",
+        "exitCode": 0,
+        "durationMs": 61,
+        "totalLines": 5
+      }
+    ]
+  },
+  "zothnet": {
+    "src": "/videos/terminal/zothnet.mp4",
+    "poster": "/videos/terminal/posters/zothnet.webp",
+    "log": "/videos/terminal/logs/zothnet.json",
+    "bin": "zothnet",
+    "commandCount": 3,
+    "durationSec": 7.08,
+    "bytes": 159778,
+    "posterBytes": 56262,
+    "commands": [
+      {
+        "command": "zothnet version",
+        "exitCode": 0,
+        "durationMs": 4,
+        "totalLines": 1
+      },
+      {
+        "command": "zothnet help",
+        "exitCode": 0,
+        "durationMs": 4,
+        "totalLines": 66
+      },
+      {
+        "command": "zothnet status",
+        "exitCode": 0,
+        "durationMs": 20,
+        "totalLines": 9
+      }
+    ]
+  },
+  "zothos-lite": {
+    "src": "/videos/terminal/zothos-lite.mp4",
+    "poster": "/videos/terminal/posters/zothos-lite.webp",
+    "log": "/videos/terminal/logs/zothos-lite.json",
+    "bin": "zothos-lite",
+    "commandCount": 3,
+    "durationSec": 7.83,
+    "bytes": 245184,
+    "posterBytes": 48680,
+    "commands": [
+      {
+        "command": "zothos-lite --version",
+        "exitCode": 0,
+        "durationMs": 85,
+        "totalLines": 1
+      },
+      {
+        "command": "zothos-lite status",
+        "exitCode": 0,
+        "durationMs": 161,
+        "totalLines": 128
+      },
+      {
+        "command": "zothos-lite models",
+        "exitCode": 0,
+        "durationMs": 86,
+        "totalLines": 73
+      }
+    ]
   }
 }

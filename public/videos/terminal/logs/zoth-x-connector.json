@@ -1,0 +1,27 @@
+{
+  "id": "zoth-x-connector",
+  "bin": "zoth-x-connector",
+  "commands": [
+    {
+      "command": "zoth-x-connector --help",
+      "exitCode": 0,
+      "durationMs": 52,
+      "totalLines": 9,
+      "stdout": "zoth-x-connector v1.2.0 \u2014 Sovereign X (Twitter) API Controller & Vault Configurator\n\nUsage:\n  zoth-x-connector                Start local workstation server on http://127.0.0.1:8152\n  zoth-x-connector --status       Print live timer, Vault & account connection status\n  zoth-x-connector --json         Output deterministic JSON telemetry\n  zoth-x-connector run            Execute next scheduled X multi-hub slot\n  zoth-x-connector timer start    Enable & start x-multi-hub.timer\n  zoth-x-connector timer stop     Stop x-multi-hub.timer"
+    },
+    {
+      "command": "zoth-x-connector --status --json",
+      "exitCode": 0,
+      "durationMs": 62,
+      "totalLines": 20,
+      "stdout": "{\n  \"id\": \"zoth-x-connector\",\n  \"version\": \"1.2.0\",\n  \"endpoint\": \"http://127.0.0.1:8152\",\n  \"vaultExists\": true,\n  \"timerState\": \"active\",\n  \"accountsTracked\": [\n    \"1nc0gn30\",\n    \"zoth_os\",\n    \"zothstudio\",\n    \"nealfraziertech\",\n    \"dinorawrai\",\n    \"nullaitech\"\n  ],\n  \"license\": \"100% Free & Open Access\",\n  \"support\": {\n    \"stripe\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  }\n}"
+    },
+    {
+      "command": "zoth-x-connector --status",
+      "exitCode": 0,
+      "durationMs": 61,
+      "totalLines": 5,
+      "stdout": "\u2726 Zoth X Connector (v1.2.0)\n  Workstation : http://127.0.0.1:8152\n  Timer State : active\n  Vault Ready : YES\n  Tracked     : @1nc0gn30, @zoth_os, @zothstudio, @nealfraziertech, @dinorawrai, @nullaitech"
+    }
+  ]
+}

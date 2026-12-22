@@ -1,0 +1,27 @@
+{
+  "id": "payload-entropy-studio",
+  "bin": "payload-entropy-studio",
+  "commands": [
+    {
+      "command": "payload-entropy-studio doctor",
+      "exitCode": 0,
+      "durationMs": 169,
+      "totalLines": 5,
+      "stdout": "\ud83d\udee1\ufe0f Payload Entropy Studio - System Diagnostics\n  Platform         : linux\n  Python Version   : 3.12.13\n  Zero Runtime Deps: YES (100% Python Standard Library)\n  Status           : HEALTHY"
+    },
+    {
+      "command": "payload-entropy-studio status",
+      "exitCode": 0,
+      "durationMs": 213,
+      "totalLines": 13,
+      "stdout": "{\n  \"tool\": \"payload-entropy-studio\",\n  \"url\": \"http://127.0.0.1:8080/health\",\n  \"online\": true,\n  \"health\": {\n    \"status\": \"healthy\",\n    \"service\": \"payload-entropy-studio\",\n    \"version\": \"2.5.0\",\n    \"sovereign\": true,\n    \"uptime_seconds\": 244507.51,\n    \"timestamp\": \"2026-12-22T23:00:09Z\"\n  }\n}"
+    },
+    {
+      "command": "payload-entropy-studio --status --json",
+      "exitCode": 0,
+      "durationMs": 57,
+      "totalLines": 18,
+      "stdout": "{\n  \"id\": \"payload-entropy-studio\",\n  \"repo\": \"payload-entropy-studio\",\n  \"name\": \"Payload Entropy Studio\",\n  \"version\": \"2.5.0\",\n  \"category\": \"Security & Recon\",\n  \"installed\": true,\n  \"repo_path\": \"/home/zoth/NullAITech/payload-entropy-studio\",\n  \"native_cli\": \"/home/zoth/NullAITech/payload-entropy-studio/src/payload_entropy_studio/cli.py\",\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/payload-entropy-studio\",\n  \"local_endpoint\": \"http://127.0.0.1:8080\",\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    }
+  ]
+}

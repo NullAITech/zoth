@@ -1,0 +1,27 @@
+{
+  "id": "pod-margin-sentinel",
+  "bin": "pod-margin-sentinel",
+  "commands": [
+    {
+      "command": "pod-margin-sentinel status",
+      "exitCode": 0,
+      "durationMs": 217,
+      "totalLines": 5,
+      "stdout": "POD MARGIN SENTINEL v2.5.0\nDaemon Status: ONLINE (http://127.0.0.1:8120/health)\nPlatforms:     5 fee schedules (etsy_organic, etsy_offsite_ads_15, etsy_offsite_ads_12...)\nBenchmarks:    7 standard products\nLicense:       MIT (100% Free & Open-Source)"
+    },
+    {
+      "command": "pod-margin-sentinel benchmarks",
+      "exitCode": 0,
+      "durationMs": 152,
+      "totalLines": 31,
+      "stdout": "===========================================================================\nSTANDARD POD CATALOG WHOLESALE BENCHMARKS\n===========================================================================\n[gildan_18000] Gildan 18000 Crewneck Sweatshirt (Apparel)\n  MSRP: $34.99 | Printify Base: $12.50 + Ship $5.49\n  Gelato Base: $14.20 + Ship $5.20\n---------------------------------------------------------------------------\n[comfort_colors_1717] Comfort Colors 1717 Garment-Dyed Tee (Apparel)\n  MSRP: $29.99 | Printify Base: $10.80 + Ship $4.79\n  Gelato Base: $11.90 + Ship $4.50\n---------------------------------------------------------------------------\n[bella_canvas_3001] Bella+Canvas 3001 Unisex Jersey Tee (Apparel)\n  MSRP: $26.99 | Printify Base: $8.90 + Ship $4.79\n  Gelato Base: $9.40 + Ship $4.50\n---------------------------------------------------------------------------\n[ceramic_mug_15oz] White Gloss Ceramic Mug 15oz (Drinkware)\n  MSRP: $21.99 | Printify Base: $6.80 + Ship $6.99\n  Gelato Base: $7.40 + Ship $6.50\n---------------------------------------------------------------------------\n[canvas_gallery_wrap_16x20] Stretched Canvas Gallery Wrap 16x20 (Wall Art)\n  MSRP: $49.99 | Printify Base: $18.50 + Ship $9.99\n  Gelato Base: $19.80 + Ship $9.50\n---------------------------------------------------------------------------\n[canvas_tote_heavyweight] Heavyweight Cotton Market Tote (Accessories)\n  MSRP: $24.99 | Printify Base: $7.20 + Ship $4.99\n  Gelato Base: $7.90 + Ship $4.80\n---------------------------------------------------------------------------\n[digital_wall_art_pack] 5-Ratio Digital Art Download Pack (Digital Download)\n  MSRP: $9.99 | Printify Base: $0.00 + Ship $0.00\n  Gelato Base: $0.00 + Ship $0.00\n---------------------------------------------------------------------------"
+    },
+    {
+      "command": "pod-margin-sentinel --status --json",
+      "exitCode": 0,
+      "durationMs": 184,
+      "totalLines": 23,
+      "stdout": "{\n  \"status\": \"online\",\n  \"service\": \"pod-margin-sentinel\",\n  \"version\": \"2.5.0\",\n  \"port\": 8120,\n  \"benchmarks_count\": 7,\n  \"platforms_count\": 5,\n  \"supported_platforms\": [\n    \"etsy_organic\",\n    \"etsy_offsite_ads_15\",\n    \"etsy_offsite_ads_12\",\n    \"shopify_payments\",\n    \"tiktok_shop\"\n  ],\n  \"license\": \"MIT\",\n  \"daemon\": {\n    \"status\": \"healthy\",\n    \"service\": \"pod-margin-sentinel\",\n    \"version\": \"1.0.0\",\n    \"port\": 8120,\n    \"uptime_seconds\": 244528.4\n  }\n}"
+    }
+  ]
+}

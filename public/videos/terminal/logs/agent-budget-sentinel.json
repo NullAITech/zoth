@@ -1,0 +1,27 @@
+{
+  "id": "agent-budget-sentinel",
+  "bin": "agent-budget-sentinel",
+  "commands": [
+    {
+      "command": "agent-budget-sentinel --version",
+      "exitCode": 0,
+      "durationMs": 195,
+      "totalLines": 1,
+      "stdout": "agent-budget-sentinel 2.8.1"
+    },
+    {
+      "command": "agent-budget-sentinel status",
+      "exitCode": 0,
+      "durationMs": 259,
+      "totalLines": 10,
+      "stdout": "\u26a1 AGENT-BUDGET-SENTINEL v2.8.1\nAutonomous Spending Guardrail & Token Circuit Breaker for AI Agents\nEngineered by Neal Frazier Tech (@1nc0gn30) \u2022 NullAI Platform\n\n  Circuit Breaker: [CLOSED]\n  Spent / Limit:   $0.9974 / $5.00 USD (19.9%)\n  Remaining:       $4.0026 USD\n  Velocity:        $0.0000/min (Limit: $2.00/min)\n  Total Requests:  12 (1 blocked by breaker)\n  Tokens In/Out:   34,600 prompt / 11,800 completion (46,400 total)"
+    },
+    {
+      "command": "agent-budget-sentinel --status --json",
+      "exitCode": 0,
+      "durationMs": 231,
+      "totalLines": 67,
+      "stdout": "{\n  \"service\": \"agent-budget-sentinel\",\n  \"version\": \"2.8.1\",\n  \"online\": true,\n  \"port\": 8110,\n  \"proxy_port\": 8111,\n  \"stats\": {\n    \"state\": \"CLOSED\",\n    \"current_spend_usd\": 0.99745,\n    \"max_budget_usd\": 5.0,\n    \"remaining_budget_usd\": 4.00255,\n    \"percentage_used\": 19.95,\n    \"velocity_usd_per_min\": 0,\n    \"velocity_limit_usd_per_min\": 2.0,\n    \"total_prompt_tokens\": 34600,\n    \"total_completion_tokens\": 11800,\n    \"total_tokens\": 46400,\n    \"total_requests\": 12,\n    \"blocked_requests\": 1,\n    \"trip_count\": 0,\n    \"tripped_at\": null,\n    \"trip_reason\": null,\n    \"version\": \"2.8.1\",\n    \"models\": [\n      {\n        \"model\": \"o1-preview\",\n        \"request_count\": 9,\n        \"total_prompt_tokens\": 27000,\n        \"total_completion_tokens\": 9000,\n        \"total_cost_usd\": 0.945\n      },\n      {\n        \"model\": \"gpt-4o\",\n        \"request_count\": 2,\n        \"total_prompt_tokens\": 5200,\n        \"total_completion_tokens\": 1950,\n        \"total_cost_usd\": 0.0325\n      },\n      {\n        \"model\": \"claude-3-5-sonnet\",\n        \"request_count\": 1,\n        \"total_prompt_tokens\": 2400,\n        \"total_completion_tokens\": 850,\n        \"total_cost_usd\": 0.01995\n      }\n    ],\n    \"hourly\": [\n      {\n        \"hour_bucket\": \"2026-10-31T14:00:00Z\",\n        \"spend\": 0.98995,\n        \"tokens\": 44750,\n        \"requests\": 11\n      },\n      {\n        \"hour_bucket\": \"2026-11-05T03:00:00Z\",\n        \"spend\": 0.0075,\n        \"tokens\": 1650,\n        \"requests\": 1\n      }\n    ]"
+    }
+  ]
+}

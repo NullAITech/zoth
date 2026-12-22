@@ -1,0 +1,27 @@
+{
+  "id": "webmcp-protocol-inspector",
+  "bin": "webmcp-protocol-inspector",
+  "commands": [
+    {
+      "command": "webmcp-protocol-inspector --version",
+      "exitCode": 0,
+      "durationMs": 86,
+      "totalLines": 1,
+      "stdout": "webmcp-protocol-inspector v1.0.0"
+    },
+    {
+      "command": "webmcp-protocol-inspector --status --json",
+      "exitCode": 0,
+      "durationMs": 135,
+      "totalLines": 32,
+      "stdout": "{\n  \"id\": \"webmcp-protocol-inspector\",\n  \"repo\": \"webmcp-protocol-inspector\",\n  \"name\": \"WebMCP Protocol Suite\",\n  \"version\": \"1.0.0\",\n  \"category\": \"AI & Knowledge\",\n  \"installed\": true,\n  \"repo_path\": \"/home/zoth/NullAITech/webmcp-protocol-inspector\",\n  \"native_cli\": null,\n  \"studio_workbench_url\": \"http://127.0.0.1:3000/tools/webmcp-protocol-inspector\",\n  \"local_endpoint\": \"http://127.0.0.1:8142\",\n  \"daemon_online\": true,\n  \"daemon_info\": {\n    \"status\": \"ok\",\n    \"service\": \"webmcp-protocol-inspector\",\n    \"uptime\": 713820.26,\n    \"port\": 8142,\n    \"version\": \"1.0.0\",\n    \"features\": [\n      \"json-rpc-2.0\",\n      \"mcp-schema-validation\",\n      \"token-meter\",\n      \"w3c-webmcp\"\n    ]\n  },\n  \"license\": \"100% Free & Open Access (Zero Paywalls)\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\",\n    \"solana_wallet\": \"GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK\"\n  },\n  \"status\": \"READY\"\n}"
+    },
+    {
+      "command": "webmcp-protocol-inspector --status",
+      "exitCode": 0,
+      "durationMs": 90,
+      "totalLines": 3,
+      "stdout": "\u2726 WebMCP Protocol Suite Daemon Status: ONLINE (:8142)\n  Uptime   : 713820.36s\n  Features : json-rpc-2.0, mcp-schema-validation, token-meter, w3c-webmcp"
+    }
+  ]
+}

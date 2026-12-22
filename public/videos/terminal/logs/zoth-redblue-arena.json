@@ -1,0 +1,27 @@
+{
+  "id": "zoth-redblue-arena",
+  "bin": "zoth-redblue",
+  "commands": [
+    {
+      "command": "zoth-redblue sandbox-status",
+      "exitCode": 0,
+      "durationMs": 227,
+      "totalLines": 1,
+      "stdout": "Host zothos | Tools 7/12 | Docker: true | Posture: 40/100"
+    },
+    {
+      "command": "zoth-redblue matrix",
+      "exitCode": 0,
+      "durationMs": 100,
+      "totalLines": 1,
+      "stdout": "ATT&CK Coverage: 48.3% (7 full, 15 partial, 8 uncovered / 30 techniques)"
+    },
+    {
+      "command": "zoth-redblue sigma-test",
+      "exitCode": 0,
+      "durationMs": 107,
+      "totalLines": 1,
+      "stdout": "Suspicious Encoded PowerShell Execution: 1/12 matched (precision 100%, FP 0)"
+    }
+  ]
+}
