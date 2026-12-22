@@ -1,8 +1,9 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, Check, Copy, ExternalLink, Activity } from 'lucide-react';
+import { ArrowLeft, Check, Copy, ExternalLink, Activity, Bot } from 'lucide-react';
 import registry from '../data/tools.json';
 import { TOOL_BRIEFS, publicDescription } from '../data/toolBriefs.js';
+import { getAgentsForTool } from '../data/toolAgents.js';
 import { ToolShowcasePlayer } from '../components/ToolShowcasePlayer';
 
 const WHERE = {
@@ -45,6 +46,7 @@ export function ToolDetailPage() {
   }
 
   const brief = TOOL_BRIEFS[tool.id];
+  const agents = getAgentsForTool(tool);
   const examples = brief?.examples || [];
   const where = WHERE[tool.execution_type] || 'Local';
   const related = (registry.tools || [])
@@ -98,6 +100,28 @@ export function ToolDetailPage() {
           )}
         </div>
         {probe && <p className="probe-line" role="status">{probe}</p>}
+
+        {(agents.core.length > 0 || agents.pantheon.length > 0) && (
+          <div className="agents-tied" aria-label="Zoth agents tied to this tool">
+            <span className="agents-label">
+              <Bot size={13} aria-hidden="true" /> Tied to Zoth agents
+            </span>
+            <div className="agents-row">
+              {agents.core.map((a) => (
+                <Link key={a.id} to={`/tools/${a.id}`} className="agent-chip agent-chip-core" title={a.role}>
+                  <strong>{a.name}</strong>
+                  <span>{a.role}</span>
+                </Link>
+              ))}
+              {agents.pantheon.map((p) => (
+                <span key={p.name} className="agent-chip agent-chip-pantheon" title={`${p.cadre} · ${p.role}`}>
+                  <strong>{p.name}</strong>
+                  <span>{p.role}</span>
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
       </header>
 
       <ToolShowcasePlayer tool={tool} brief={brief} />

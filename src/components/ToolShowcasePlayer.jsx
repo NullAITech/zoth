@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
-import { Pause, Play, RotateCcw, Film, Layers } from 'lucide-react';
+import { Pause, Play, RotateCcw, Film, Layers, Terminal } from 'lucide-react';
+import terminalVideos from '../data/terminalVideos.json';
 
 // Real MP4 showcase reels bundled in /public/videos/
 const REAL_VIDEOS = {
@@ -60,8 +61,10 @@ function buildSteps(tool, brief) {
 
 export function ToolShowcasePlayer({ tool, brief }) {
   const realVideo = REAL_VIDEOS[tool.id] || null;
+  const termEntry = terminalVideos[tool.id] || null;
   const steps = useMemo(() => buildSteps(tool, brief), [tool, brief]);
-  const [mode, setMode] = useState(realVideo ? 'video' : 'steps');
+  const defaultMode = realVideo ? 'video' : termEntry ? 'terminal' : 'steps';
+  const [mode, setMode] = useState(defaultMode);
   const [activeStep, setActiveStep] = useState(0);
   const [playing, setPlaying] = useState(true);
   const [progress, setProgress] = useState(0);
@@ -79,7 +82,9 @@ export function ToolShowcasePlayer({ tool, brief }) {
   }, []);
 
   useEffect(() => {
-    setMode(REAL_VIDEOS[tool.id] ? 'video' : 'steps');
+    const rv = REAL_VIDEOS[tool.id] || null;
+    const tv = terminalVideos[tool.id] || null;
+    setMode(rv ? 'video' : tv ? 'terminal' : 'steps');
     setActiveStep(0);
     setProgress(0);
     setPlaying(true);
@@ -215,11 +220,15 @@ export function ToolShowcasePlayer({ tool, brief }) {
         <div>
           <h2 id="showcase-heading" className="h2">Showcase &amp; Walkthrough</h2>
           <p className="eyebrow">
-            {realVideo ? 'MP4 reel + interactive 4-step walkthrough' : 'Interactive 4-step showcase'}
+            {[
+              realVideo ? 'MP4 reel' : null,
+              termEntry ? 'Live terminal capture' : null,
+              '4-step walkthrough',
+            ].filter(Boolean).join(' + ')}
           </p>
         </div>
-        {realVideo && (
-          <div className="showcase-tabs" role="tablist" aria-label="Showcase view mode">
+        <div className="showcase-tabs" role="tablist" aria-label="Showcase view mode">
+          {realVideo && (
             <button
               type="button"
               role="tab"
@@ -227,19 +236,30 @@ export function ToolShowcasePlayer({ tool, brief }) {
               className={`btn btn-sm ${mode === 'video' ? 'btn-primary' : ''}`}
               onClick={() => setMode('video')}
             >
-              <Film size={14} aria-hidden="true" /> MP4 Reel
+              <Film size={14} aria-hidden="true" /> Showcase Reel
             </button>
+          )}
+          {termEntry && (
             <button
               type="button"
               role="tab"
-              aria-selected={mode === 'steps'}
-              className={`btn btn-sm ${mode === 'steps' ? 'btn-primary' : ''}`}
-              onClick={() => setMode('steps')}
+              aria-selected={mode === 'terminal'}
+              className={`btn btn-sm ${mode === 'terminal' ? 'btn-primary' : ''}`}
+              onClick={() => setMode('terminal')}
             >
-              <Layers size={14} aria-hidden="true" /> Interactive Steps
+              <Terminal size={14} aria-hidden="true" /> Live Terminal
             </button>
-          </div>
-        )}
+          )}
+          <button
+            type="button"
+            role="tab"
+            aria-selected={mode === 'steps'}
+            className={`btn btn-sm ${mode === 'steps' ? 'btn-primary' : ''}`}
+            onClick={() => setMode('steps')}
+          >
+            <Layers size={14} aria-hidden="true" /> Interactive Steps
+          </button>
+        </div>
       </div>
 
       <div className="showcase-frame">
@@ -253,6 +273,26 @@ export function ToolShowcasePlayer({ tool, brief }) {
             className="showcase-video"
             aria-label={`${tool.name} showcase video`}
           />
+        ) : mode === 'terminal' && termEntry ? (
+          <div>
+            <video
+              key={termEntry.src}
+              src={termEntry.src}
+              controls
+              playsInline
+              preload="metadata"
+              className="showcase-video"
+              aria-label={`${tool.name} live terminal execution recording`}
+            />
+            <div className="showcase-controls">
+              <span className="mono" style={{ fontSize: 12 }}>
+                $ {termEntry.command}
+              </span>
+              <span className="mono showcase-step-readout">
+                exit {termEntry.exitCode} · {termEntry.durationMs}ms · real host stdout
+              </span>
+            </div>
+          </div>
         ) : (
           <div className="showcase-canvas-wrap">
             <canvas
