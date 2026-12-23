@@ -45,7 +45,7 @@ export const PRODUCTS = [
     install: {
       title: 'Install Zoth Studio',
       lead: 'One command on the computer you already have. This site is the map. Studio is the program.',
-      href: 'https://github.com/1nc0gn30/zoth-studio-v2',
+      href: 'https://github.com/NullAITech/zoth-studio-v2',
       action: 'Studio source',
       steps: [
         {
@@ -97,7 +97,7 @@ export const PRODUCTS = [
         index: '02',
         title: 'The image',
         body: 'A reproducible Debian 13 live image. Kernel 6.12, KDE Plasma 6.3. The release page has the checksums. The image is built below.',
-        href: 'https://github.com/1nc0gn30/zoth-os/releases/tag/v3.4.0',
+        href: 'https://github.com/NullAITech/zoth-os/releases/tag/v3.4.0',
         action: 'v3.4.0 checksums',
       },
       {
@@ -119,9 +119,9 @@ export const PRODUCTS = [
     install: {
       title: 'Build the ZothOS image',
       lead: 'Version 3.4.0 is Debian 13 and KDE Plasma 6.3. The release has checksums, the join script, and the upgrade script. The image is built from the source.',
-      href: 'https://github.com/1nc0gn30/zoth-os',
+      href: 'https://github.com/NullAITech/zoth-os',
       action: 'ZothOS source',
-      more: { href: 'https://github.com/1nc0gn30/zoth-os/releases/tag/v3.4.0', label: 'v3.4.0 checksums' },
+      more: { href: 'https://github.com/NullAITech/zoth-os/releases/tag/v3.4.0', label: 'v3.4.0 checksums' },
       steps: [
         {
           label: 'Clone',
@@ -169,7 +169,7 @@ export const PRODUCTS = [
         index: '01',
         title: 'The stick',
         body: 'Boots into RAM with no swap. Power off and the host disk stays untouched.',
-        href: 'https://github.com/1nc0gn30/zothos-lite',
+        href: 'https://github.com/NullAITech/zothos-lite',
         action: 'Lite source',
       },
       {
@@ -191,7 +191,7 @@ export const PRODUCTS = [
     install: {
       title: 'Install ZothOS Lite',
       lead: 'Version 1.3.0 runs from the source. The desktop is a local page. The USB image is built on Debian 13.',
-      href: 'https://github.com/1nc0gn30/zothos-lite',
+      href: 'https://github.com/NullAITech/zothos-lite',
       action: 'Lite source',
       steps: [
         {

@@ -14,7 +14,7 @@
       "exitCode": 0,
       "durationMs": 89,
       "totalLines": 19,
-      "stdout": "{\n  \"id\": \"zoth-scene-foundry\",\n  \"name\": \"Zoth Scene Foundry\",\n  \"version\": \"1.0.0\",\n  \"category\": \"Media & 3D\",\n  \"installed\": true,\n  \"studio_url\": \"https://zoth.nullai.tech/tools/zoth-scene-foundry\",\n  \"local_url\": \"http://127.0.0.1:8823\",\n  \"local_port\": 8823,\n  \"daemon_active\": false,\n  \"daemon_status\": {\n    \"status\": \"inactive\"\n  },\n  \"gallery_url\": \"http://127.0.0.1:8823/gallery.html\",\n  \"license\": \"MIT\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\"\n  }\n}"
+      "stdout": "{\n  \"id\": \"zoth-scene-foundry\",\n  \"name\": \"Zoth Scene Foundry\",\n  \"version\": \"1.0.0\",\n  \"category\": \"Media & 3D\",\n  \"installed\": true,\n  \"studio_url\": \"https://zoth.tech/tools/zoth-scene-foundry\",\n  \"local_url\": \"http://127.0.0.1:8823\",\n  \"local_port\": 8823,\n  \"daemon_active\": false,\n  \"daemon_status\": {\n    \"status\": \"inactive\"\n  },\n  \"gallery_url\": \"http://127.0.0.1:8823/gallery.html\",\n  \"license\": \"MIT\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\"\n  }\n}"
     },
     {
       "command": "zoth-scene-foundry --status",

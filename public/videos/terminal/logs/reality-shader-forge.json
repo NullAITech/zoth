@@ -14,14 +14,14 @@
       "exitCode": 0,
       "durationMs": 132,
       "totalLines": 29,
-      "stdout": "{\n  \"id\": \"reality-shader-forge\",\n  \"repo\": \"reality-shader-forge\",\n  \"name\": \"Zoth Reality Shader & Theme Forge\",\n  \"version\": \"3.4.0\",\n  \"category\": \"Media & 3D\",\n  \"installed\": true,\n  \"studio_workbench_url\": \"https://zoth.nullai.tech/tools/reality-shader-forge\",\n  \"local_endpoint\": \"http://127.0.0.1:8134\",\n  \"daemon_running\": true,\n  \"realities\": [\n    \"gold\",\n    \"emerald\",\n    \"cyan\",\n    \"crimson\",\n    \"purple\"\n  ],\n  \"formats\": [\n    \"kde\",\n    \"alacritty\",\n    \"css\",\n    \"json\"\n  ],\n  \"license\": \"MIT\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\"\n  },\n  \"status\": \"ONLINE\"\n}"
+      "stdout": "{\n  \"id\": \"reality-shader-forge\",\n  \"repo\": \"reality-shader-forge\",\n  \"name\": \"Zoth Reality Shader & Theme Forge\",\n  \"version\": \"3.4.0\",\n  \"category\": \"Media & 3D\",\n  \"installed\": true,\n  \"studio_workbench_url\": \"https://zoth.tech/tools/reality-shader-forge\",\n  \"local_endpoint\": \"http://127.0.0.1:8134\",\n  \"daemon_running\": true,\n  \"realities\": [\n    \"gold\",\n    \"emerald\",\n    \"cyan\",\n    \"crimson\",\n    \"purple\"\n  ],\n  \"formats\": [\n    \"kde\",\n    \"alacritty\",\n    \"css\",\n    \"json\"\n  ],\n  \"license\": \"MIT\",\n  \"support\": {\n    \"stripe_buy_coffee\": \"https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X\"\n  },\n  \"status\": \"ONLINE\"\n}"
     },
     {
       "command": "reality-shader-forge --status",
       "exitCode": 0,
       "durationMs": 90,
       "totalLines": 4,
-      "stdout": "Zoth Reality Shader & Theme Forge (v3.4.0) \u2014 [Media & 3D]\n  Workbench  : https://zoth.nullai.tech/tools/reality-shader-forge\n  Local Port : http://127.0.0.1:8134 (Daemon: ONLINE)\n  License    : MIT (Open-Source)"
+      "stdout": "Zoth Reality Shader & Theme Forge (v3.4.0) \u2014 [Media & 3D]\n  Workbench  : https://zoth.tech/tools/reality-shader-forge\n  Local Port : http://127.0.0.1:8134 (Daemon: ONLINE)\n  License    : MIT (Open-Source)"
     }
   ]
 }

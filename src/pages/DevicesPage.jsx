@@ -4,7 +4,7 @@ import { PRODUCTS } from '../data/showcases';
 
 const ELSEWHERE = [
   { title: 'ZothTerm & Zoth Cursorz', body: 'Android terminal and the on-device computer-use agent.', href: 'https://github.com/1nc0gn30/zoth-cursorz', action: 'View mobile stack' },
-  { title: 'Zoth Spatial Desk', body: 'Headset and multi-display workspace.', href: 'https://github.com/1nc0gn30/zoth-vr-desk', action: 'Open Spatial Desk' },
+  { title: 'Zoth Spatial Desk', body: 'Headset and multi-display workspace.', href: 'https://github.com/NullAITech/zoth-vr-desk', action: 'Open Spatial Desk' },
   { title: 'FieldKit', body: 'Physical AI standard. It stays on the NullAI lab site.', href: 'https://nullai.tech/fieldkit', action: 'Open FieldKit' },
 ];
 

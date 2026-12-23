@@ -21,7 +21,7 @@
       "exitCode": 0,
       "durationMs": 85,
       "totalLines": 35,
-      "stdout": "{\n  \"tool\": \"zoth-ascii-magic\",\n  \"version\": \"2.7.0\",\n  \"status\": \"ready\",\n  \"port\": 8132,\n  \"local_url\": \"http://127.0.0.1:8132\",\n  \"studio_url\": \"https://zoth.nullai.tech/tools/zoth-ascii-magic\",\n  \"quantizers\": [\n    \"ascii\",\n    \"braille\",\n    \"bayer4\",\n    \"bayer8\",\n    \"blocks\",\n    \"katakana\",\n    \"newsprint\",\n    \"hex\"\n  ],\n  \"palettes\": [\n    \"gold\",\n    \"amber\",\n    \"emerald\",\n    \"cyan\",\n    \"crimson\",\n    \"neon\"\n  ],\n  \"presets\": [\n    \"cyberBust\",\n    \"liquidChrome\",\n    \"torus4d\",\n    \"merkaba\",\n    \"datamosh\",\n    \"radar\",\n    \"sigil\"\n  ]\n}"
+      "stdout": "{\n  \"tool\": \"zoth-ascii-magic\",\n  \"version\": \"2.7.0\",\n  \"status\": \"ready\",\n  \"port\": 8132,\n  \"local_url\": \"http://127.0.0.1:8132\",\n  \"studio_url\": \"https://zoth.tech/tools/zoth-ascii-magic\",\n  \"quantizers\": [\n    \"ascii\",\n    \"braille\",\n    \"bayer4\",\n    \"bayer8\",\n    \"blocks\",\n    \"katakana\",\n    \"newsprint\",\n    \"hex\"\n  ],\n  \"palettes\": [\n    \"gold\",\n    \"amber\",\n    \"emerald\",\n    \"cyan\",\n    \"crimson\",\n    \"neon\"\n  ],\n  \"presets\": [\n    \"cyberBust\",\n    \"liquidChrome\",\n    \"torus4d\",\n    \"merkaba\",\n    \"datamosh\",\n    \"radar\",\n    \"sigil\"\n  ]\n}"
     }
   ]
 }
