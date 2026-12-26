@@ -127,7 +127,7 @@ function patchHtml(template, url, title, description, extraLd = '', replaceLd = 
     }
   }
   if (staticBody) {
-    html = html.replace('<div id="root"></div>', `<div id="root">${staticBody}</div>`);
+    html = html.replace('<div id="root"></div>', `<div id="root"></div>\n  <noscript>${staticBody}</noscript>`);
   }
   return html;
 }
