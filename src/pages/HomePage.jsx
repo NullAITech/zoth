@@ -50,7 +50,7 @@ export function HomePage() {
         <div className="world-pair">
           {WORLDS.map((world) => (
             <a key={world.id} className="card card-link world-tease" href={world.play.href} target="_blank" rel="noopener noreferrer">
-              <img src={world.image} alt={world.imageAlt} width="640" height="360" />
+              <img src={world.image} alt={world.imageAlt} width="640" height="360" loading="lazy" decoding="async" />
               <span className="eyebrow">{world.kicker}</span>
               <strong>{world.title}</strong>
               <span>{world.line}</span>

@@ -7,7 +7,7 @@
   --ink: #111111;
   --ink-muted: #4E4940;
   --ink-faint: #787166;
-  --gold: #9A6B13;
+  --gold: #7E550A;
   --gold-bright: #D4AF37;
   --gold-bg: rgba(212, 175, 55, 0.12);
   --emerald: #047857;
@@ -564,6 +564,12 @@ button { font-family: inherit; cursor: pointer; }
   margin-top: 56px;
   padding-top: 36px;
   border-top: 1px solid var(--border);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
+}
+.showcase {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 420px;
 }
 .world-pair {
   display: grid;

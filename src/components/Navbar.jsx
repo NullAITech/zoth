@@ -18,7 +18,7 @@ export function Navbar({ theme, onToggleTheme, onOpenSearch }) {
     <header className="nav-wrap">
       <div className="container">
         <div className="nav-inner">
-          <Link to="/" style={{ textDecoration: 'none' }} aria-label="Zoth Home">
+          <Link to="/" style={{ textDecoration: 'none' }} title="Zoth Home">
             <ZothLogo size={22} showWordmark showByline />
           </Link>
 
@@ -39,7 +39,6 @@ export function Navbar({ theme, onToggleTheme, onOpenSearch }) {
               type="button"
               className="btn btn-sm"
               onClick={onOpenSearch}
-              aria-label="Open universal search"
               title="Search tools and pages (⌘K)"
             >
               <Search size={14} aria-hidden="true" />

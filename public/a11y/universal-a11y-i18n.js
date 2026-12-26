@@ -597,6 +597,7 @@
 
   function openDrawer() {
     lastFocused = document.activeElement;
+    drawerEl.inert = false;
     drawerEl.classList.add('open');
     backdropEl.classList.add('open');
     drawerEl.setAttribute('aria-hidden', 'false');
@@ -613,6 +614,7 @@
     drawerEl.classList.remove('open');
     backdropEl.classList.remove('open');
     drawerEl.setAttribute('aria-hidden', 'true');
+    drawerEl.inert = true;
     if (footerBtnEl) footerBtnEl.setAttribute('aria-expanded', 'false');
     if (lastFocused && typeof lastFocused.focus === 'function') {
       lastFocused.focus();
@@ -953,6 +955,7 @@
     drawerEl.setAttribute('aria-modal', 'true');
     drawerEl.setAttribute('aria-labelledby', 'ua11y-heading');
     drawerEl.setAttribute('aria-hidden', 'true');
+    drawerEl.inert = true;
     uiRoot.appendChild(drawerEl);
 
     // Reading ruler layers

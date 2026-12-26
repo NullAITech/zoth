@@ -39,8 +39,10 @@ export function HoneycombBrailleBg({ theme = 'light' }) {
 
     const isDark = theme === 'dark';
     const reduceMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    const isMobile = window.innerWidth < 768;
 
     let rafId = 0;
+    let initTimer = 0;
     let lastDraw = 0;
     let width = 0;
     let height = 0;
@@ -58,11 +60,15 @@ export function HoneycombBrailleBg({ theme = 'light' }) {
       ctx.clearRect(0, 0, width, height);
 
       // 1. Subtle gold honeycomb wireframe lattice
-      const hexR = width < 640 ? 28 : 34;
+      const hexR = width < 640 ? 38 : 34;
       const dx = hexR * 1.5;
       const dy = hexR * Math.sqrt(3);
 
       ctx.lineWidth = 1;
+      ctx.font = '11px "JetBrains Mono", ui-monospace, monospace';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+
       for (let col = -1; col < width / dx + 2; col++) {
         for (let row = -1; row < height / dy + 2; row++) {
           const cx = col * dx;
@@ -88,9 +94,6 @@ export function HoneycombBrailleBg({ theme = 'light' }) {
               BRAILLE_RAMP.length - 1,
               Math.max(1, Math.floor((pulse - 0.35) * 9.5))
             );
-            ctx.font = '11px "JetBrains Mono", ui-monospace, monospace';
-            ctx.textAlign = 'center';
-            ctx.textBaseline = 'middle';
             const gAlpha = isDark
               ? 0.08 + (pulse - 0.4) * 0.18
               : 0.09 + (pulse - 0.4) * 0.16;
@@ -122,29 +125,48 @@ export function HoneycombBrailleBg({ theme = 'light' }) {
       ctx.fillRect(0, 0, width, height);
     };
 
-    // Draw first frame immediately
-    drawFrame(0);
-    if (reduceMotion) {
-      const onResizeStatic = () => { resize(); drawFrame(0); };
-      window.addEventListener('resize', onResizeStatic, { passive: true });
-      return () => window.removeEventListener('resize', onResizeStatic);
-    }
-
     const tick = (now) => {
       rafId = requestAnimationFrame(tick);
       if (document.hidden) return;
-      // Throttle strictly to ~12fps to keep laptop fans whisper-quiet
+      // Throttle strictly to ~12fps on desktop
       if (now - lastDraw < 82) return;
       lastDraw = now;
       drawFrame(now * 0.001);
     };
 
-    rafId = requestAnimationFrame(tick);
-    window.addEventListener('resize', resize, { passive: true });
+    const onResize = () => {
+      resize();
+      drawFrame(0);
+    };
+
+    // Defer first paint slightly so initial hydration & FCP/LCP stay completely unblocked
+    const paintInitial = () => {
+      drawFrame(0);
+      if (!reduceMotion && !isMobile) {
+        rafId = requestAnimationFrame(tick);
+      }
+    };
+
+    let idleHandle = 0;
+    if (isMobile) {
+      if (typeof window.requestIdleCallback === 'function') {
+        idleHandle = window.requestIdleCallback(paintInitial, { timeout: 2200 });
+      } else {
+        initTimer = window.setTimeout(paintInitial, 1200);
+      }
+    } else {
+      initTimer = window.setTimeout(paintInitial, 80);
+    }
+
+    window.addEventListener('resize', onResize, { passive: true });
 
     return () => {
+      if (idleHandle && typeof window.cancelIdleCallback === 'function') {
+        window.cancelIdleCallback(idleHandle);
+      }
+      window.clearTimeout(initTimer);
       cancelAnimationFrame(rafId);
-      window.removeEventListener('resize', resize);
+      window.removeEventListener('resize', onResize);
     };
   }, [theme]);
 

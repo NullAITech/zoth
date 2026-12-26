@@ -1,20 +1,40 @@
-import React, { useEffect, useState } from 'react';
+import React, { lazy, Suspense, useEffect, useState } from 'react';
 import { Navigate, Route, Routes, useLocation } from 'react-router-dom';
-import toolsData from './data/tools.json';
 import { Navbar } from './components/Navbar';
-import { CommandPalette } from './components/CommandPalette';
 import { Footer } from './components/Footer';
 import { HoneycombBrailleBg } from './components/HoneycombBrailleBg';
 import { HomePage } from './pages/HomePage';
-import { ProjectsPage } from './pages/ProjectsPage';
-import { ToolsPage } from './pages/ToolsPage';
-import { ToolDetailPage } from './pages/ToolDetailPage';
-import { AgentsPage } from './pages/AgentsPage';
-import { DevicesPage } from './pages/DevicesPage';
-import { GetPage } from './pages/GetPage';
-import { BrandPage } from './pages/BrandPage';
-import { ProductPage } from './pages/ProductPage';
-import { WorldPage } from './pages/WorldPage';
+
+const CommandPalette = lazy(() =>
+  import('./components/CommandPalette').then((m) => ({ default: m.CommandPalette }))
+);
+const ProjectsPage = lazy(() =>
+  import('./pages/ProjectsPage').then((m) => ({ default: m.ProjectsPage }))
+);
+const ToolsPage = lazy(() =>
+  import('./pages/ToolsPage').then((m) => ({ default: m.ToolsPage }))
+);
+const ToolDetailPage = lazy(() =>
+  import('./pages/ToolDetailPage').then((m) => ({ default: m.ToolDetailPage }))
+);
+const AgentsPage = lazy(() =>
+  import('./pages/AgentsPage').then((m) => ({ default: m.AgentsPage }))
+);
+const DevicesPage = lazy(() =>
+  import('./pages/DevicesPage').then((m) => ({ default: m.DevicesPage }))
+);
+const GetPage = lazy(() =>
+  import('./pages/GetPage').then((m) => ({ default: m.GetPage }))
+);
+const BrandPage = lazy(() =>
+  import('./pages/BrandPage').then((m) => ({ default: m.BrandPage }))
+);
+const ProductPage = lazy(() =>
+  import('./pages/ProductPage').then((m) => ({ default: m.ProductPage }))
+);
+const WorldPage = lazy(() =>
+  import('./pages/WorldPage').then((m) => ({ default: m.WorldPage }))
+);
 
 const ALIASES = [
   ['/arsenal', '/tools'],
@@ -55,7 +75,13 @@ const ON_SITE = [
   ['/adytum/*', '/world'],
 ];
 
-const TOOL_BY_ID = new Map((toolsData.tools || []).map((t) => [t.id, t]));
+const COMPACT_TOOL_TITLES = {
+  'pwa-manifest-builder': 'PWA Manifest Generator & Service Worker Builder — Free Local Tool | Zoth',
+  'zoth-webgen': 'Free Local Bolt.diy Fork Online — Zoth Bolt AI Full-Stack Workbench | Zoth',
+  'ghidra-mcp-bridge': 'Ghidra MCP & RPC Bridge — Local Binary Reverse Engineering Server | Zoth',
+  'aeo-graph-engine': 'AEO Schema.org JSON-LD @graph Generator & AI SEO Studio — Free | Zoth',
+  'cwv-speed-engine': 'Core Web Vitals Optimizer & Speed Diagnostic Engine — Free Local Tool | Zoth',
+};
 
 const ROUTE_TITLES = {
   '/': 'Zoth — Build with AI on your own machine | by NullAI',
@@ -82,18 +108,31 @@ export default function App() {
   const [searchOpen, setSearchOpen] = useState(false);
 
   useEffect(() => {
+    let active = true;
     const cleanPath = location.pathname.replace(/\/+$/, '') || '/';
     const canonicalUrl = cleanPath === '/' ? 'https://zoth.tech/' : `https://zoth.tech${cleanPath}`;
-    let title = ROUTE_TITLES[cleanPath];
-    if (!title && cleanPath.startsWith('/tools/')) {
-      const tool = TOOL_BY_ID.get(cleanPath.slice('/tools/'.length));
-      if (tool) title = `${tool.name} (${tool.category}) — Free Local Tool | Zoth`;
-    }
-    if (title) document.title = title;
     const canonEl = document.querySelector('link[rel="canonical"]');
     if (canonEl) canonEl.setAttribute('href', canonicalUrl);
     const ogUrl = document.querySelector('meta[property="og:url"]');
     if (ogUrl) ogUrl.setAttribute('content', canonicalUrl);
+
+    const staticTitle = ROUTE_TITLES[cleanPath];
+    if (staticTitle) {
+      document.title = staticTitle;
+    } else if (cleanPath.startsWith('/tools/')) {
+      const slug = cleanPath.slice('/tools/'.length);
+      if (COMPACT_TOOL_TITLES[slug]) {
+        document.title = COMPACT_TOOL_TITLES[slug];
+      } else {
+        import('./data/tools.json').then((mod) => {
+          if (!active) return;
+          const list = mod.default?.tools || [];
+          const tool = list.find((t) => t.id === slug);
+          if (tool) document.title = `${tool.name} (${tool.category}) — Free Local Tool | Zoth`;
+        });
+      }
+    }
+    return () => { active = false; };
   }, [location.pathname]);
 
   useEffect(() => {
@@ -122,36 +161,42 @@ export default function App() {
         onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
         onOpenSearch={() => setSearchOpen(true)}
       />
-      <CommandPalette open={searchOpen} onClose={() => setSearchOpen(false)} />
+      {searchOpen && (
+        <Suspense fallback={null}>
+          <CommandPalette open={searchOpen} onClose={() => setSearchOpen(false)} />
+        </Suspense>
+      )}
       <main className="page">
-        <Routes>
-          <Route path="/" element={<HomePage />} />
-          <Route path="/studio" element={<ProductPage id="studio" />} />
-          <Route path="/os" element={<ProductPage id="os" />} />
-          <Route path="/lite" element={<ProductPage id="lite" />} />
-          <Route path="/net" element={<ProductPage id="net" />} />
-          <Route path="/world" element={<WorldPage />} />
-          <Route path="/games" element={<Navigate to="/world" replace />} />
-          <Route path="/app" element={<Navigate to="/projects" replace />} />
-          <Route path="/projects" element={<ProjectsPage />} />
-          <Route path="/tools" element={<ToolsPage />} />
-          <Route path="/tools/zoth-bolt" element={<Navigate to="/tools/zoth-webgen" replace />} />
-          <Route path="/tools/:id" element={<ToolDetailPage />} />
-          <Route path="/agents" element={<AgentsPage />} />
-          <Route path="/devices" element={<DevicesPage />} />
-          <Route path="/get" element={<GetPage />} />
-          <Route path="/brand" element={<BrandPage />} />
-          {ALIASES.map(([from, to]) => (
-            <Route key={from} path={from} element={<Navigate to={to} replace />} />
-          ))}
-          {ALIAS_SPLATS.map(([from, to]) => (
-            <Route key={from} path={from} element={<Navigate to={to} replace />} />
-          ))}
-          {ON_SITE.map(([from, to]) => (
-            <Route key={from} path={from} element={<Navigate to={to} replace />} />
-          ))}
-          <Route path="*" element={<Navigate to="/" replace />} />
-        </Routes>
+        <Suspense fallback={<div className="container" style={{ minHeight: '60vh' }} />}>
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/studio" element={<ProductPage id="studio" />} />
+            <Route path="/os" element={<ProductPage id="os" />} />
+            <Route path="/lite" element={<ProductPage id="lite" />} />
+            <Route path="/net" element={<ProductPage id="net" />} />
+            <Route path="/world" element={<WorldPage />} />
+            <Route path="/games" element={<Navigate to="/world" replace />} />
+            <Route path="/app" element={<Navigate to="/projects" replace />} />
+            <Route path="/projects" element={<ProjectsPage />} />
+            <Route path="/tools" element={<ToolsPage />} />
+            <Route path="/tools/zoth-bolt" element={<Navigate to="/tools/zoth-webgen" replace />} />
+            <Route path="/tools/:id" element={<ToolDetailPage />} />
+            <Route path="/agents" element={<AgentsPage />} />
+            <Route path="/devices" element={<DevicesPage />} />
+            <Route path="/get" element={<GetPage />} />
+            <Route path="/brand" element={<BrandPage />} />
+            {ALIASES.map(([from, to]) => (
+              <Route key={from} path={from} element={<Navigate to={to} replace />} />
+            ))}
+            {ALIAS_SPLATS.map(([from, to]) => (
+              <Route key={from} path={from} element={<Navigate to={to} replace />} />
+            ))}
+            {ON_SITE.map(([from, to]) => (
+              <Route key={from} path={from} element={<Navigate to={to} replace />} />
+            ))}
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </Suspense>
       </main>
       <Footer />
     </>

@@ -56,6 +56,30 @@ const STATIC_META = {
   },
 };
 
+// Edward Sturm Compact Keyword refinements for high-signal tool routes in Search Console
+const COMPACT_TOOL_META = {
+  'pwa-manifest-builder': {
+    title: 'PWA Manifest Generator & Service Worker Builder — Free Local Tool | Zoth',
+    description: 'Free in-browser PWA Manifest Generator, Service Worker compiler, offline cache architect, and ZIP bundle exporter. Runs 100% locally with zero signups or paywalls.',
+  },
+  'zoth-webgen': {
+    title: 'Free Local Bolt.diy Fork Online — Zoth Bolt AI Full-Stack Workbench | Zoth',
+    description: 'Free local Bolt.diy fork and AI full-stack web app generator with 19+ LLM providers, local Ollama models, MCP tools, and 1-click Netlify deploy. Zero paywalls.',
+  },
+  'ghidra-mcp-bridge': {
+    title: 'Ghidra MCP & RPC Bridge — Local Binary Reverse Engineering Server | Zoth',
+    description: 'Local Ghidra MCP & JSON-RPC 2.0 binary reverse engineering bridge for ELF, PE, Mach-O, and WASM files. Disassemble, decompile, and inspect Shannon entropy locally.',
+  },
+  'aeo-graph-engine': {
+    title: 'AEO Schema.org JSON-LD @graph Generator & AI SEO Studio — Free | Zoth',
+    description: 'Free in-browser Answer Engine Optimization (AEO/GEO) compiler and Schema.org JSON-LD @graph validator with live semantic auditing and MCP export.',
+  },
+  'cwv-speed-engine': {
+    title: 'Core Web Vitals Optimizer & Speed Diagnostic Engine — Free Local Tool | Zoth',
+    description: 'Free in-browser Core Web Vitals speed diagnostic engine and DOM AST optimizer for LCP, INP, TBT, and CLS with PWA manifest export. Zero telemetry.',
+  },
+};
+
 function escHtml(s) {
   return String(s || '')
     .replace(/&/g, '&amp;')
@@ -115,8 +139,9 @@ for (const loc of locs) {
     const slug = pathname.slice('/tools/'.length);
     const tool = toolById.get(slug);
     if (tool) {
-      title = `${tool.name} (${tool.category}) — Free Local Tool | Zoth`;
-      description = (tool.description || description).slice(0, 160);
+      const compact = COMPACT_TOOL_META[slug];
+      title = compact ? compact.title : `${tool.name} (${tool.category}) — Free Local Tool | Zoth`;
+      description = compact ? compact.description : (tool.description || description).slice(0, 160);
       extraLd = JSON.stringify({
         '@context': 'https://schema.org',
         '@type': 'SoftwareApplication',
