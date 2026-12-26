@@ -71,6 +71,20 @@ test('SEO/AEO baseline: robots.txt, sitemap.xml, netlify.toml, and built index.h
   const sitemap = fs.readFileSync(path.join(ROOT, 'public/sitemap.xml'), 'utf8');
   assert.match(sitemap, /https:\/\/zoth\.tech\/projects/);
   assert.match(sitemap, /https:\/\/zoth\.tech\/world/);
+  assert.match(sitemap, /https:\/\/zoth\.tech\/guides\/free-local-ai-developer-tools/);
+  assert.match(sitemap, /https:\/\/zoth\.tech\/guides\/bolt-diy-local-fork-ollama/);
+  assert.match(sitemap, /https:\/\/zoth\.tech\/guides\/pwa-manifest-service-worker-checklist/);
+
+  for (const slug of [
+    'free-local-ai-developer-tools',
+    'bolt-diy-local-fork-ollama',
+    'pwa-manifest-service-worker-checklist',
+  ]) {
+    const shell = fs.readFileSync(path.join(ROOT, 'dist/guides', `${slug}.html`), 'utf8');
+    assert.match(shell, new RegExp(`rel="canonical"\\s+href="https://zoth\\.tech/guides/${slug}"`));
+    assert.match(shell, /"@type":"Article"/);
+    assert.match(shell, /"@type":"FAQPage"/);
+  }
 
   const netlify = fs.readFileSync(path.join(ROOT, 'netlify.toml'), 'utf8');
   assert.match(netlify, /X-Frame-Options/);

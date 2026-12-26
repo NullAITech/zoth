@@ -46,6 +46,7 @@ export function Footer() {
 
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 10 }}>
             <Link to="/world" className="btn btn-sm">World</Link>
+            <Link to="/guides/free-local-ai-developer-tools" className="btn btn-sm">Guides</Link>
             <Link to="/brand" className="btn btn-sm">Brand Kit</Link>
             <a href="https://www.nealfrazier.tech/learn" target="_blank" rel="noopener noreferrer" className="btn btn-sm">Free Courses</a>
             <a

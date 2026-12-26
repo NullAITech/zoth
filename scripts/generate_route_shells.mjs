@@ -2,6 +2,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { GUIDES, GUIDE_BY_SLUG } from '../src/data/guides.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DIST = path.join(ROOT, 'dist');
@@ -54,6 +55,10 @@ const STATIC_META = {
     title: 'Zoth Brand Kit & Design System Tokens | NullAI',
     description: 'Official Zoth visual identity, sovereign gold and editorial ivory tokens, SVG marks, and shared @zoth/ui design guidelines.',
   },
+  '/guides': {
+    title: 'Compact Developer Guides — Local AI, Bolt.diy & PWA Checklists | Zoth',
+    description: 'Copy-paste playbooks for free local AI developer tools, running a local Bolt.diy fork with Ollama, and shipping 100 Lighthouse Progressive Web Apps.',
+  },
 };
 
 // Edward Sturm Compact Keyword refinements for high-signal tool routes in Search Console
@@ -88,7 +93,7 @@ function escHtml(s) {
     .replace(/"/g, '&quot;');
 }
 
-function patchHtml(template, url, title, description, extraLd = '') {
+function patchHtml(template, url, title, description, extraLd = '', replaceLd = false, staticBody = '') {
   let html = template;
   html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escHtml(title)}</title>`);
   html = html.replace(
@@ -112,9 +117,39 @@ function patchHtml(template, url, title, description, extraLd = '') {
     `<meta property="og:url" content="${escHtml(url)}" />`
   );
   if (extraLd) {
-    html = html.replace('</head>', `  <script type="application/ld+json">${extraLd}</script>\n</head>`);
+    if (replaceLd && /<script\s+type="application\/ld\+json">[\s\S]*?<\/script>/i.test(html)) {
+      html = html.replace(
+        /<script\s+type="application\/ld\+json">[\s\S]*?<\/script>/i,
+        `<script type="application/ld+json">${extraLd}</script>`
+      );
+    } else {
+      html = html.replace('</head>', `  <script type="application/ld+json">${extraLd}</script>\n</head>`);
+    }
+  }
+  if (staticBody) {
+    html = html.replace('<div id="root"></div>', `<div id="root">${staticBody}</div>`);
   }
   return html;
+}
+
+function buildGuideShellHtml(guide) {
+  const toolLinks = guide.featuredTools
+    .map((t) => `<li><a href="/tools/${escHtml(t.id)}">${escHtml(t.label)}</a></li>`)
+    .join('');
+  const sectionHtml = guide.sections
+    .map((sec) => {
+      const paras = (sec.paragraphs || []).map((p) => `<p>${escHtml(p)}</p>`).join('');
+      const bullets = sec.bullets?.length
+        ? `<ul>${sec.bullets.map((b) => `<li>${escHtml(b)}</li>`).join('')}</ul>`
+        : '';
+      const code = sec.code ? `<pre><code>${escHtml(sec.code)}</code></pre>` : '';
+      return `<section><h2>${escHtml(sec.heading)}</h2>${paras}${bullets}${code}</section>`;
+    })
+    .join('');
+  const faqHtml = guide.faq
+    .map((f) => `<div><h3>${escHtml(f.question)}</h3><p>${escHtml(f.answer)}</p></div>`)
+    .join('');
+  return `<main class="container"><h1>${escHtml(guide.h1)}</h1><p>${escHtml(guide.lead)}</p><nav aria-label="Referenced tools"><ul>${toolLinks}</ul></nav>${sectionHtml}<section><h2>Frequently Asked Questions</h2>${faqHtml}</section><nav aria-label="All tools"><a href="/tools">Browse all 88 local tools</a> · <a href="/guides">All Zoth guides</a></nav></main>`;
 }
 
 const template = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
@@ -131,10 +166,70 @@ for (const loc of locs) {
   let title = `Zoth — ${pathname.slice(1)} | by NullAI`;
   let description = 'Open-access local-first AI developer tool built by Neal Frazier Tech & NullAI.';
   let extraLd = '';
+  let replaceLd = false;
+  let staticBody = '';
 
   if (STATIC_META[pathname]) {
     title = STATIC_META[pathname].title;
     description = STATIC_META[pathname].description;
+    if (pathname === '/guides') {
+      const links = GUIDES.map((g) => `<li><a href="/guides/${escHtml(g.slug)}">${escHtml(g.h1)}</a></li>`).join('');
+      staticBody = `<main class="container"><h1>Compact Developer Guides</h1><p>${escHtml(description)}</p><ul>${links}</ul></main>`;
+    }
+  } else if (pathname.startsWith('/guides/')) {
+    const slug = pathname.slice('/guides/'.length);
+    const guide = GUIDE_BY_SLUG[slug];
+    if (guide) {
+      title = guide.title;
+      description = guide.description;
+      replaceLd = true;
+      staticBody = buildGuideShellHtml(guide);
+      extraLd = JSON.stringify({
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Article',
+            headline: guide.h1,
+            description: guide.description,
+            url: loc,
+            datePublished: guide.datePublished,
+            dateModified: guide.datePublished,
+            image: `${BASE_URL}/brand-kit/zoth-og.png`,
+            author: {
+              '@type': 'Person',
+              name: 'Neal Frazier',
+              url: 'https://www.nealfrazier.tech/',
+            },
+            publisher: {
+              '@type': 'Organization',
+              name: 'Neal Frazier Tech • NullAI Platform',
+              url: BASE_URL,
+              logo: {
+                '@type': 'ImageObject',
+                url: `${BASE_URL}/brand-kit/zoth-icon-512.png`,
+              },
+            },
+            mainEntityOfPage: { '@type': 'WebPage', '@id': loc },
+          },
+          {
+            '@type': 'FAQPage',
+            mainEntity: guide.faq.map((f) => ({
+              '@type': 'Question',
+              name: f.question,
+              acceptedAnswer: { '@type': 'Answer', text: f.answer },
+            })),
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Zoth', item: `${BASE_URL}/` },
+              { '@type': 'ListItem', position: 2, name: 'Guides', item: `${BASE_URL}/guides` },
+              { '@type': 'ListItem', position: 3, name: guide.h1, item: loc },
+            ],
+          },
+        ],
+      });
+    }
   } else if (pathname.startsWith('/tools/')) {
     const slug = pathname.slice('/tools/'.length);
     const tool = toolById.get(slug);
@@ -159,7 +254,7 @@ for (const loc of locs) {
   // Write dist/<route>.html so Netlify serves HTTP 200 with zero trailing-slash redirect
   const outPath = path.join(DIST, `${pathname.slice(1)}.html`);
   fs.mkdirSync(path.dirname(outPath), { recursive: true });
-  fs.writeFileSync(outPath, patchHtml(template, loc, title, description, extraLd), 'utf8');
+  fs.writeFileSync(outPath, patchHtml(template, loc, title, description, extraLd, replaceLd, staticBody), 'utf8');
   generated++;
 }
 

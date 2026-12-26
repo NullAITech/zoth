@@ -35,6 +35,12 @@ const ProductPage = lazy(() =>
 const WorldPage = lazy(() =>
   import('./pages/WorldPage').then((m) => ({ default: m.WorldPage }))
 );
+const GuidesPage = lazy(() =>
+  import('./pages/GuidesPage').then((m) => ({ default: m.GuidesPage }))
+);
+const GuideDetailPage = lazy(() =>
+  import('./pages/GuideDetailPage').then((m) => ({ default: m.GuideDetailPage }))
+);
 
 const ALIASES = [
   ['/arsenal', '/tools'],
@@ -96,6 +102,10 @@ const ROUTE_TITLES = {
   '/devices': 'Zoth Devices — Linux, Mac, Windows, Android & Quest 3S | NullAI',
   '/get': 'Get Zoth — Install CLI, Download ZothOS ISO & Quickstart | NullAI',
   '/brand': 'Zoth Brand Kit & Design System Tokens | NullAI',
+  '/guides': 'Compact Developer Guides — Local AI, Bolt.diy & PWA Checklists | Zoth',
+  '/guides/free-local-ai-developer-tools': 'Free Local AI Developer Tools (Zero Cloud, Open Source) | Zoth',
+  '/guides/bolt-diy-local-fork-ollama': 'Run a Free Local Bolt.diy Fork with Ollama & Open Models | Zoth',
+  '/guides/pwa-manifest-service-worker-checklist': 'Free PWA Manifest & Service Worker Checklist (100 Lighthouse) | Zoth',
 };
 
 export default function App() {
@@ -185,6 +195,8 @@ export default function App() {
             <Route path="/devices" element={<DevicesPage />} />
             <Route path="/get" element={<GetPage />} />
             <Route path="/brand" element={<BrandPage />} />
+            <Route path="/guides" element={<GuidesPage />} />
+            <Route path="/guides/:slug" element={<GuideDetailPage />} />
             {ALIASES.map(([from, to]) => (
               <Route key={from} path={from} element={<Navigate to={to} replace />} />
             ))}

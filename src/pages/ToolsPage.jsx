@@ -35,6 +35,18 @@ export function ToolsPage() {
         Every Zoth application in one index. Open a tool for what it does and the jobs it is for.
       </p>
 
+      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, marginBottom: 18 }}>
+        <Link to="/guides/free-local-ai-developer-tools" className="btn btn-sm">
+          Guide: Free Local AI Dev Tools
+        </Link>
+        <Link to="/guides/bolt-diy-local-fork-ollama" className="btn btn-sm">
+          Guide: Local Bolt.diy Fork + Ollama
+        </Link>
+        <Link to="/guides/pwa-manifest-service-worker-checklist" className="btn btn-sm">
+          Guide: 100 Lighthouse PWA Checklist
+        </Link>
+      </div>
+
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, marginBottom: 18 }}>
         <div style={{ position: 'relative', flex: '1 1 280px' }}>
           <Search size={16} aria-hidden="true" style={{ position: 'absolute', left: 14, top: 14, color: 'var(--ink-faint)' }} />
