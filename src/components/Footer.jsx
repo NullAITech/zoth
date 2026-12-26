@@ -30,6 +30,14 @@ export function Footer() {
                 NullAI Platform
               </a>{' '}
               · <span className="badge" title="NullAI Web3 Domain">nullai.sns</span> ·{' '}
+              <a href="https://www.nealfrazier.tech" target="_blank" rel="noopener noreferrer">
+                nealfrazier.tech
+              </a>{' '}
+              ·{' '}
+              <a href="https://1nc0gn30.si" target="_blank" rel="noopener noreferrer">
+                1nc0gn30.si
+              </a>{' '}
+              ·{' '}
               <a href="https://zoth.tech" target="_blank" rel="noopener noreferrer">
                 zoth.tech
               </a>
